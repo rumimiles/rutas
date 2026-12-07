@@ -3,6 +3,7 @@ import {bulletin,aragon} from './snow.js';
 import {overnightOptions} from './overnight.js';
 import {droneInfo} from './drone.js';
 import {journalParts} from './cuaderno.js';
+import {morePlaces,foodTowns} from './locales.js';
 
 const $=(s,root=document)=>root.querySelector(s);
 const main=$('main'),nav=$('#nav'),dialog=$('#ficha'),detail=$('#ficha-contenido');
@@ -37,15 +38,17 @@ const zones={
  'Sierra Nevada y alrededores':['Sierra Nevada','Alpujarra','Sierra de Huétor','Sierra de Almijara y Tejeda'],
  'Otras zonas':['Sierra de Ayllón','Serranía de Cuenca','Alto Tajo','Otros destinos']
 };
-const regions=Object.keys(zones);
 Object.assign(zones,{
  'Alpes franceses':['Chamonix y Mont Blanc','Vanoise','Giffre y Passy','Écrins'],
  'Alpes italianos':['Valle de Aosta','Monte Rosa y Cervino','Alpes del Piamonte'],
  'Dolomitas':['Cortina y Cadore','Val Gardena y Odle','Sella y Alta Badia','Fanes y Braies','Marmolada']
 });
+const regions=Object.keys(zones);
 const shortRouteMood='Menos de 4 h';
 const moods=['Paseíto','Emociones fuertes','Con vistas','Con gente que llora',shortRouteMood];
+const catalogPlace=name=>morePlaces.find(row=>row[2]===name).slice(2);
 const cafes={
+ canencia:catalogPlace('Cafetería Violeta'),
  cercedilla:['Cafés del Valle',4.8,'Cercedilla','https://es.restaurantguru.com/Cafes-del-Valle-Cercedilla','Café para desayunar o hacer una pausa en Cercedilla.'],
  navacerrada:['El Torreón de Navacerrada',4.5,'Navacerrada','https://es.restaurantguru.com/Brunch-Aperitivos-Canallas-Comidas-De-Cuchara-y-Tenedor-Navacerrada','Café y desayunos en el hotel El Torreón, en Navacerrada.'],
  manzanares:['Tukitos Cafetería',4.8,'Manzanares el Real','https://maxiocio.es/ficha/tukitos-manzanares-el-real','Cafetería con tostadas, dulces y pan casero sin gluten.'],
@@ -60,6 +63,8 @@ const cafes={
  panticosa:["Bar O’Tochal",4.4,'Panticosa','https://es.restaurantguru.com/O-Tochal-Panticosa','Bar para un café o una ración en el pueblo de Panticosa.']
 };
 const restaurants={
+ canencia:catalogPlace('El Pajar de Canencia'),
+ colorines:catalogPlace('Colorines Restaurante'),
  cercedilla:['Los Sarmientos de Gómez',4.4,'Cercedilla','https://es.restaurantguru.com/Los-Sarmientos-Cercedilla','Cocina mediterránea en Cercedilla, con carnes y postres como torrijas y tarta de pera.'],
  navacerrada:['Restaurante Carande',4.4,'Navacerrada','https://es.restaurantguru.com/Restaurante-Carande-Navacerrada','Cocina internacional, con croquetas, bacalao y carrilleras.'],
  manzanares:['La Pedriza Cervezas Artesanas',4.6,'Manzanares el Real','https://es.restaurantguru.com/La-Pedriza-Cerveza-Artesana-Manzanares-el-Real-2','Cerveza artesana, tapas y hamburguesas. Tiene opciones vegetarianas y veganas.'],
@@ -102,6 +107,9 @@ const placePhotos={
  'Tango Fusion Restorante':['https://img05.restaurantguru.com/rbcd-meals-Tango-Fusion-Restorante-2025-08-1.jpg','https://es.restaurantguru.com/Tango-Fusion-Restorante-Panticosa','Plato de Tango Fusion Restorante']
 };
 const plans=[
+ ['wk16734188','canencia','Abedules y cascada. El café y la tortilla os esperan abajo.'],
+ ['wk177828231','canencia','Primero Cabeza de la Braña. Luego dejad de hablar de desnivel y pedid la carta.','colorines'],
+ ['wk229459209','canencia','Dos puentes y una parada para comer en el pueblo.'],
  ['g6','cercedilla','Las vistas son gratis. El segundo café lo negociáis entre vosotros.'],
  ['g5','navacerrada','Primero el café. Luego ya vemos quién quería madrugar.'],
  ['wk191854564','moralzarzal','Tres miradores. La Buena Miga cuenta como punto de interés.'],
@@ -204,7 +212,9 @@ function fitMood(r,mood){
  return true;
 }
 function suggest(){
- const eligible=data.routes.filter(r=>!r.exploreOnly&&(!criteria.activity||r.activity===criteria.activity)&&inZone(r,criteria.region,criteria.subregion)&&fitMood(r,criteria.mood));
+ const hasActivity=r=>!criteria.activity||r.activity===criteria.activity;
+ const hasMood=r=>fitMood(r,criteria.mood);
+ const eligible=data.routes.filter(r=>hasActivity(r)&&inZone(r,criteria.region,criteria.subregion)&&hasMood(r));
  const unseen=eligible.filter(r=>!seen.includes(r.id));
  const pick=shuffle(unseen).slice(0,3);
  if(pick.length<3){
@@ -213,7 +223,19 @@ function suggest(){
   seen=[];
  }
  seen.push(...pick.map(r=>r.id));
- $('#suggestions').innerHTML=pick.length?grid(pick.map(card).join('')):'<p class="panel">Con esos filtros no queda ninguna ruta. Prueba otra actividad, zona o subzona.</p>';
+ const alternatives=pick.length<3?data.routes.filter(r=>!pick.includes(r)).map(route=>{
+  const differences=[];
+  if(!hasActivity(route))differences.push(route.activity);
+  if(!hasMood(route))differences.push(criteria.mood===shortRouteMood?
+   (routeDurationMinutes(route)===null?'duración sin estimar':'duración de 4 h o más'):'otro tipo de ruta');
+  if(!inZone(route,criteria.region,criteria.subregion))differences.push(route.subzones[0]||route.region);
+  const priority=(hasActivity(route)?0:16)+(hasMood(route)?0:8)+(inZone(route,criteria.region,criteria.subregion)?0:route.region===criteria.region?2:4);
+  return {route,differences,priority};
+ }).sort((a,b)=>a.priority-b.priority).slice(0,3-pick.length):[];
+ const matches=pick.length?grid(pick.map(card).join('')):'<p class="panel">No hay rutas que cumplan todos los filtros.</p>';
+ const extra=alternatives.length?'<div class="results-head"><h3>Alternativas con filtros distintos</h3></div>'+
+  grid(alternatives.map(({route,differences})=>'<div><p class="small">'+esc(differences.join(' · '))+'</p>'+card(route)+'</div>').join('')):'';
+ $('#suggestions').innerHTML=matches+extra;
  watchWeather();
 }
 function finder(){
@@ -235,23 +257,30 @@ function restaurantCard(title,[name,rating,town,source,summary],r){
  const preview=placeImage(image,550,309);
  return '<article class="panel">'+preview+'<p class="eyebrow">'+title+'</p>'+illustratedHeading('h3',name,title==='Cafetería'?'taza':null,42)+'<p>★ '+val(rating)+'/5 en Google · '+esc(town)+'</p><p>'+esc(summary)+'</p><div class="actions">'+ext(mapQuery(name+' '+town),'Ver en Google Maps')+' '+ext(directions,'Cómo llegar')+' '+ext(source,'Fuente de la valoración')+' '+photoCredit(image)+'</div></article>';
 }
-function placeListItem([name,rating,town,,summary],icon){
+function placeListItem([name,rating,town,source,summary],icon){
  const image=placePhotos[name];
  const map=mapQuery(name+' '+town);
  return '<li class="place-list-item"><a class="place-thumb" href="'+esc(map)+'" target="_blank" rel="noopener noreferrer" aria-label="'+esc('Ver fotos de '+name+' en Google Maps')+'">'+
  placeImage(image,96,76)+fabric(icon,42)+'</a>'+
  '<div class="place-list-copy"><p class="place-name">'+ext(map,name)+'</p>'+
- '<p class="small">'+esc(town)+' · ★ '+val(rating)+'/5 en Google</p><p>'+esc(summary)+'</p>'+
- (image?'<p class="small place-credit">'+photoCredit(image)+'</p>':'')+'</div></li>';
+ '<p class="small">'+esc(town)+' · ★ '+val(rating)+'/5 en Google</p>'+(summary?'<p>'+esc(summary)+'</p>':'')+
+ '<p class="small place-credit">'+ext(source,'Fuente de la nota')+(image?' · '+photoCredit(image):'')+'</p></div></li>';
 }
-function areaPlaces(region,subregion){
+function areaPlaces(region,subregion,open=false){
  const eligible=plans.filter(([id])=>inZone(get(id),region,subregion));
- const types=[['Cafeterías y paradas para café',cafes,'taza',([,area])=>area],
-  ['Restaurantes',restaurants,'comida',([,area,,restaurant])=>restaurant||area]];
- return '<details class="panel area-places"><summary>Más cafeterías y restaurantes en '+esc(subregion?subregion+' · '+region:region)+'</summary><div class="pair">'+types.map(([title,entries,icon,key])=>{
-  const places=[...new Set(eligible.map(key))].map(id=>entries[id]);
-  return '<div><h3>'+title+'</h3><ul class="place-list" role="list">'+places.map(place=>placeListItem(place,icon)).join('')+'</ul></div>';
- }).join('')+'</div></details>';
+ const subzones=subregion?[subregion]:zones[region]||Object.keys(foodTowns);
+ const towns=subregion?foodTowns[subregion]||[]:[region||''];
+ const types=[['Cafeterías y paradas para café',cafes,'taza','cafe',([,area])=>area],
+  ['Restaurantes',restaurants,'comida','restaurant',([,area,,restaurant])=>restaurant||area]];
+ const title=subregion?subregion+' · '+region:region||'todas las zonas';
+ return '<details class="panel area-places"'+(open?' open':'')+'><summary>Cafeterías y restaurantes en '+esc(title)+'</summary><div class="pair">'+types.map(([heading,entries,icon,kind,key])=>{
+  const found=[...new Set(eligible.map(key))].map(id=>entries[id]).concat(morePlaces.filter(([area,type])=>subzones.includes(area)&&type===kind).map(row=>row.slice(2)));
+  const places=[...new Map(found.filter(place=>place[1]>4).map(place=>[fold(place[0])+'|'+fold(place[2]),place])).values()];
+  if(subregion==='Morcuera y Canencia')places.sort((a,b)=>Number(b[2]==='Canencia')-Number(a[2]==='Canencia'));
+  const search=towns.filter(Boolean).map(town=>ext(mapQuery((kind==='cafe'?'cafeterías':'restaurantes')+' en '+town),town)).join(' · ');
+  return '<div><h3>'+heading+'</h3>'+(places.length?'<ul class="place-list" role="list">'+places.map(place=>placeListItem(place,icon)).join('')+'</ul>':'<p class="small">Consulta los locales de esta zona en el mapa.</p>')+
+  (search?'<p class="small">Ver más en Google Maps · '+search+'</p>':'')+'</div>';
+ }).join('')+'</div><p class="small">Selección de locales con nota de Google superior a 4/5 en las fuentes enlazadas. Las notas y los horarios pueden cambiar.</p></details>';
 }
 function rich(){
  const matches=plans.filter(([id])=>{
@@ -262,7 +291,7 @@ function rich(){
  const filters='<div class="filters"><label>Actividad<select id="rich-activity">'+options(activities,richActivity,'Cualquier actividad')+'</select></label>'+
  '<label>Zona principal<select id="rich-region">'+options(regions,richRegion,'Todas las zonas')+'</select></label>'+subzoneField('rich-subregion',richRegion,richSubregion)+
  (matches.length>1?'<button class="button" data-action="rich-next">Otro plan rico</button>':'')+'</div>';
- if(!selection)return section('<div class="panel">'+filters+'<p>Aún no hay un plan para esa combinación. Prueba otra actividad o zona.</p></div>');
+ if(!selection)return section('<div class="panel">'+filters+'<p>Aún no hay un plan de ruta y comida para esa combinación.</p></div>'+areaPlaces(richRegion,richSubregion,true));
  const [id,area,joke,restaurant]=selection;
  return section('<div class="panel">'+filters+'<p>'+esc(joke)+'</p></div><div class="results-head"><h2>Tu plan</h2><p class="small" role="status">Propuesta '+(richIndex%matches.length+1)+' de '+matches.length+'</p></div>'+
  grid(card(get(id))+restaurantCard('Cafetería',cafes[area],get(id))+restaurantCard('Restaurante',restaurants[restaurant||area],get(id)))+areaPlaces(richRegion||get(id).region,richSubregion)+
@@ -280,7 +309,7 @@ const explorePins=[
  ['Cordillera Cantábrica','Cantábrica',30,19],['Pirineos','Pirineos',77,20],
  ['Sierra de Gredos','Gredos',35,52],['Guadarrama y alrededores','Guadarrama',55,40],
  ['Otras zonas','Otras zonas',76,59],['Sierra Nevada y alrededores','Sierra Nevada',56,79],
- ['Alpes franceses','Alpes franceses',24,39],['Alpes italianos','Alpes italianos',51,62],['Dolomitas','Dolomitas',79,33]
+ ['Alpes franceses','Alpes franceses',25,32],['Alpes italianos','Alpes italianos',47,57],['Dolomitas','Dolomitas',76,29]
 ];
 const wikilocRegions={
  'Guadarrama y alrededores':'/espana/comunidad-de-madrid',
@@ -303,7 +332,7 @@ function exploreMap(pins,asset,label){
 }
 function explore(){
  const map='<div class="explore-maps">'+exploreMap(explorePins.slice(0,6),'relieve-fieltro.webp','Elige una zona en el mapa de la península y los Pirineos')+
- exploreMap(explorePins.slice(6),'relieve-alpes-fieltro.webp','Elige una zona en el mapa de los Alpes')+'</div>';
+ exploreMap(explorePins.slice(6),'alpes-europa.webp','Elige una zona en el mapa de los Alpes y el norte de Italia')+'</div>';
  const search='<form id="explore-search" class="explore-search"><label for="explore-query">Busca en nuestro catálogo</label><div class="explore-search-row"><input id="explore-query" type="search" value="'+esc(exploreQuery)+'" placeholder="Aneto, Vanoise, Dolomitas…" maxlength="120"><button class="button" type="submit">Buscar</button>'+
  (exploreQuery?'<button class="button alt" type="button" data-action="clear-explore-search">Borrar</button>':'')+'</div></form>';
  const r=exploreRegion;

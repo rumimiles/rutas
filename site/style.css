@@ -96,10 +96,10 @@ footer{padding:2rem 0;background:var(--green);color:white;margin-top:2rem}footer
   .profile-result .fabric-icon{width:140px;height:140px;align-self:center}
 }
 @media(max-width:400px){
-  .explore-map .map-pin:nth-of-type(3){left:30%;top:57%}
-  .explore-map .map-pin:nth-of-type(4){left:58%;top:41%}
-  .explore-map .map-pin:nth-of-type(5){left:77%;top:67%}
-  .explore-map .map-pin:nth-of-type(6){left:42%;top:82%}
+  .explore-maps>.explore-map:first-child .map-pin:nth-of-type(3){left:30%;top:57%}
+  .explore-maps>.explore-map:first-child .map-pin:nth-of-type(4){left:58%;top:41%}
+  .explore-maps>.explore-map:first-child .map-pin:nth-of-type(5){left:77%;top:67%}
+  .explore-maps>.explore-map:first-child .map-pin:nth-of-type(6){left:42%;top:82%}
 }
 
 .place-list{list-style:none;padding:0;margin:0}

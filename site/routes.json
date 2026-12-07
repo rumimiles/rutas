@@ -4987,6 +4987,2987 @@
       "scenic": true,
       "exploreOnly": true,
       "medal": true
+    },
+    {
+      "id": "wk16734188",
+      "name": "Abedular de Canencia y chorrera de Mojonavalle",
+      "zone": "Puerto de Canencia",
+      "region": "Guadarrama y alrededores",
+      "subzones": [
+        "Morcuera y Canencia"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/senda-del-abedular-de-canencia-y-cascada-de-mojonavalle-16734188",
+      "points": [
+        [
+          "Puerto de Canencia · inicio del track",
+          40.871061,
+          -3.764606
+        ]
+      ],
+      "km": 7.28,
+      "gain": 250,
+      "difficulty": "Fácil",
+      "description": "Circular de bosque por el abedular y la chorrera.",
+      "scenic": true
+    },
+    {
+      "id": "wk177828231",
+      "name": "Cabeza de la Braña desde el puerto de Canencia",
+      "zone": "Puerto de Canencia",
+      "region": "Guadarrama y alrededores",
+      "subzones": [
+        "Morcuera y Canencia"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/cabeza-de-la-brana-desde-el-puerto-de-canencia-177828231",
+      "points": [
+        [
+          "Puerto de Canencia · inicio del track",
+          40.870632,
+          -3.764449
+        ]
+      ],
+      "km": 6.71,
+      "gain": 312,
+      "difficulty": "Fácil",
+      "description": "Circular hacia la Cabeza de la Braña desde el puerto.",
+      "scenic": true
+    },
+    {
+      "id": "wk229459209",
+      "name": "Puentes medievales y mirador de Canencia",
+      "zone": "Canencia",
+      "region": "Guadarrama y alrededores",
+      "subzones": [
+        "Morcuera y Canencia"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/puente-canto-puente-cadenas-y-mirador-de-canencia-desde-canencia-229459209",
+      "points": [
+        [
+          "Canencia · inicio del track",
+          40.909773,
+          -3.738447
+        ]
+      ],
+      "km": 5.76,
+      "gain": 165,
+      "difficulty": "Moderada",
+      "description": "Circular desde el pueblo por los puentes Canto y Cadenas y el mirador.",
+      "scenic": true
+    },
+    {
+      "id": "wk51486937",
+      "name": "Puentes medievales y chorrera de Rovellanos",
+      "zone": "Canencia",
+      "region": "Guadarrama y alrededores",
+      "subzones": [
+        "Morcuera y Canencia"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/canencia-puentes-medievales-y-subida-a-la-cascada-de-rovellanos-51486937",
+      "points": [
+        [
+          "Canencia · inicio del track",
+          40.909463,
+          -3.737655
+        ]
+      ],
+      "km": 7.92,
+      "gain": 312,
+      "difficulty": "Fácil",
+      "description": "Circular desde Canencia por los puentes y la chorrera de Rovellanos.",
+      "scenic": true
+    },
+    {
+      "id": "wk150625948",
+      "name": "Bosque de la Herrería y Silla de Felipe II",
+      "zone": "San Lorenzo de El Escorial",
+      "region": "Guadarrama y alrededores",
+      "subzones": [
+        "Abantos y El Escorial"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/silla-de-felipe-ii-por-senda-ecologica-miradores-y-fuentes-del-bosque-de-la-herreria-san-lorenzo-de-150625948",
+      "points": [
+        [
+          "San Lorenzo de El Escorial · inicio del track",
+          40.575065,
+          -4.152596
+        ]
+      ],
+      "km": 8.04,
+      "gain": 181,
+      "difficulty": "Fácil",
+      "description": "Itinerario circular. Consulta los puntos de paso en el track.",
+      "scenic": true
+    },
+    {
+      "id": "wk41421112",
+      "name": "Abantos por la senda de los Gallegos y el hayedo",
+      "zone": "San Lorenzo de El Escorial",
+      "region": "Guadarrama y alrededores",
+      "subzones": [
+        "Abantos y El Escorial"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/pico-abantos-por-senda-de-los-gallegos-y-precioso-hayedo-vuelta-por-gr-10-desde-estacion-autobuses-41421112",
+      "points": [
+        [
+          "San Lorenzo de El Escorial · inicio del track",
+          40.592131,
+          -4.143678
+        ]
+      ],
+      "km": 15.19,
+      "gain": 774,
+      "difficulty": "Moderada",
+      "description": "Itinerario circular. Consulta los puntos de paso en el track.",
+      "scenic": true
+    },
+    {
+      "id": "wk8516759",
+      "name": "Pico de la Miel por GR-10 y PR-M 13",
+      "zone": "La Cabrera",
+      "region": "Guadarrama y alrededores",
+      "subzones": [
+        "La Cabrera"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/la-cabrera-circular-subiendo-al-pico-de-la-miel-por-los-senderos-gr-10-y-pr-m-13-8516759",
+      "points": [
+        [
+          "La Cabrera · inicio del track",
+          40.863709,
+          -3.620486
+        ]
+      ],
+      "km": 14.65,
+      "gain": 580,
+      "difficulty": "Moderada",
+      "description": "Itinerario circular. Consulta los puntos de paso en el track.",
+      "scenic": true
+    },
+    {
+      "id": "wk25766239",
+      "name": "Cancho Gordo por el Cerro de la Cabeza",
+      "zone": "La Cabrera",
+      "region": "Guadarrama y alrededores",
+      "subzones": [
+        "La Cabrera"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/la-cabrera-al-cancho-gordo-por-cerro-de-la-cabeza-y-sendas-con-encanto-25766239",
+      "points": [
+        [
+          "La Cabrera · inicio del track",
+          40.866468,
+          -3.629608
+        ]
+      ],
+      "km": 12.14,
+      "gain": 647,
+      "difficulty": "Moderada",
+      "description": "Itinerario circular. Consulta los puntos de paso en el track.",
+      "scenic": true
+    },
+    {
+      "id": "wk190553286",
+      "name": "Del Hayedo de Montejo a El Cardoso por el río Ermito",
+      "zone": "Montejo de la Sierra",
+      "region": "Guadarrama y alrededores",
+      "subzones": [
+        "Sierra Norte"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/otono-parking-hayedo-de-montejo-puente-sobre-el-rio-ermito-el-cardoso-de-la-sierra-190553286",
+      "points": [
+        [
+          "Montejo de la Sierra · inicio del track",
+          41.102812,
+          -3.4899
+        ]
+      ],
+      "km": 13.7,
+      "gain": 323,
+      "difficulty": "Moderada",
+      "description": "Travesía lineal por el río Ermito y El Cardoso. Organiza el regreso.",
+      "scenic": true
+    },
+    {
+      "id": "wk18616910",
+      "name": "La Hiruela y El Cardoso por el Jarama",
+      "zone": "La Hiruela",
+      "region": "Guadarrama y alrededores",
+      "subzones": [
+        "Sierra Norte"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/la-hiruela-a-el-cardoso-de-la-sierra-por-puerto-de-el-cardoso-hayedo-de-montejo-y-senda-del-rio-jar-18616910",
+      "points": [
+        [
+          "La Hiruela · inicio del track",
+          41.075793,
+          -3.456205
+        ]
+      ],
+      "km": 16.66,
+      "gain": 449,
+      "difficulty": "Fácil",
+      "description": "Circular por el puerto de El Cardoso y el río Jarama. El acceso al interior del Hayedo de Montejo, si quieres visitarlo, se gestiona aparte.",
+      "scenic": true
+    },
+    {
+      "id": "wk24680066",
+      "name": "Cerro de San Benito y chorrera del Hornillo",
+      "zone": "Santa María de la Alameda",
+      "region": "Guadarrama y alrededores",
+      "subzones": [
+        "Sierra Oeste"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/santa-maria-de-la-alameda-al-cerro-de-san-benito-chorrera-del-hornilllo-y-vuelta-por-el-rio-acena-24680066",
+      "points": [
+        [
+          "Santa María de la Alameda · inicio del track",
+          40.569108,
+          -4.270145
+        ]
+      ],
+      "km": 21.88,
+      "gain": 881,
+      "difficulty": "Difícil",
+      "description": "Itinerario circular. Consulta los puntos de paso en el track.",
+      "scenic": true
+    },
+    {
+      "id": "wk8576415",
+      "name": "Machota Baja y Machota Alta desde Zarzalejo",
+      "zone": "Zarzalejo",
+      "region": "Guadarrama y alrededores",
+      "subzones": [
+        "Sierra Oeste"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/zarzalejo-la-machota-baja-y-alta-el-fraile-zarzalejo-8576415",
+      "points": [
+        [
+          "Zarzalejo · inicio del track",
+          40.549078,
+          -4.180188
+        ]
+      ],
+      "km": 9.55,
+      "gain": 462,
+      "difficulty": "Fácil",
+      "description": "Itinerario circular. Consulta los puntos de paso en el track.",
+      "scenic": true
+    },
+    {
+      "id": "wk26206200",
+      "name": "Boca del Asno y Pesquerías Reales",
+      "zone": "Valsaín",
+      "region": "Guadarrama y alrededores",
+      "subzones": [
+        "Valsaín y La Granja"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/circular-boca-del-asno-pesquerias-reales-puente-de-los-canales-los-asientos-banos-de-venus-puente-d-26206200",
+      "points": [
+        [
+          "Valsaín · inicio del track",
+          40.844925,
+          -4.025832
+        ]
+      ],
+      "km": 14.31,
+      "gain": 204,
+      "difficulty": "Fácil",
+      "description": "Itinerario circular. Consulta los puntos de paso en el track.",
+      "scenic": true
+    },
+    {
+      "id": "wk241881321",
+      "name": "Chorro Grande desde La Granja",
+      "zone": "Real Sitio de San Ildefonso",
+      "region": "Guadarrama y alrededores",
+      "subzones": [
+        "Valsaín y La Granja"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/paseo-otonal-hacia-la-cascada-del-chorro-grande-desde-la-granja-de-san-ildefonso-241881321",
+      "points": [
+        [
+          "Real Sitio de San Ildefonso · inicio del track",
+          40.899948,
+          -3.993732
+        ]
+      ],
+      "km": 5,
+      "gain": 240,
+      "difficulty": "Moderada",
+      "description": "Itinerario circular. Consulta los puntos de paso en el track.",
+      "scenic": true
+    },
+    {
+      "id": "wk12494432",
+      "name": "Los Galayos y refugio Victory",
+      "zone": "Guisando",
+      "region": "Sierra de Gredos",
+      "subzones": [
+        "Gredos sur y Valle del Tiétar"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/carril-de-los-galayos-refugio-victory-desde-nogal-del-barranco-12494432",
+      "points": [
+        [
+          "Guisando · inicio del track",
+          40.234316,
+          -5.162028
+        ]
+      ],
+      "km": 10.04,
+      "gain": 867,
+      "difficulty": "Moderada",
+      "description": "Itinerario de ida y vuelta. Consulta los puntos de paso en el track.",
+      "scenic": true
+    },
+    {
+      "id": "wk11413598",
+      "name": "Garganta de Bohoyo y Sierra Llana",
+      "zone": "Bohoyo",
+      "region": "Sierra de Gredos",
+      "subzones": [
+        "Gredos occidental"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/garganta-de-bohoyo-sierra-llana-bohoyo-en-sierra-de-gredos-11413598",
+      "points": [
+        [
+          "Bohoyo · inicio del track",
+          40.309556,
+          -5.425481
+        ]
+      ],
+      "km": 24.52,
+      "gain": 1144,
+      "difficulty": "Difícil",
+      "description": "Itinerario circular. Consulta los puntos de paso en el track.",
+      "scenic": true
+    },
+    {
+      "id": "wk17540904",
+      "name": "Laguna de la Nava por la garganta de la Nava",
+      "zone": "Nava del Barco",
+      "region": "Sierra de Gredos",
+      "subzones": [
+        "Gredos occidental"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/laguna-de-la-nava-por-garganta-de-la-nava-gredos-17540904",
+      "points": [
+        [
+          "Nava del Barco · inicio del track",
+          40.289168,
+          -5.543908
+        ]
+      ],
+      "km": 19.19,
+      "gain": 770,
+      "difficulty": "Moderada",
+      "description": "Itinerario de ida y vuelta. Consulta los puntos de paso en el track.",
+      "scenic": true
+    },
+    {
+      "id": "wk19608901",
+      "name": "Circular por la Selva de Irati",
+      "zone": "Selva de Irati",
+      "region": "Pirineos",
+      "subzones": [
+        "Navarro"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/selva-de-irati-navarra-19608901",
+      "points": [
+        [
+          "Selva de Irati · inicio del track",
+          42.98878,
+          -1.106821
+        ]
+      ],
+      "km": 9.53,
+      "gain": 262,
+      "difficulty": "Fácil",
+      "description": "Itinerario circular. Consulta los puntos de paso en el track.",
+      "scenic": true
+    },
+    {
+      "id": "wk40554917",
+      "name": "Cascada del Cubo en la Selva de Irati",
+      "zone": "Selva de Irati",
+      "region": "Pirineos",
+      "subzones": [
+        "Navarro"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/selva-de-irati-cascada-del-cubo-40554917",
+      "points": [
+        [
+          "Selva de Irati · inicio del track",
+          42.988439,
+          -1.105906
+        ]
+      ],
+      "km": 10.43,
+      "gain": 307,
+      "difficulty": "Fácil",
+      "description": "Itinerario circular. Consulta los puntos de paso en el track.",
+      "scenic": true
+    },
+    {
+      "id": "wk281156643",
+      "name": "Pla de l’Estany desde Arinsal",
+      "zone": "Arinsal",
+      "region": "Pirineos",
+      "subzones": [
+        "Andorra"
+      ],
+      "country": "Andorra",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/borda-de-la-coruvilla-refugi-del-pla-de-lestany-y-pla-de-lestany-desde-parking-arinsal-281156643",
+      "points": [
+        [
+          "Arinsal · inicio del track",
+          42.577604,
+          1.479429
+        ]
+      ],
+      "km": 7.43,
+      "gain": 520,
+      "difficulty": "Moderada",
+      "description": "Itinerario de ida y vuelta. Consulta los puntos de paso en el track.",
+      "scenic": true
+    },
+    {
+      "id": "wk221510969",
+      "name": "Braña de Mumián",
+      "zone": "Somiedo",
+      "region": "Cordillera Cantábrica",
+      "subzones": [
+        "Montaña asturiana"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/brana-de-mumian-221510969",
+      "points": [
+        [
+          "Somiedo · inicio del track",
+          43.047648,
+          -6.23663
+        ]
+      ],
+      "km": 5.73,
+      "gain": 252,
+      "difficulty": "Fácil",
+      "description": "Itinerario circular. Consulta los puntos de paso en el track.",
+      "scenic": true
+    },
+    {
+      "id": "wk108290120",
+      "name": "Lago del Valle desde Valle de Lago",
+      "zone": "Somiedo",
+      "region": "Cordillera Cantábrica",
+      "subzones": [
+        "Montaña asturiana"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/de-valle-del-lago-al-lago-del-valle-somiedo-108290120",
+      "points": [
+        [
+          "Somiedo · inicio del track",
+          43.070322,
+          -6.194242
+        ]
+      ],
+      "km": 12.66,
+      "gain": 353,
+      "difficulty": "Fácil",
+      "description": "Itinerario de ida y vuelta. Consulta los puntos de paso en el track.",
+      "scenic": true
+    },
+    {
+      "id": "wk232131939",
+      "name": "Pico Gilbo y mirador de Las Biescas",
+      "zone": "Riaño",
+      "region": "Cordillera Cantábrica",
+      "subzones": [
+        "Montaña leonesa"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/pico-gilbo-mirador-de-las-biescas-y-cueva-de-la-vieja-del-monte-desde-parking-pico-gilbo-232131939",
+      "points": [
+        [
+          "Riaño · inicio del track",
+          42.967097,
+          -5.019045
+        ]
+      ],
+      "km": 8.44,
+      "gain": 548,
+      "difficulty": "Difícil",
+      "description": "Itinerario circular. Consulta los puntos de paso en el track.",
+      "scenic": true
+    },
+    {
+      "id": "wk268726841",
+      "name": "Pico Yordas desde Liegos",
+      "zone": "Liegos",
+      "region": "Cordillera Cantábrica",
+      "subzones": [
+        "Montaña leonesa"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/pico-yordas-desde-liegos-268726841",
+      "points": [
+        [
+          "Liegos · inicio del track",
+          43.004372,
+          -5.072523
+        ]
+      ],
+      "km": 12.98,
+      "gain": 810,
+      "difficulty": "Moderada",
+      "description": "Itinerario de ida y vuelta. Consulta los puntos de paso en el track.",
+      "scenic": true
+    },
+    {
+      "id": "wk58429155",
+      "name": "Senda Peña del Oso desde Cervera",
+      "zone": "Cervera de Pisuerga",
+      "region": "Cordillera Cantábrica",
+      "subzones": [
+        "Montaña palentina"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/montana-palentina-prc-p05-senda-pena-del-oso-cervera-de-pisuerga-2a-vez-58429155",
+      "points": [
+        [
+          "Cervera de Pisuerga · inicio del track",
+          42.871812,
+          -4.50295
+        ]
+      ],
+      "km": 14.31,
+      "gain": 380,
+      "difficulty": "Fácil",
+      "description": "Itinerario circular. Consulta los puntos de paso en el track.",
+      "scenic": true
+    },
+    {
+      "id": "wk243576151",
+      "name": "Pampaneira, Bubión y cascada del Poqueira",
+      "zone": "Pampaneira",
+      "region": "Sierra Nevada y alrededores",
+      "subzones": [
+        "Alpujarra"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/sendero-pueblos-del-poqueira-gr-7-e-4-pampaneira-bubion-cascada-del-rio-poqueira-alpujarra-granadin-243576151",
+      "points": [
+        [
+          "Pampaneira · inicio del track",
+          36.939654,
+          -3.361519
+        ]
+      ],
+      "km": 7.84,
+      "gain": 517,
+      "difficulty": "Moderada",
+      "description": "Itinerario circular. Consulta los puntos de paso en el track.",
+      "scenic": true
+    },
+    {
+      "id": "wk186648340",
+      "name": "La Cebadilla y Acequia Alta de Pitres",
+      "zone": "Capileira",
+      "region": "Sierra Nevada y alrededores",
+      "subzones": [
+        "Alpujarra"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/la-cebadilla-cortijo-de-naute-cortijo-de-las-tomas-a-acequia-alta-de-pitres-desde-capileira-186648340",
+      "points": [
+        [
+          "Capileira · inicio del track",
+          36.962388,
+          -3.35909
+        ]
+      ],
+      "km": 18.74,
+      "gain": 1037,
+      "difficulty": "Difícil",
+      "description": "Itinerario circular. Consulta los puntos de paso en el track.",
+      "scenic": true
+    },
+    {
+      "id": "wk246841667",
+      "name": "Trincheras del Maúllo y Cueva del Gato",
+      "zone": "Puerto Lobo",
+      "region": "Sierra Nevada y alrededores",
+      "subzones": [
+        "Sierra de Huétor"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/p-n-sierra-de-huetor-trincheras-zona-sur-maullo-veguillas-y-el-gato-y-cueva-del-gato-desde-puerto-l-246841667",
+      "points": [
+        [
+          "Puerto Lobo · inicio del track",
+          37.237848,
+          -3.532866
+        ]
+      ],
+      "km": 13.37,
+      "gain": 445,
+      "difficulty": "Moderada",
+      "description": "Itinerario circular. Consulta los puntos de paso en el track.",
+      "scenic": true
+    },
+    {
+      "id": "wk35248230",
+      "name": "Cañada del Sereno",
+      "zone": "Sierra de Huétor",
+      "region": "Sierra Nevada y alrededores",
+      "subzones": [
+        "Sierra de Huétor"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/2019-04-14-sierra-de-huetor-canada-del-sereno-35248230",
+      "points": [
+        [
+          "Sierra de Huétor · inicio del track",
+          37.253164,
+          -3.48876
+        ]
+      ],
+      "km": 12.07,
+      "gain": 320,
+      "difficulty": "Fácil",
+      "description": "Itinerario circular. Consulta los puntos de paso en el track.",
+      "scenic": true
+    },
+    {
+      "id": "wk21813357",
+      "name": "El Fuerte desde Frigiliana",
+      "zone": "Frigiliana",
+      "region": "Sierra Nevada y alrededores",
+      "subzones": [
+        "Sierra de Almijara y Tejeda"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/frigiliana-el-fuerte-976-m-sierra-almijara-frigiliana-malaga-01-01-2018-21813357",
+      "points": [
+        [
+          "Frigiliana · inicio del track",
+          36.791174,
+          -3.895295
+        ]
+      ],
+      "km": 8.63,
+      "gain": 683,
+      "difficulty": "Moderada",
+      "description": "Itinerario de ida y vuelta. Consulta los puntos de paso en el track.",
+      "scenic": true
+    },
+    {
+      "id": "wk251851767",
+      "name": "Río Higuerón y Cruz de Pinto",
+      "zone": "Frigiliana",
+      "region": "Sierra Nevada y alrededores",
+      "subzones": [
+        "Sierra de Almijara y Tejeda"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/rio-higueron-y-cruz-de-pinto-desde-frigiliana-251851767",
+      "points": [
+        [
+          "Frigiliana · inicio del track",
+          36.79116,
+          -3.895013
+        ]
+      ],
+      "km": 10.34,
+      "gain": 473,
+      "difficulty": "Moderada",
+      "description": "Itinerario circular. Consulta los puntos de paso en el track.",
+      "scenic": true
+    },
+    {
+      "id": "wk234518832",
+      "name": "Pico Ocejón y Chorreras de Despeñalagua",
+      "zone": "Valverde de los Arroyos",
+      "region": "Otras zonas",
+      "subzones": [
+        "Sierra de Ayllón"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/chorrera-de-despenalagua-ocejoncillo-y-pico-ocejon-desde-parking-valverde-de-los-arroyos-sierra-de-234518832",
+      "points": [
+        [
+          "Valverde de los Arroyos · inicio del track",
+          41.131686,
+          -3.232328
+        ]
+      ],
+      "km": 14.27,
+      "gain": 841,
+      "difficulty": "Moderada",
+      "description": "Itinerario de ida y vuelta. Consulta los puntos de paso en el track.",
+      "scenic": true
+    },
+    {
+      "id": "wk218304473",
+      "name": "Circular de la Ciudad Encantada",
+      "zone": "Ciudad Encantada",
+      "region": "Otras zonas",
+      "subzones": [
+        "Serranía de Cuenca"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/la-ciudad-encantada-de-cuenca-218304473",
+      "points": [
+        [
+          "Ciudad Encantada · inicio del track",
+          40.20588,
+          -2.005847
+        ]
+      ],
+      "km": 3.41,
+      "gain": 36,
+      "difficulty": "Fácil",
+      "description": "Itinerario circular. Consulta los puntos de paso en el track.",
+      "scenic": true
+    },
+    {
+      "id": "wk9055845",
+      "name": "Ciudad Encantada y mirador de Uña",
+      "zone": "Ciudad Encantada",
+      "region": "Otras zonas",
+      "subzones": [
+        "Serranía de Cuenca"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/ciudad-encantada-tinada-de-la-radilla-puntal-del-simarillo-la-muela-mirador-de-una-9055845",
+      "points": [
+        [
+          "Ciudad Encantada · inicio del track",
+          40.206564,
+          -2.005592
+        ]
+      ],
+      "km": 10.52,
+      "gain": 138,
+      "difficulty": "Moderada",
+      "description": "Itinerario circular. Consulta los puntos de paso en el track.",
+      "scenic": true
+    },
+    {
+      "id": "wk60383456",
+      "name": "Barranco del Horcajo y salto del Molino",
+      "zone": "Cañada Espinosa",
+      "region": "Otras zonas",
+      "subzones": [
+        "Alto Tajo"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/bco-del-horcajo-puente-de-martinete-salto-del-molino-portillo-del-trabuco-circular-desde-collado-de-60383456",
+      "points": [
+        [
+          "Cañada Espinosa · inicio del track",
+          40.558519,
+          -1.955179
+        ]
+      ],
+      "km": 23.58,
+      "gain": 764,
+      "difficulty": "Moderada",
+      "description": "Itinerario circular. Consulta los puntos de paso en el track.",
+      "scenic": true
+    },
+    {
+      "id": "wk182629233",
+      "name": "Puente Martinete y barranco del Horcajo",
+      "zone": "Peralejos de las Truchas",
+      "region": "Otras zonas",
+      "subzones": [
+        "Alto Tajo"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/peralejos-de-las-truchas-barranco-del-horcajo-182629233",
+      "points": [
+        [
+          "Peralejos de las Truchas · inicio del track",
+          40.599072,
+          -1.953672
+        ]
+      ],
+      "km": 7.85,
+      "gain": 345,
+      "difficulty": "Moderada",
+      "description": "Itinerario circular. Consulta los puntos de paso en el track.",
+      "scenic": true
+    },
+    {
+      "id": "wk193604031",
+      "name": "Lac Blanc y refugio Péclet-Polset",
+      "zone": "Pralognan-la-Vanoise",
+      "region": "Alpes franceses",
+      "subzones": [
+        "Vanoise"
+      ],
+      "country": "Francia",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/alpes-franceses-pralognan-la-vanoise-lac-blanc-refugio-peclet-polset-193604031",
+      "points": [
+        [
+          "Pralognan-la-Vanoise · inicio del track",
+          45.339248,
+          6.695075
+        ]
+      ],
+      "km": 16.05,
+      "gain": 796,
+      "difficulty": "Fácil",
+      "description": "Itinerario de ida y vuelta. Consulta los puntos de paso en el track.",
+      "scenic": true,
+      "snow": "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche"
+    },
+    {
+      "id": "wk222069990",
+      "name": "De Pralognan al refugio del Col de la Vanoise",
+      "zone": "Pralognan-la-Vanoise",
+      "region": "Alpes franceses",
+      "subzones": [
+        "Vanoise"
+      ],
+      "country": "Francia",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/tour-des-glaciers-de-la-vanoise-etapa-1-5-de-pralognan-a-refugio-du-col-de-la-vanoise-222069990",
+      "points": [
+        [
+          "Pralognan-la-Vanoise · inicio del track",
+          45.383087,
+          6.719585
+        ]
+      ],
+      "km": 8.64,
+      "gain": 1109,
+      "difficulty": "Difícil",
+      "description": "Itinerario lineal. Planifica el regreso. Consulta los puntos de paso en el track.",
+      "scenic": true,
+      "snow": "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche"
+    },
+    {
+      "id": "wk53837471",
+      "name": "Lago Fiorenza y refugio Quintino Sella",
+      "zone": "Pian del Re",
+      "region": "Alpes italianos",
+      "subzones": [
+        "Alpes del Piamonte"
+      ],
+      "country": "Italia",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/pian-del-re-laghi-fiorenza-lago-chiaretto-lago-grande-di-viso-rifugio-quintino-sella-ritorno-53837471",
+      "points": [
+        [
+          "Pian del Re · inicio del track",
+          44.701038,
+          7.095764
+        ]
+      ],
+      "km": 14.1,
+      "gain": 783,
+      "difficulty": "Difícil",
+      "description": "Itinerario de ida y vuelta. Consulta los puntos de paso en el track.",
+      "scenic": true,
+      "snow": "https://aineva.it/bollettini/"
+    },
+    {
+      "id": "wk289214919",
+      "name": "Lagos del Monviso desde Pian della Regina",
+      "zone": "Pian della Regina",
+      "region": "Alpes italianos",
+      "subzones": [
+        "Alpes del Piamonte"
+      ],
+      "country": "Italia",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/pian-della-regina-pian-del-re-lago-fiorenza-lago-chiaretto-lago-lausetto-lago-superiore-pian-del-re-289214919",
+      "points": [
+        [
+          "Pian della Regina · inicio del track",
+          44.700692,
+          7.117622
+        ]
+      ],
+      "km": 15.27,
+      "gain": 1283,
+      "difficulty": "Muy difícil",
+      "description": "Itinerario circular. Consulta los puntos de paso en el track.",
+      "scenic": true,
+      "snow": "https://aineva.it/bollettini/"
+    },
+    {
+      "id": "wk140102859",
+      "name": "Paso Gardena y refugio Puez hacia Selva",
+      "zone": "Passo Gardena",
+      "region": "Dolomitas",
+      "subzones": [
+        "Sella y Alta Badia"
+      ],
+      "country": "Italia",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/ovovia-dantercepies-rif-jimmy-forcella-del-cir-forcella-de-crespeina-altopiano-del-puez-rif-puez-va-140102859",
+      "points": [
+        [
+          "Passo Gardena · inicio del track",
+          46.554353,
+          11.799932
+        ]
+      ],
+      "km": 16.84,
+      "gain": 873,
+      "difficulty": "Moderada",
+      "description": "Itinerario lineal. Planifica el regreso. Consulta los puntos de paso en el track.",
+      "scenic": true,
+      "snow": "https://aineva.it/bollettini/"
+    },
+    {
+      "id": "wk76224563",
+      "name": "Pederü, refugio Fanes y Gran Fanes",
+      "zone": "Pederü",
+      "region": "Dolomitas",
+      "subzones": [
+        "Fanes y Braies"
+      ],
+      "country": "Italia",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/pederu-rifugio-fanes-malga-gran-fanes-76224563",
+      "points": [
+        [
+          "Pederü · inicio del track",
+          46.639122,
+          12.041362
+        ]
+      ],
+      "km": 17.61,
+      "gain": 743,
+      "difficulty": "Fácil",
+      "description": "Itinerario de ida y vuelta. Consulta los puntos de paso en el track.",
+      "scenic": true,
+      "snow": "https://aineva.it/bollettini/"
+    },
+    {
+      "id": "wk244348664",
+      "name": "Capanna Ghiacciaio desde el lago Fedaia",
+      "zone": "Lago di Fedaia",
+      "region": "Dolomitas",
+      "subzones": [
+        "Marmolada"
+      ],
+      "country": "Italia",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/refugio-capanna-ghiacciaio-de-la-marmolada-2-700-m-desde-lago-di-fedaia-dolomitas-alpes-italianos-244348664",
+      "points": [
+        [
+          "Lago di Fedaia · inicio del track",
+          46.457543,
+          11.864891
+        ]
+      ],
+      "km": 5.41,
+      "gain": 581,
+      "difficulty": "Difícil",
+      "description": "Itinerario circular. Consulta los puntos de paso en el track.",
+      "scenic": true,
+      "snow": "https://aineva.it/bollettini/"
+    },
+    {
+      "id": "wk111409271",
+      "name": "Refugio Contrin desde Penia",
+      "zone": "Penia",
+      "region": "Dolomitas",
+      "subzones": [
+        "Marmolada"
+      ],
+      "country": "Italia",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/penia-rifugio-contrin-111409271",
+      "points": [
+        [
+          "Penia · inicio del track",
+          46.456427,
+          11.800766
+        ]
+      ],
+      "km": 13.74,
+      "gain": 555,
+      "difficulty": "Moderada",
+      "description": "Itinerario de ida y vuelta. Consulta los puntos de paso en el track.",
+      "scenic": true,
+      "snow": "https://aineva.it/bollettini/"
+    },
+    {
+      "id": "wk248555902",
+      "name": "Silla de Felipe II desde el bosque de la Herrería · variante corta",
+      "zone": "Abantos y El Escorial",
+      "region": "Guadarrama y alrededores",
+      "subzones": [
+        "Abantos y El Escorial"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-a-pie/san-lorenzo-de-el-escorial-silla-felipe-ii-248555902",
+      "points": [
+        [
+          "Inicio del track · Abantos y El Escorial",
+          40.575071,
+          -4.152563
+        ]
+      ],
+      "km": 2.57,
+      "gain": 99,
+      "difficulty": "Fácil",
+      "description": "Itinerario circular. Consulta los puntos de paso en el track."
+    },
+    {
+      "id": "wk229847363",
+      "name": "Camorritos y apeadero de Siete Picos",
+      "zone": "Cercedilla y Fuenfría",
+      "region": "Guadarrama y alrededores",
+      "subzones": [
+        "Cercedilla y Fuenfría"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/camorritos-a-apeadero-de-siete-picos-cercedilla-com-de-madrid-229847363",
+      "points": [
+        [
+          "Inicio del track · Cercedilla y Fuenfría",
+          40.755928,
+          -4.0481
+        ]
+      ],
+      "km": 5.75,
+      "gain": 140,
+      "difficulty": "Fácil",
+      "description": "Itinerario circular. Consulta los puntos de paso en el track."
+    },
+    {
+      "id": "wk3916167",
+      "name": "Laguna Grande de Peñalara · ida y vuelta corta",
+      "zone": "Cotos y Peñalara",
+      "region": "Guadarrama y alrededores",
+      "subzones": [
+        "Cotos y Peñalara"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-a-pie/laguna-grande-de-penalara-desde-el-puerto-de-cotos-3916167",
+      "points": [
+        [
+          "Inicio del track · Cotos y Peñalara",
+          40.823435,
+          -3.959627
+        ]
+      ],
+      "km": 3.49,
+      "gain": 210,
+      "difficulty": "Fácil",
+      "description": "Consulta el trazado publicado y la información del parque antes de salir."
+    },
+    {
+      "id": "wk4761363",
+      "name": "Lagunas de Peñalara por el sendero de Cotos",
+      "zone": "Cotos y Peñalara",
+      "region": "Guadarrama y alrededores",
+      "subzones": [
+        "Cotos y Peñalara"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-a-pie/lagunas-de-penalara-laguna-grande-penalara-desde-puerto-de-cotos-4761363",
+      "points": [
+        [
+          "Inicio del track · Cotos y Peñalara",
+          40.823371,
+          -3.959811
+        ]
+      ],
+      "km": 6.75,
+      "gain": 279,
+      "difficulty": "Fácil",
+      "description": "Itinerario circular. Consulta los puntos de paso en el track."
+    },
+    {
+      "id": "wk13398450",
+      "name": "Laguna Grande de Peñalara por el refugio Zabala",
+      "zone": "Cotos y Peñalara",
+      "region": "Guadarrama y alrededores",
+      "subzones": [
+        "Cotos y Peñalara"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-a-pie/laguna-grande-penalara-por-refugio-zabala-13398450",
+      "points": [
+        [
+          "Inicio del track · Cotos y Peñalara",
+          40.823118,
+          -3.958855
+        ]
+      ],
+      "km": 7.41,
+      "gain": 309,
+      "difficulty": "Fácil",
+      "description": "Itinerario circular. Consulta los puntos de paso en el track."
+    },
+    {
+      "id": "wk268295477",
+      "name": "Garganta de la Camorza desde El Tranco",
+      "zone": "La Pedriza y Los Porrones",
+      "region": "Guadarrama y alrededores",
+      "subzones": [
+        "La Pedriza y Los Porrones"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/mirador-de-la-garganta-de-la-camorza-puente-rio-manzanares-y-brujula-desde-el-tranco-268295477",
+      "points": [
+        [
+          "Inicio del track · La Pedriza y Los Porrones",
+          40.742064,
+          -3.88265
+        ]
+      ],
+      "km": 4.17,
+      "gain": 75,
+      "difficulty": "Fácil",
+      "description": "Itinerario de ida y vuelta. Consulta los puntos de paso en el track."
+    },
+    {
+      "id": "wk5010729",
+      "name": "Cancho de los Muertos y Charca Verde",
+      "zone": "La Pedriza y Los Porrones",
+      "region": "Guadarrama y alrededores",
+      "subzones": [
+        "La Pedriza y Los Porrones"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/circular-pedriza-caliz-cancho-de-los-muertos-charca-verde-la-pedriza-5010729",
+      "points": [
+        [
+          "Inicio del track · La Pedriza y Los Porrones",
+          40.75012,
+          -3.894482
+        ]
+      ],
+      "km": 6.73,
+      "gain": 305,
+      "difficulty": "Fácil",
+      "description": "Itinerario circular. Consulta los puntos de paso en el track."
+    },
+    {
+      "id": "wk13557871",
+      "name": "Cueva del Bandolero y El Elefantito",
+      "zone": "La Pedriza y Los Porrones",
+      "region": "Guadarrama y alrededores",
+      "subzones": [
+        "La Pedriza y Los Porrones"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/pedriza-anterior-arbol-y-cueva-del-bandolero-caracol-el-candelabro-elefantito-p-n-guadarrama-13557871",
+      "points": [
+        [
+          "Inicio del track · La Pedriza y Los Porrones",
+          40.742013,
+          -3.88334
+        ]
+      ],
+      "km": 8.2,
+      "gain": 461,
+      "difficulty": "Moderada",
+      "description": "Itinerario circular. Consulta los puntos de paso en el track."
+    },
+    {
+      "id": "wk269289250",
+      "name": "Puente del Perdón desde Rascafría por el Camino Natural",
+      "zone": "Valle del Lozoya",
+      "region": "Guadarrama y alrededores",
+      "subzones": [
+        "Valle del Lozoya"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-a-pie/circular-rascafria-puente-del-perdon-por-el-camino-natural-269289250",
+      "points": [
+        [
+          "Inicio del track · Valle del Lozoya",
+          40.899439,
+          -3.874979
+        ]
+      ],
+      "km": 4.72,
+      "gain": 31,
+      "difficulty": "Fácil",
+      "description": "Itinerario circular. Consulta los puntos de paso en el track."
+    },
+    {
+      "id": "wk86593145",
+      "name": "Paseo por el Bosque Finlandés",
+      "zone": "Valle del Lozoya",
+      "region": "Guadarrama y alrededores",
+      "subzones": [
+        "Valle del Lozoya"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-a-pie/paseo-otonal-por-el-bosque-finlandes-en-rascafria-86593145",
+      "points": [
+        [
+          "Inicio del track · Valle del Lozoya",
+          40.900934,
+          -3.876989
+        ]
+      ],
+      "km": 5.76,
+      "gain": 28,
+      "difficulty": "Fácil",
+      "description": "Itinerario circular. Consulta los puntos de paso en el track."
+    },
+    {
+      "id": "wk191655575",
+      "name": "El Paular, río Lozoya y Las Presillas",
+      "zone": "Valle del Lozoya",
+      "region": "Guadarrama y alrededores",
+      "subzones": [
+        "Valle del Lozoya"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/2024-11-08-rascafria-otonal-rio-lozoya-bosque-finlandes-a-r-las-presillas-monasterio-el-paular-puen-191655575",
+      "points": [
+        [
+          "Inicio del track · Valle del Lozoya",
+          40.901872,
+          -3.877492
+        ]
+      ],
+      "km": 8.97,
+      "gain": 48,
+      "difficulty": "Fácil",
+      "description": "Itinerario circular. Consulta los puntos de paso en el track."
+    },
+    {
+      "id": "wk198981758",
+      "name": "Convento de San Antonio y collado de la Cabeza",
+      "zone": "La Cabrera",
+      "region": "Guadarrama y alrededores",
+      "subzones": [
+        "La Cabrera"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/monasterio-de-san-julian-y-san-antonio-collado-de-la-cabeza-circular-198981758",
+      "points": [
+        [
+          "Inicio del track · La Cabrera",
+          40.867183,
+          -3.636532
+        ]
+      ],
+      "km": 4.53,
+      "gain": 156,
+      "difficulty": "Fácil",
+      "description": "Itinerario circular. Consulta los puntos de paso en el track."
+    },
+    {
+      "id": "wk229569844",
+      "name": "Laguna de Valdemanco y necrópolis Tumba del Moro",
+      "zone": "La Cabrera",
+      "region": "Guadarrama y alrededores",
+      "subzones": [
+        "La Cabrera"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/laguna-de-valdemanco-y-necropolis-tumba-del-moro-desde-la-cabrera-229569844",
+      "points": [
+        [
+          "Inicio del track · La Cabrera",
+          40.861138,
+          -3.620337
+        ]
+      ],
+      "km": 8.46,
+      "gain": 146,
+      "difficulty": "Moderada",
+      "description": "Itinerario circular. Consulta los puntos de paso en el track."
+    },
+    {
+      "id": "wk154172823",
+      "name": "Ruta arqueológica del Cerro de la Cabeza",
+      "zone": "La Cabrera",
+      "region": "Guadarrama y alrededores",
+      "subzones": [
+        "La Cabrera"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/ruta-arqueologica-la-cabrera-circular-convento-s-antonio-castro-del-cerro-de-la-cabeza-y-necropolis-154172823",
+      "points": [
+        [
+          "Inicio del track · La Cabrera",
+          40.862815,
+          -3.61583
+        ]
+      ],
+      "km": 8.73,
+      "gain": 294,
+      "difficulty": "Fácil",
+      "description": "Itinerario circular. Consulta los puntos de paso en el track."
+    },
+    {
+      "id": "wk289138470",
+      "name": "Senda de los Oficios de la Vida en La Hiruela",
+      "zone": "Sierra Norte",
+      "region": "Guadarrama y alrededores",
+      "subzones": [
+        "Sierra Norte"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/senda-de-los-oficios-de-la-vida-la-hiruela-sierra-del-rincon-289138470",
+      "points": [
+        [
+          "Inicio del track · Sierra Norte",
+          41.07794,
+          -3.45462
+        ]
+      ],
+      "km": 3.08,
+      "gain": 117,
+      "difficulty": "Fácil",
+      "description": "Itinerario circular. Consulta los puntos de paso en el track."
+    },
+    {
+      "id": "wk194097134",
+      "name": "Senda de los Pescadores junto al Jarama",
+      "zone": "Sierra Norte",
+      "region": "Guadarrama y alrededores",
+      "subzones": [
+        "Sierra Norte"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/2024-11-06-hayedo-de-montejo-al-otro-lado-del-rio-jarama-por-el-sendero-de-los-pescadores-de-guadal-194097134",
+      "points": [
+        [
+          "Inicio del track · Sierra Norte",
+          41.102714,
+          -3.490844
+        ]
+      ],
+      "km": 5.85,
+      "gain": 100,
+      "difficulty": "Fácil",
+      "description": "Itinerario circular. Consulta los puntos de paso en el track."
+    },
+    {
+      "id": "wk97589364",
+      "name": "La Hiruela · variante larga de la Senda de los Oficios",
+      "zone": "Sierra Norte",
+      "region": "Guadarrama y alrededores",
+      "subzones": [
+        "Sierra Norte"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/senda-los-oficios-de-la-vida-la-hiruela-97589364",
+      "points": [
+        [
+          "Inicio del track · Sierra Norte",
+          41.077943,
+          -3.454581
+        ]
+      ],
+      "km": 9.4,
+      "gain": 244,
+      "difficulty": "Moderada",
+      "description": "Itinerario circular. Consulta los puntos de paso en el track."
+    },
+    {
+      "id": "wk91834098",
+      "name": "Calleja de la Gargantilla en Zarzalejo",
+      "zone": "Sierra Oeste",
+      "region": "Guadarrama y alrededores",
+      "subzones": [
+        "Sierra Oeste"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-a-pie/zarzalejo-ruta-2-calleja-de-la-gargantilla-o-camino-del-canillo-91834098",
+      "points": [
+        [
+          "Inicio del track · Sierra Oeste",
+          40.547998,
+          -4.179741
+        ]
+      ],
+      "km": 2.32,
+      "gain": 88,
+      "difficulty": "Fácil",
+      "description": "Itinerario circular. Consulta los puntos de paso en el track."
+    },
+    {
+      "id": "wk15603204",
+      "name": "Ruta de la Memoria en Fresnedillas",
+      "zone": "Sierra Oeste",
+      "region": "Guadarrama y alrededores",
+      "subzones": [
+        "Sierra Oeste"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-a-pie/fresnedillas-de-la-oliva-ruta-de-la-memoria-15603204",
+      "points": [
+        [
+          "Inicio del track · Sierra Oeste",
+          40.487122,
+          -4.171033
+        ]
+      ],
+      "km": 5.42,
+      "gain": 82,
+      "difficulty": "Fácil",
+      "description": "Itinerario circular. Consulta los puntos de paso en el track."
+    },
+    {
+      "id": "wk34591949",
+      "name": "Pesquerías Reales · variante corta de bosque",
+      "zone": "Valsaín y La Granja",
+      "region": "Guadarrama y alrededores",
+      "subzones": [
+        "Valsaín y La Granja"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-a-pie/senda-de-las-pesquerias-reales-parque-nacional-sierra-de-guadarrama-bano-de-bosque-34591949",
+      "points": [
+        [
+          "Inicio del track · Valsaín y La Granja",
+          40.845369,
+          -4.027058
+        ]
+      ],
+      "km": 6.2,
+      "gain": 70,
+      "difficulty": "Fácil",
+      "description": "Itinerario circular. Consulta los puntos de paso en el track."
+    },
+    {
+      "id": "wk94888103",
+      "name": "Pesquerías Reales desde el embalse del Pontón Alto",
+      "zone": "Valsaín y La Granja",
+      "region": "Guadarrama y alrededores",
+      "subzones": [
+        "Valsaín y La Granja"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-a-pie/valsain-desde-embalse-ponton-alto-por-pesquerias-reales-94888103",
+      "points": [
+        [
+          "Inicio del track · Valsaín y La Granja",
+          40.903962,
+          -4.030089
+        ]
+      ],
+      "km": 8.96,
+      "gain": 84,
+      "difficulty": "Fácil",
+      "description": "Itinerario circular. Consulta los puntos de paso en el track."
+    },
+    {
+      "id": "wk14276413",
+      "name": "Garganta de Valdeascas",
+      "zone": "Gredos norte",
+      "region": "Sierra de Gredos",
+      "subzones": [
+        "Gredos norte"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/garganta-de-valdeascas-parque-natural-de-la-sierra-de-gredos-avila-07-ago-2016-14276413",
+      "points": [
+        [
+          "Inicio del track · Gredos norte",
+          40.338031,
+          -5.130278
+        ]
+      ],
+      "km": 7.8,
+      "gain": 170,
+      "difficulty": "Fácil",
+      "description": "Itinerario de ida y vuelta. Consulta los puntos de paso en el track."
+    },
+    {
+      "id": "wk175570136",
+      "name": "Embalse de Riocuevas desde Arenas de San Pedro",
+      "zone": "Gredos sur y Valle del Tiétar",
+      "region": "Sierra de Gredos",
+      "subzones": [
+        "Gredos sur y Valle del Tiétar"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/2024-06-14-arenas-de-san-pedro-monumental-puentes-castillo-iglesia-palacio-sendero-del-embalse-de-r-175570136",
+      "points": [
+        [
+          "Inicio del track · Gredos sur y Valle del Tiétar",
+          40.210457,
+          -5.092427
+        ]
+      ],
+      "km": 6.96,
+      "gain": 62,
+      "difficulty": "Fácil",
+      "description": "Itinerario circular. Consulta los puntos de paso en el track."
+    },
+    {
+      "id": "wk42642339",
+      "name": "Senda de Triana y mirador del Lancharón",
+      "zone": "Gredos sur y Valle del Tiétar",
+      "region": "Sierra de Gredos",
+      "subzones": [
+        "Gredos sur y Valle del Tiétar"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/sendero-triana-mirador-del-lancharon-la-siruela-valle-del-tietar-arenas-de-san-pedro-avila-42642339",
+      "points": [
+        [
+          "Inicio del track · Gredos sur y Valle del Tiétar",
+          40.209692,
+          -5.091432
+        ]
+      ],
+      "km": 7.48,
+      "gain": 267,
+      "difficulty": "Fácil",
+      "description": "Itinerario circular. Consulta los puntos de paso en el track."
+    },
+    {
+      "id": "wk175415913",
+      "name": "Berrocal de Nava del Barco",
+      "zone": "Gredos occidental",
+      "region": "Sierra de Gredos",
+      "subzones": [
+        "Gredos occidental"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/2024-06-18-berrocal-de-nava-del-barco-avila-lugar-interes-geologico-parque-regional-de-sierra-de-gr-175415913",
+      "points": [
+        [
+          "Inicio del track · Gredos occidental",
+          40.293238,
+          -5.537087
+        ]
+      ],
+      "km": 4.43,
+      "gain": 158,
+      "difficulty": "Fácil",
+      "description": "Itinerario circular. Consulta los puntos de paso en el track."
+    },
+    {
+      "id": "wk91719328",
+      "name": "El Barco de Ávila, La Carrera y Navatejares",
+      "zone": "Gredos occidental",
+      "region": "Sierra de Gredos",
+      "subzones": [
+        "Gredos occidental"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-a-pie/el-barco-de-avila-la-carrera-navatejares-91719328",
+      "points": [
+        [
+          "Inicio del track · Gredos occidental",
+          40.35415,
+          -5.542674
+        ]
+      ],
+      "km": 5.34,
+      "gain": 50,
+      "difficulty": "Fácil",
+      "description": "Itinerario lineal. Planifica el regreso. Consulta los puntos de paso en el track."
+    },
+    {
+      "id": "wk33619034",
+      "name": "Refugio de Navacasera desde Nava del Barco",
+      "zone": "Gredos occidental",
+      "region": "Sierra de Gredos",
+      "subzones": [
+        "Gredos occidental"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-a-pie/gredos-nava-del-barco-refugio-navacasera-33619034",
+      "points": [
+        [
+          "Inicio del track · Gredos occidental",
+          40.289658,
+          -5.542442
+        ]
+      ],
+      "km": 8.77,
+      "gain": 263,
+      "difficulty": "Fácil",
+      "description": "Itinerario de ida y vuelta. Consulta los puntos de paso en el track."
+    },
+    {
+      "id": "wk65618906",
+      "name": "Senda del río Urbeltza en Irati",
+      "zone": "Navarro",
+      "region": "Pirineos",
+      "subzones": [
+        "Navarro"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/sl-na-62a-senda-del-rio-urbeltza-pirineo-selva-de-irati-valle-salazar-navarra-65618906",
+      "points": [
+        [
+          "Inicio del track · Navarro",
+          42.988511,
+          -1.105678
+        ]
+      ],
+      "km": 3.36,
+      "gain": 70,
+      "difficulty": "Fácil",
+      "description": "Itinerario circular. Consulta los puntos de paso en el track."
+    },
+    {
+      "id": "wk223375090",
+      "name": "Pasarelas y miradores de Panticosa",
+      "zone": "Aragonés",
+      "region": "Pirineos",
+      "subzones": [
+        "Aragonés"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-a-pie/espectaculares-pasarelas-voladas-de-panticosa-bunkers-miradores-y-bonito-pueblo-de-panticosa-pirine-223375090",
+      "points": [
+        [
+          "Inicio del track · Aragonés",
+          42.723733,
+          -0.283708
+        ]
+      ],
+      "km": 2.94,
+      "gain": 134,
+      "difficulty": "Fácil",
+      "description": "Consulta el horario y las condiciones de apertura de las pasarelas."
+    },
+    {
+      "id": "wk185636222",
+      "name": "Sant Maurici desde Prat de Pierró",
+      "zone": "Espot · Prat de Pierró",
+      "region": "Pirineos",
+      "subzones": [
+        "Catalán"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/estany-de-sant-maurici-desde-parking-prat-pierro-185636222",
+      "points": [
+        [
+          "Inicio del track · Espot · Prat de Pierró",
+          42.584653,
+          1.047159
+        ]
+      ],
+      "km": 8.19,
+      "gain": 393,
+      "difficulty": "Fácil",
+      "description": "Ida y vuelta al lago desde el aparcamiento de Prat de Pierró."
+    },
+    {
+      "id": "wk19029451",
+      "name": "Boí, Durro y Barruera",
+      "zone": "Vall de Boí",
+      "region": "Pirineos",
+      "subzones": [
+        "Catalán"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/boi-durro-barruera-19029451",
+      "points": [
+        [
+          "Inicio del track · Vall de Boí",
+          42.52147,
+          0.834663
+        ]
+      ],
+      "km": 10.55,
+      "gain": 396,
+      "difficulty": "Fácil",
+      "description": "Itinerario por tres pueblos del valle. Consulta en la ficha el punto de inicio y el regreso."
+    },
+    {
+      "id": "wk18618513",
+      "name": "Sant Maurici y lago de la Ratera desde el refugio Ernest Mallafré",
+      "zone": "Catalán",
+      "region": "Pirineos",
+      "subzones": [
+        "Catalán"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/vuelta-al-lago-de-san-mauricio-cascada-y-laguna-de-la-ratera-desde-el-refugio-ernest-mallafre-18618513",
+      "points": [
+        [
+          "Inicio del track · Catalán",
+          42.578808,
+          1.009073
+        ]
+      ],
+      "km": 7.25,
+      "gain": 269,
+      "difficulty": "Fácil",
+      "description": "El track empieza en el refugio Ernest Mallafré. Planifica el acceso por separado."
+    },
+    {
+      "id": "wk40963033",
+      "name": "Camino del circo de Gavarnie",
+      "zone": "Francés",
+      "region": "Pirineos",
+      "subzones": [
+        "Francés"
+      ],
+      "country": "Francia",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/paseo-por-el-camino-del-circo-de-gavarnie-hotel-du-cirque-p-n-de-los-pirineos-gavarnie-gedre-franci-40963033",
+      "points": [
+        [
+          "Inicio del track · Francés",
+          42.73163,
+          -0.007902
+        ]
+      ],
+      "km": 8.85,
+      "gain": 388,
+      "difficulty": "Fácil",
+      "description": "Itinerario de ida y vuelta. Consulta los puntos de paso en el track.",
+      "snow": "https://meteofrance.com/meteo-montagne/pyrenees"
+    },
+    {
+      "id": "wk168161799",
+      "name": "Circo de Gavarnie por la meseta de Bellevue",
+      "zone": "Francés",
+      "region": "Pirineos",
+      "subzones": [
+        "Francés"
+      ],
+      "country": "Francia",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-a-pie/circo-de-gavarnie-por-la-meseta-de-bellevue-168161799",
+      "points": [
+        [
+          "Inicio del track · Francés",
+          42.73174,
+          -0.009427
+        ]
+      ],
+      "km": 7.86,
+      "gain": 338,
+      "difficulty": "Fácil",
+      "description": "Itinerario circular. Consulta los puntos de paso en el track.",
+      "snow": "https://meteofrance.com/meteo-montagne/pyrenees"
+    },
+    {
+      "id": "wk151469547",
+      "name": "Castillo de Sainte-Marie desde Luz-Saint-Sauveur",
+      "zone": "Francés",
+      "region": "Pirineos",
+      "subzones": [
+        "Francés"
+      ],
+      "country": "Francia",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/chateau-sainte-marie-et-pont-napoleon-depuis-luz-saint-sauveur-151469547",
+      "points": [
+        [
+          "Inicio del track · Francés",
+          42.873625,
+          -0.001672
+        ]
+      ],
+      "km": 10.11,
+      "gain": 444,
+      "difficulty": "Fácil",
+      "description": "Itinerario circular. Consulta los puntos de paso en el track.",
+      "snow": "https://meteofrance.com/meteo-montagne/pyrenees"
+    },
+    {
+      "id": "wk184418397",
+      "name": "Tomb de les Neres desde Ordino",
+      "zone": "Andorra",
+      "region": "Pirineos",
+      "subzones": [
+        "Andorra"
+      ],
+      "country": "Andorra",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/tomb-de-les-neres-ordino-andorra-184418397",
+      "points": [
+        [
+          "Inicio del track · Andorra",
+          42.556061,
+          1.57173
+        ]
+      ],
+      "km": 7.62,
+      "gain": 269,
+      "difficulty": "Moderada",
+      "description": "Itinerario circular. Consulta los puntos de paso en el track."
+    },
+    {
+      "id": "wk82277304",
+      "name": "Lagos de Covadonga · recorrido corto",
+      "zone": "Picos de Europa",
+      "region": "Cordillera Cantábrica",
+      "subzones": [
+        "Picos de Europa"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/lagos-de-covadonga-82277304",
+      "points": [
+        [
+          "Inicio del track · Picos de Europa",
+          43.275951,
+          -4.985904
+        ]
+      ],
+      "km": 3.43,
+      "gain": 116,
+      "difficulty": "Fácil",
+      "description": "Itinerario circular. Consulta los puntos de paso en el track."
+    },
+    {
+      "id": "wk19977648",
+      "name": "Lagos de Covadonga por el bosque del Palomberu",
+      "zone": "Picos de Europa",
+      "region": "Cordillera Cantábrica",
+      "subzones": [
+        "Picos de Europa"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/circular-lagos-de-covadonga-lago-ercina-bosque-palomberu-lago-enol-19977648",
+      "points": [
+        [
+          "Inicio del track · Picos de Europa",
+          43.276927,
+          -4.985433
+        ]
+      ],
+      "km": 7,
+      "gain": 204,
+      "difficulty": "Fácil",
+      "description": "Itinerario circular. Consulta los puntos de paso en el track."
+    },
+    {
+      "id": "wk46887898",
+      "name": "Braña de Sousas desde Valle de Lago",
+      "zone": "Montaña asturiana",
+      "region": "Cordillera Cantábrica",
+      "subzones": [
+        "Montaña asturiana"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/valle-de-lago-1-240-brana-de-sousas-1-475-parque-natural-de-somiedo-46887898",
+      "points": [
+        [
+          "Inicio del track · Montaña asturiana",
+          43.070292,
+          -6.194523
+        ]
+      ],
+      "km": 6.74,
+      "gain": 284,
+      "difficulty": "Fácil",
+      "description": "Itinerario de ida y vuelta. Consulta los puntos de paso en el track."
+    },
+    {
+      "id": "wk112048115",
+      "name": "Cueva de la Vieja del Monte",
+      "zone": "Montaña leonesa",
+      "region": "Cordillera Cantábrica",
+      "subzones": [
+        "Montaña leonesa"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-a-pie/cueva-de-la-vieja-del-monte-anthercas-112048115",
+      "points": [
+        [
+          "Inicio del track · Montaña leonesa",
+          42.967845,
+          -5.031229
+        ]
+      ],
+      "km": 3.42,
+      "gain": 90,
+      "difficulty": "Fácil",
+      "description": "Itinerario lineal. Planifica el regreso. Consulta los puntos de paso en el track."
+    },
+    {
+      "id": "wk82657198",
+      "name": "Senda Mitológica Leonesa en Carande",
+      "zone": "Montaña leonesa",
+      "region": "Cordillera Cantábrica",
+      "subzones": [
+        "Montaña leonesa"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/carande-senda-mitologica-leonesa-riano-82657198",
+      "points": [
+        [
+          "Inicio del track · Montaña leonesa",
+          42.948327,
+          -5.019492
+        ]
+      ],
+      "km": 6.25,
+      "gain": 259,
+      "difficulty": "Fácil",
+      "description": "Itinerario circular. Consulta los puntos de paso en el track."
+    },
+    {
+      "id": "wk220572732",
+      "name": "Robles monumentales de Lario",
+      "zone": "Montaña leonesa",
+      "region": "Cordillera Cantábrica",
+      "subzones": [
+        "Montaña leonesa"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/lario-pr-31-robles-monumentales-y-chozo-de-monte-ranedo-casa-del-parque-de-valdeburon-anthercas-220572732",
+      "points": [
+        [
+          "Inicio del track · Montaña leonesa",
+          43.040922,
+          -5.09174
+        ]
+      ],
+      "km": 7.19,
+      "gain": 258,
+      "difficulty": "Fácil",
+      "description": "Itinerario circular. Consulta los puntos de paso en el track."
+    },
+    {
+      "id": "wk149070151",
+      "name": "Roblón de Estalaya",
+      "zone": "Montaña palentina",
+      "region": "Cordillera Cantábrica",
+      "subzones": [
+        "Montaña palentina"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/el-roblon-de-estalaya-149070151",
+      "points": [
+        [
+          "Inicio del track · Montaña palentina",
+          42.924256,
+          -4.471935
+        ]
+      ],
+      "km": 4.61,
+      "gain": 155,
+      "difficulty": "Fácil",
+      "description": "Itinerario circular. Consulta los puntos de paso en el track."
+    },
+    {
+      "id": "wk18730611",
+      "name": "Paseo por Las Catifas",
+      "zone": "Sierra Nevada",
+      "region": "Sierra Nevada y alrededores",
+      "subzones": [
+        "Sierra Nevada"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/paseo-por-las-catifas-p-n-de-sierra-nevada-18730611",
+      "points": [
+        [
+          "Inicio del track · Sierra Nevada",
+          37.137785,
+          -3.426849
+        ]
+      ],
+      "km": 4.55,
+      "gain": 243,
+      "difficulty": "Fácil",
+      "description": "Itinerario de ida y vuelta. Consulta los puntos de paso en el track."
+    },
+    {
+      "id": "wk79715351",
+      "name": "Castillejo de Güéjar Sierra",
+      "zone": "Sierra Nevada",
+      "region": "Sierra Nevada y alrededores",
+      "subzones": [
+        "Sierra Nevada"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/guejar-sierra-castillo-de-linza-o-castillejo-79715351",
+      "points": [
+        [
+          "Inicio del track · Sierra Nevada",
+          37.154384,
+          -3.434551
+        ]
+      ],
+      "km": 6.33,
+      "gain": 323,
+      "difficulty": "Fácil",
+      "description": "Itinerario de ida y vuelta. Consulta los puntos de paso en el track."
+    },
+    {
+      "id": "wk92174297",
+      "name": "Cerro del Cerrajón desde El Purche",
+      "zone": "Sierra Nevada",
+      "region": "Sierra Nevada y alrededores",
+      "subzones": [
+        "Sierra Nevada"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/el-cerrajon-cimas-collado-del-cerrajon-cortijo-manolon-el-purche-monachil-92174297",
+      "points": [
+        [
+          "Inicio del track · Sierra Nevada",
+          37.138391,
+          -3.491317
+        ]
+      ],
+      "km": 7.23,
+      "gain": 319,
+      "difficulty": "Moderada",
+      "description": "Itinerario circular. Consulta los puntos de paso en el track."
+    },
+    {
+      "id": "wk243495446",
+      "name": "Paseo por Soportújar",
+      "zone": "Alpujarra",
+      "region": "Sierra Nevada y alrededores",
+      "subzones": [
+        "Alpujarra"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-a-pie/paseo-pueblo-de-las-brujas-soportujar-p-nal-sierra-nevada-granada-243495446",
+      "points": [
+        [
+          "Inicio del track · Alpujarra",
+          36.925782,
+          -3.398772
+        ]
+      ],
+      "km": 2.89,
+      "gain": 70,
+      "difficulty": "Fácil",
+      "description": "Itinerario de ida y vuelta. Consulta los puntos de paso en el track."
+    },
+    {
+      "id": "wk243376866",
+      "name": "Cascadas del barranco del Poqueira",
+      "zone": "Alpujarra",
+      "region": "Sierra Nevada y alrededores",
+      "subzones": [
+        "Alpujarra"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/sendero-saltos-de-agua-y-cascadas-en-el-barranco-del-poqueira-pampaneira-p-n-p-nal-sierra-nevada-gr-243376866",
+      "points": [
+        [
+          "Inicio del track · Alpujarra",
+          36.93997,
+          -3.359452
+        ]
+      ],
+      "km": 5.3,
+      "gain": 224,
+      "difficulty": "Fácil",
+      "description": "Itinerario de ida y vuelta. Consulta los puntos de paso en el track."
+    },
+    {
+      "id": "wk253635741",
+      "name": "Trinchera del Maúllo y pinsapar de la Umbría",
+      "zone": "Sierra de Huétor",
+      "region": "Sierra Nevada y alrededores",
+      "subzones": [
+        "Sierra de Huétor"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/p-n-sierra-de-huetor-sendero-trinchera-del-maullo-pinsapar-del-barranco-de-la-umbria-viznar-granada-253635741",
+      "points": [
+        [
+          "Inicio del track · Sierra de Huétor",
+          37.23847,
+          -3.533425
+        ]
+      ],
+      "km": 8.57,
+      "gain": 364,
+      "difficulty": "Fácil",
+      "description": "Itinerario circular. Consulta los puntos de paso en el track."
+    },
+    {
+      "id": "wk270526318",
+      "name": "Acequia de Lizar y Cruz de Napoleón",
+      "zone": "Sierra de Almijara y Tejeda",
+      "region": "Sierra Nevada y alrededores",
+      "subzones": [
+        "Sierra de Almijara y Tejeda"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/circular-frigiliana-acequia-de-lizar-cruz-de-napoleon-rio-higueron-frigiliana-malaga-21-06-2026-270526318",
+      "points": [
+        [
+          "Inicio del track · Sierra de Almijara y Tejeda",
+          36.791174,
+          -3.895323
+        ]
+      ],
+      "km": 7.09,
+      "gain": 204,
+      "difficulty": "Moderada",
+      "description": "Itinerario circular. Consulta los puntos de paso en el track."
+    },
+    {
+      "id": "wk117393756",
+      "name": "Chorrera de Despeñalagua · variante corta",
+      "zone": "Sierra de Ayllón",
+      "region": "Otras zonas",
+      "subzones": [
+        "Sierra de Ayllón"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/chorrera-de-despenalagua-por-jlg-fos-films-117393756",
+      "points": [
+        [
+          "Inicio del track · Sierra de Ayllón",
+          41.129557,
+          -3.23424
+        ]
+      ],
+      "km": 4.4,
+      "gain": 147,
+      "difficulty": "Fácil",
+      "description": "Itinerario de ida y vuelta. Consulta los puntos de paso en el track."
+    },
+    {
+      "id": "wk194080339",
+      "name": "Hayedo de Tejera Negra · Senda de Carretas",
+      "zone": "Sierra de Ayllón",
+      "region": "Otras zonas",
+      "subzones": [
+        "Sierra de Ayllón"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/2024-11-05-hayedo-de-tejera-negra-sendas-de-carretas-sierra-de-ayllon-parque-natural-sierra-norte-d-194080339",
+      "points": [
+        [
+          "Inicio del track · Sierra de Ayllón",
+          41.235746,
+          -3.349039
+        ]
+      ],
+      "km": 8.94,
+      "gain": 309,
+      "difficulty": "Moderada",
+      "description": "Comprueba si se exige reserva de aparcamiento en Tejera Negra."
+    },
+    {
+      "id": "wk169650619",
+      "name": "Salto de Poveda y laguna de Taravilla",
+      "zone": "Alto Tajo",
+      "region": "Otras zonas",
+      "subzones": [
+        "Alto Tajo"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/poveda-de-la-sierra-el-salto-de-poveda-y-la-laguna-de-taravilla-en-el-parque-natural-del-alto-tajo-169650619",
+      "points": [
+        [
+          "Inicio del track · Alto Tajo",
+          40.651815,
+          -1.986175
+        ]
+      ],
+      "km": 5.82,
+      "gain": 159,
+      "difficulty": "Fácil",
+      "description": "Itinerario circular. Consulta los puntos de paso en el track."
+    },
+    {
+      "id": "wk205589556",
+      "name": "Georruta del Hundido de Armallones desde Ocentejo",
+      "zone": "Alto Tajo",
+      "region": "Otras zonas",
+      "subzones": [
+        "Alto Tajo"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/georuta-ocentejo-hundido-de-armallones-205589556",
+      "points": [
+        [
+          "Inicio del track · Alto Tajo",
+          40.770707,
+          -2.398251
+        ]
+      ],
+      "km": 5.84,
+      "gain": 126,
+      "difficulty": "Fácil",
+      "description": "Itinerario de ida y vuelta. Consulta los puntos de paso en el track."
+    },
+    {
+      "id": "wk114733025",
+      "name": "Cascada del Dard desde Chamonix",
+      "zone": "Chamonix y Mont Blanc",
+      "region": "Alpes franceses",
+      "subzones": [
+        "Chamonix y Mont Blanc"
+      ],
+      "country": "Francia",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/chamonix-cascade-du-dard-chamonix-114733025",
+      "points": [
+        [
+          "Inicio del track · Chamonix y Mont Blanc",
+          45.916464,
+          6.868745
+        ]
+      ],
+      "km": 5.54,
+      "gain": 294,
+      "difficulty": "Fácil",
+      "description": "Itinerario de ida y vuelta. Consulta los puntos de paso en el track.",
+      "snow": "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche"
+    },
+    {
+      "id": "wk3195294",
+      "name": "Lago Bleu desde Plan de l’Aiguille",
+      "zone": "Chamonix y Mont Blanc",
+      "region": "Alpes franceses",
+      "subzones": [
+        "Chamonix y Mont Blanc"
+      ],
+      "country": "Francia",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/hike-plan-de-laiguille-lac-bleu-glacier-edge-4-6-km-3195294",
+      "points": [
+        [
+          "Inicio del track · Chamonix y Mont Blanc",
+          45.901246,
+          6.885401
+        ]
+      ],
+      "km": 4.64,
+      "gain": 371,
+      "difficulty": "Fácil",
+      "description": "El track empieza en Plan de l’Aiguille. Comprueba el acceso por teleférico.",
+      "snow": "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche"
+    },
+    {
+      "id": "wk278170137",
+      "name": "Col de la Vanoise y Lac des Vaches",
+      "zone": "Vanoise",
+      "region": "Alpes franceses",
+      "subzones": [
+        "Vanoise"
+      ],
+      "country": "Francia",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/col-de-la-vanoise-par-le-lac-des-vaches-et-glacier-278170137",
+      "points": [
+        [
+          "Inicio del track · Vanoise",
+          45.3901,
+          6.752142
+        ]
+      ],
+      "km": 4.95,
+      "gain": 482,
+      "difficulty": "Moderada",
+      "description": "Comprueba en el track el punto de inicio exacto y el acceso en altura.",
+      "snow": "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche"
+    },
+    {
+      "id": "wk227618540",
+      "name": "Cascada de la Fraîche desde Les Fontanettes",
+      "zone": "Vanoise",
+      "region": "Alpes franceses",
+      "subzones": [
+        "Vanoise"
+      ],
+      "country": "Francia",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/rut-227618540",
+      "points": [
+        [
+          "Inicio del track · Vanoise",
+          45.379901,
+          6.723762
+        ]
+      ],
+      "km": 6.76,
+      "gain": 398,
+      "difficulty": "Moderada",
+      "description": "Itinerario circular. Consulta los puntos de paso en el track.",
+      "snow": "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche"
+    },
+    {
+      "id": "wk278006783",
+      "name": "De Les Prioux a Pralognan",
+      "zone": "Les Prioux",
+      "region": "Alpes franceses",
+      "subzones": [
+        "Vanoise"
+      ],
+      "country": "Francia",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/prioux-vers-pralognan-278006783",
+      "points": [
+        [
+          "Inicio del track · Les Prioux",
+          45.343037,
+          6.697596
+        ]
+      ],
+      "km": 3.62,
+      "gain": 10,
+      "difficulty": "Fácil",
+      "description": "Tramo lineal por el valle. Organiza el regreso.",
+      "snow": "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche"
+    },
+    {
+      "id": "wk4991640",
+      "name": "Gargantas de las Tines",
+      "zone": "Giffre y Passy",
+      "region": "Alpes franceses",
+      "subzones": [
+        "Giffre y Passy"
+      ],
+      "country": "Francia",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/gorges-de-tines-4991640",
+      "points": [
+        [
+          "Inicio del track · Giffre y Passy",
+          46.056007,
+          6.75783
+        ]
+      ],
+      "km": 3.4,
+      "gain": 83,
+      "difficulty": "Fácil",
+      "description": "Itinerario circular. Consulta los puntos de paso en el track.",
+      "snow": "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche"
+    },
+    {
+      "id": "wk275098679",
+      "name": "Cirque du Fer-à-Cheval hasta Bout du Monde",
+      "zone": "Giffre y Passy",
+      "region": "Alpes franceses",
+      "subzones": [
+        "Giffre y Passy"
+      ],
+      "country": "Francia",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/cirque-du-fer-a-cheval-ruta-clasica-cascadas-le-bout-du-monde-y-pasarelas-275098679",
+      "points": [
+        [
+          "Inicio del track · Giffre y Passy",
+          46.077597,
+          6.838317
+        ]
+      ],
+      "km": 8.34,
+      "gain": 181,
+      "difficulty": "Fácil",
+      "description": "Itinerario circular. Consulta los puntos de paso en el track.",
+      "snow": "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche"
+    },
+    {
+      "id": "wk116493293",
+      "name": "Lago du Pontet desde Villar-d’Arêne",
+      "zone": "Écrins",
+      "region": "Alpes franceses",
+      "subzones": [
+        "Écrins"
+      ],
+      "country": "Francia",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-a-pie/villar-darene-lac-du-pontet-116493293",
+      "points": [
+        [
+          "Inicio del track · Écrins",
+          45.048547,
+          6.345313
+        ]
+      ],
+      "km": 2.12,
+      "gain": 93,
+      "difficulty": "Fácil",
+      "description": "Itinerario circular. Consulta los puntos de paso en el track.",
+      "snow": "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche"
+    },
+    {
+      "id": "wk25933899",
+      "name": "Mirador del Glacier Noir desde Pré de Madame Carle",
+      "zone": "Écrins",
+      "region": "Alpes franceses",
+      "subzones": [
+        "Écrins"
+      ],
+      "country": "Francia",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/ecrins-pre-madame-carle-refugi-cezanne-glacier-noire-balmes-de-francois-blanc-25933899",
+      "points": [
+        [
+          "Inicio del track · Écrins",
+          44.916941,
+          6.415845
+        ]
+      ],
+      "km": 5.02,
+      "gain": 367,
+      "difficulty": "Fácil",
+      "description": "Itinerario de ida y vuelta. Consulta los puntos de paso en el track.",
+      "snow": "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche"
+    },
+    {
+      "id": "wk218340974",
+      "name": "Circular Courmayeur y Verrand",
+      "zone": "Valle de Aosta",
+      "region": "Alpes italianos",
+      "subzones": [
+        "Valle de Aosta"
+      ],
+      "country": "Italia",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/856-courmayeur-anello-verrand-218340974",
+      "points": [
+        [
+          "Inicio del track · Valle de Aosta",
+          45.790485,
+          6.97082
+        ]
+      ],
+      "km": 6.96,
+      "gain": 284,
+      "difficulty": "Moderada",
+      "description": "Circular entre Courmayeur y Verrand.",
+      "snow": "https://aineva.it/bollettini/"
+    },
+    {
+      "id": "wk227093635",
+      "name": "Lago de Miage desde La Visaille",
+      "zone": "Valle de Aosta",
+      "region": "Alpes italianos",
+      "subzones": [
+        "Valle de Aosta"
+      ],
+      "country": "Italia",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/val-veny-lago-del-miage-da-la-visaille-227093635",
+      "points": [
+        [
+          "Inicio del track · Valle de Aosta",
+          45.785638,
+          6.900294
+        ]
+      ],
+      "km": 7.65,
+      "gain": 349,
+      "difficulty": "Fácil",
+      "description": "Itinerario de ida y vuelta. Consulta los puntos de paso en el track.",
+      "snow": "https://aineva.it/bollettini/"
+    },
+    {
+      "id": "wk48587801",
+      "name": "Del Plan Maison al lago Goillet y Cervinia",
+      "zone": "Monte Rosa y Cervino",
+      "region": "Alpes italianos",
+      "subzones": [
+        "Monte Rosa y Cervino"
+      ],
+      "country": "Italia",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/plan-maison-lago-goillet-breuil-cervinia-48587801",
+      "points": [
+        [
+          "Inicio del track · Monte Rosa y Cervino",
+          45.941395,
+          7.655085
+        ]
+      ],
+      "km": 6.61,
+      "gain": 115,
+      "difficulty": "Fácil",
+      "description": "Tramo lineal desde Plan Maison. Comprueba el acceso por remonte.",
+      "snow": "https://aineva.it/bollettini/"
+    },
+    {
+      "id": "wk83368829",
+      "name": "Del refugio Guido Frachey a Saint-Jacques",
+      "zone": "Monte Rosa y Cervino",
+      "region": "Alpes italianos",
+      "subzones": [
+        "Monte Rosa y Cervino"
+      ],
+      "country": "Italia",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/nuestro-monte-rosa-de-resy-refugio-guido-frachey-a-st-jacques-83368829",
+      "points": [
+        [
+          "Inicio del track · Monte Rosa y Cervino",
+          45.865931,
+          7.739002
+        ]
+      ],
+      "km": 2.15,
+      "gain": 16,
+      "difficulty": "Fácil",
+      "description": "El track empieza en el refugio y solo registra el descenso.",
+      "snow": "https://aineva.it/bollettini/"
+    },
+    {
+      "id": "wk182575270",
+      "name": "De Pian della Regina al lago Fiorenza",
+      "zone": "Alpes del Piamonte",
+      "region": "Alpes italianos",
+      "subzones": [
+        "Alpes del Piamonte"
+      ],
+      "country": "Italia",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/da-pian-della-regina-a-lago-fiorenza-182575270",
+      "points": [
+        [
+          "Inicio del track · Alpes del Piamonte",
+          44.70108,
+          7.12535
+        ]
+      ],
+      "km": 4.56,
+      "gain": 452,
+      "difficulty": "Moderada",
+      "description": "Itinerario lineal. Planifica el regreso. Consulta los puntos de paso en el track.",
+      "snow": "https://aineva.it/bollettini/"
+    },
+    {
+      "id": "wk38232444",
+      "name": "Vuelta a los lagos de Pian del Re",
+      "zone": "Alpes del Piamonte",
+      "region": "Alpes italianos",
+      "subzones": [
+        "Alpes del Piamonte"
+      ],
+      "country": "Italia",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/pian-del-re-giro-dei-laghi-38232444",
+      "points": [
+        [
+          "Inicio del track · Alpes del Piamonte",
+          44.700843,
+          7.095956
+        ]
+      ],
+      "km": 6.59,
+      "gain": 451,
+      "difficulty": "Fácil",
+      "description": "Itinerario circular. Consulta los puntos de paso en el track.",
+      "snow": "https://aineva.it/bollettini/"
+    },
+    {
+      "id": "wk277811412",
+      "name": "Nacimiento del Po y lago Fiorenza",
+      "zone": "Alpes del Piamonte",
+      "region": "Alpes italianos",
+      "subzones": [
+        "Alpes del Piamonte"
+      ],
+      "country": "Italia",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/918-sorgenti-po-l-fiorenza-277811412",
+      "points": [
+        [
+          "Inicio del track · Alpes del Piamonte",
+          44.700722,
+          7.117579
+        ]
+      ],
+      "km": 8.95,
+      "gain": 420,
+      "difficulty": "Fácil",
+      "description": "Itinerario circular. Consulta los puntos de paso en el track.",
+      "snow": "https://aineva.it/bollettini/"
+    },
+    {
+      "id": "wk112598191",
+      "name": "Paseo en San Vito di Cadore",
+      "zone": "Cortina y Cadore",
+      "region": "Dolomitas",
+      "subzones": [
+        "Cortina y Cadore"
+      ],
+      "country": "Italia",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-a-pie/san-vito-de-cadore-112598191",
+      "points": [
+        [
+          "Inicio del track · Cortina y Cadore",
+          46.453453,
+          12.210392
+        ]
+      ],
+      "km": 5.36,
+      "gain": 108,
+      "difficulty": "Fácil",
+      "description": "Itinerario lineal. Planifica el regreso. Consulta los puntos de paso en el track.",
+      "snow": "https://aineva.it/bollettini/"
+    },
+    {
+      "id": "wk266467772",
+      "name": "Paseo por Ortisei",
+      "zone": "Val Gardena y Odle",
+      "region": "Dolomitas",
+      "subzones": [
+        "Val Gardena y Odle"
+      ],
+      "country": "Italia",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-a-pie/ortisei-sehir-turu-3-km-266467772",
+      "points": [
+        [
+          "Inicio del track · Val Gardena y Odle",
+          46.575441,
+          11.66885
+        ]
+      ],
+      "km": 2.77,
+      "gain": 45,
+      "difficulty": "Fácil",
+      "description": "Itinerario de ida y vuelta. Consulta los puntos de paso en el track.",
+      "snow": "https://aineva.it/bollettini/"
+    },
+    {
+      "id": "wk146728823",
+      "name": "Seceda desde el teleférico de Ortisei",
+      "zone": "Val Gardena y Odle",
+      "region": "Dolomitas",
+      "subzones": [
+        "Val Gardena y Odle"
+      ],
+      "country": "Italia",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/dolomitas-seceda-partiendo-en-funicular-desde-ortisei-146728823",
+      "points": [
+        [
+          "Inicio del track · Val Gardena y Odle",
+          46.597949,
+          11.724423
+        ]
+      ],
+      "km": 6.51,
+      "gain": 396,
+      "difficulty": "Fácil",
+      "description": "El track empieza en altura. Consulta el acceso por remonte.",
+      "snow": "https://aineva.it/bollettini/"
+    },
+    {
+      "id": "wk220840079",
+      "name": "Circular en Seceda desde la estación superior",
+      "zone": "Val Gardena y Odle",
+      "region": "Dolomitas",
+      "subzones": [
+        "Val Gardena y Odle"
+      ],
+      "country": "Italia",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/seceda-volta-des-de-lestacio-del-funicular-ortisei-funes-seceda-parco-naturale-puez-odle-dolomites-220840079",
+      "points": [
+        [
+          "Inicio del track · Val Gardena y Odle",
+          46.597705,
+          11.724579
+        ]
+      ],
+      "km": 7.66,
+      "gain": 396,
+      "difficulty": "Moderada",
+      "description": "El track empieza en altura. Consulta el acceso por remonte.",
+      "snow": "https://aineva.it/bollettini/"
+    },
+    {
+      "id": "wk32326606",
+      "name": "Refugio Franz Kostner desde el Piz Boè Alpine Lounge",
+      "zone": "Sella y Alta Badia",
+      "region": "Dolomitas",
+      "subzones": [
+        "Sella y Alta Badia"
+      ],
+      "country": "Italia",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/piz-boe-alpine-lounge-rifugio-franz-kostner-32326606",
+      "points": [
+        [
+          "Inicio del track · Sella y Alta Badia",
+          46.526441,
+          11.862772
+        ]
+      ],
+      "km": 3.71,
+      "gain": 356,
+      "difficulty": "Moderada",
+      "description": "El track empieza en altura. Consulta el acceso por remonte.",
+      "snow": "https://aineva.it/bollettini/"
+    },
+    {
+      "id": "wk221315237",
+      "name": "Corvara, lago Boè y Crep de Munt",
+      "zone": "Sella y Alta Badia",
+      "region": "Dolomitas",
+      "subzones": [
+        "Sella y Alta Badia"
+      ],
+      "country": "Italia",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/1677-corvara-llac-boe-crep-de-munt-221315237",
+      "points": [
+        [
+          "Inicio del track · Sella y Alta Badia",
+          46.526385,
+          11.862645
+        ]
+      ],
+      "km": 6.54,
+      "gain": 70,
+      "difficulty": "Fácil",
+      "description": "Itinerario lineal. Planifica el regreso. Consulta los puntos de paso en el track.",
+      "snow": "https://aineva.it/bollettini/"
+    },
+    {
+      "id": "wk18657070",
+      "name": "Sendero panorámico de Colfosco a Corvara",
+      "zone": "Sella y Alta Badia",
+      "region": "Dolomitas",
+      "subzones": [
+        "Sella y Alta Badia"
+      ],
+      "country": "Italia",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/489-panorama-colfosco-corvara-18657070",
+      "points": [
+        [
+          "Inicio del track · Sella y Alta Badia",
+          46.55381,
+          11.857121
+        ]
+      ],
+      "km": 7.39,
+      "gain": 373,
+      "difficulty": "Fácil",
+      "description": "Itinerario circular. Consulta los puntos de paso en el track.",
+      "snow": "https://aineva.it/bollettini/"
+    },
+    {
+      "id": "wk287597003",
+      "name": "Monte Specie desde Prato Piazza",
+      "zone": "Fanes y Braies",
+      "region": "Dolomitas",
+      "subzones": [
+        "Fanes y Braies"
+      ],
+      "country": "Italia",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/strudelkopfsattel-monte-specie-y-rifugio-vallandro-desde-parking-prato-piazza-287597003",
+      "points": [
+        [
+          "Inicio del track · Fanes y Braies",
+          46.656281,
+          12.176523
+        ]
+      ],
+      "km": 8.88,
+      "gain": 387,
+      "difficulty": "Moderada",
+      "description": "Itinerario circular. Consulta los puntos de paso en el track.",
+      "snow": "https://aineva.it/bollettini/"
+    },
+    {
+      "id": "wk186340636",
+      "name": "Circular del lago de Braies · variante larga",
+      "zone": "Fanes y Braies",
+      "region": "Dolomitas",
+      "subzones": [
+        "Fanes y Braies"
+      ],
+      "country": "Italia",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/lago-di-braies-186340636",
+      "points": [
+        [
+          "Inicio del track · Fanes y Braies",
+          46.702033,
+          12.085296
+        ]
+      ],
+      "km": 7.01,
+      "gain": 217,
+      "difficulty": "Fácil",
+      "description": "Itinerario circular. Consulta los puntos de paso en el track.",
+      "snow": "https://aineva.it/bollettini/"
+    },
+    {
+      "id": "wk1023165",
+      "name": "Canazei y Campitello junto al Avisio",
+      "zone": "Canazei",
+      "region": "Dolomitas",
+      "subzones": [
+        "Marmolada"
+      ],
+      "country": "Italia",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-a-pie/canazei-campitello-val-di-fassa-1023165",
+      "points": [
+        [
+          "Inicio del track · Canazei",
+          46.473324,
+          11.775199
+        ]
+      ],
+      "km": 5.93,
+      "gain": 38,
+      "difficulty": "Fácil",
+      "description": "Paseo circular por el valle de Fassa, entre Canazei y Campitello.",
+      "snow": "https://aineva.it/bollettini/"
+    },
+    {
+      "id": "wk174711750",
+      "name": "Viel dal Pan desde Passo Pordoi",
+      "zone": "Marmolada",
+      "region": "Dolomitas",
+      "subzones": [
+        "Marmolada"
+      ],
+      "country": "Italia",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/viel-dal-pan-desde-passo-pordoi-174711750",
+      "points": [
+        [
+          "Inicio del track · Marmolada",
+          46.488129,
+          11.814854
+        ]
+      ],
+      "km": 6.89,
+      "gain": 416,
+      "difficulty": "Fácil",
+      "description": "Itinerario circular. Consulta los puntos de paso en el track.",
+      "snow": "https://aineva.it/bollettini/"
+    },
+    {
+      "id": "wk178675097",
+      "name": "Viel dal Pan hasta el lago Fedaia",
+      "zone": "Marmolada",
+      "region": "Dolomitas",
+      "subzones": [
+        "Marmolada"
+      ],
+      "country": "Italia",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/travesia-desde-passo-pordoi-a-lago-fedaia-bordeando-la-marmolada-ruta-viel-del-pan-dolomitas-178675097",
+      "points": [
+        [
+          "Inicio del track · Marmolada",
+          46.487497,
+          11.812179
+        ]
+      ],
+      "km": 7.44,
+      "gain": 332,
+      "difficulty": "Fácil",
+      "description": "Tramo lineal entre Passo Pordoi y Fedaia. Organiza el regreso.",
+      "snow": "https://aineva.it/bollettini/"
     }
   ],
   "groups": {

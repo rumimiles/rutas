@@ -1,0 +1,556 @@
+{
+  "guada": [
+    {
+      "title": "¿Cuál de estas cimas es la más alta de Guadarrama?",
+      "options": [
+        "Peñalara",
+        "Cabeza de Hierro Mayor",
+        "La Maliciosa",
+        "El repecho que en el grupo de WhatsApp se describió como \"prácticamente llano\"."
+      ],
+      "answer": 0,
+      "explanation": "Peñalara. Sus 2.428 m la sitúan en lo más alto de la sierra.",
+      "source": "https://www.parquenacionalsierraguadarrama.es/parque/info-pnsg/134-situacion?lang=es"
+    },
+    {
+      "title": "Subes a Peñalara desde Cotos por las Dos Hermanas. ¿Qué orden sigues?",
+      "options": [
+        "Hermana Mayor → Hermana Menor → Peñalara",
+        "Hermana Menor → Hermana Mayor → Peñalara",
+        "Hermana Menor → Peñalara → Hermana Mayor",
+        "\"Qué frío\" → \"me sobra todo\" → \"¿paramos para quitarme otra capa?\"."
+      ],
+      "answer": 1,
+      "explanation": "Menor → Mayor → Peñalara. Desde Cotos, en ese itinerario, la Hermana Menor va primero.",
+      "source": "https://es.wikiloc.com/rutas-senderismo/pico-penalara-sierra-de-guadarrama-154737818"
+    },
+    {
+      "title": "¿Qué otro nombre tiene la Bola del Mundo?",
+      "options": [
+        "Alto de Valdemartín",
+        "Cerro de la Najarra",
+        "Alto de las Guarramillas",
+        "La Croqueta de Navacerrada."
+      ],
+      "answer": 2,
+      "explanation": "Alto de las Guarramillas. Es el otro nombre de la cima donde están las antenas.",
+      "source": "https://www.ea4rcu.es/repetidores/"
+    },
+    {
+      "title": "¿Qué se instaló en la cima de la Bola del Mundo?",
+      "options": [
+        "Un observatorio astronómico",
+        "Una estación de radar meteorológico",
+        "Un router para que llegue el \"¿por dónde vais?\" del grupo.",
+        "Un repetidor de televisión"
+      ],
+      "answer": 3,
+      "explanation": "Un repetidor de televisión. TVE instaló allí un centro para retransmitir su señal.",
+      "source": "https://www.ea4rcu.es/repetidores/"
+    },
+    {
+      "title": "Si haces la travesía clásica de la Cuerda Larga desde Navacerrada, ¿en qué puerto terminas?",
+      "options": [
+        "En el puerto de los Cotos",
+        "En el puerto de la Morcuera",
+        "En el puerto de \"¿quién tenía que dejar aquí el otro coche?\".",
+        "En el puerto de Canencia"
+      ],
+      "answer": 1,
+      "explanation": "La Morcuera. Allí acaba la travesía clásica si sales de Navacerrada.",
+      "source": "https://www.montanapegaso.es/carteles/2023/CUERDALARGA_info.pdf#page=10"
+    },
+    {
+      "title": "¿Qué roca da a La Pedriza buena parte de su aspecto?",
+      "options": [
+        "Granito",
+        "Gneis",
+        "Caliza",
+        "Migas de bocata compactadas desde el Paleolítico."
+      ],
+      "answer": 0,
+      "explanation": "Granito. La erosión ha modelado en él buena parte del paisaje de La Pedriza.",
+      "source": "https://www.visitmadrid.es/rutas/formas-pedriza"
+    },
+    {
+      "title": "¿Qué tipo de formación es El Yelmo de La Pedriza?",
+      "options": [
+        "Una cresta de agujas",
+        "Una piedra caballera",
+        "Un gran domo de granito",
+        "Lo que te aconsejan ponerte cuando alguien dice \"por aquí se ataja\"."
+      ],
+      "answer": 2,
+      "explanation": "Un domo de granito. Su perfil se distingue desde Canto Cochino.",
+      "source": "https://www.parquenacionalsierraguadarrama.es/visita/descargas?catid=4&id=20%3Aformas-pedriza&task=download.send#page=3"
+    },
+    {
+      "title": "¿Cómo reconocerías una piedra caballera en La Pedriza?",
+      "options": [
+        "Es una laja vertical clavada en el suelo.",
+        "Es un bloque redondeado que parece colocado sobre un pedestal.",
+        "Es la única piedra del camino que te cede el paso.",
+        "Es una pared con surcos paralelos excavados por el agua."
+      ],
+      "answer": 1,
+      "explanation": "Un bloque redondeado sobre otras rocas. Parece que alguien lo dejó en equilibrio.",
+      "source": "https://www.parquenacionalsierraguadarrama.es/visita/descargas?catid=4&id=20%3Aformas-pedriza&task=download.send#page=3"
+    },
+    {
+      "title": "¿Qué animal da nombre a una de las rocas de la Senda de las Formas de La Pedriza?",
+      "options": [
+        "La nutria",
+        "El tejón",
+        "El senderista que estrena botas y se acuerda de ello en cada bajada.",
+        "La foca"
+      ],
+      "answer": 3,
+      "explanation": "La foca. En La Pedriza también hay una tortuga y un cerdito de granito.",
+      "source": "https://www.visitmadrid.es/rutas/formas-pedriza"
+    },
+    {
+      "title": "¿Cómo se formó la cubeta de la Laguna Grande de Peñalara?",
+      "options": [
+        "La excavó un glaciar.",
+        "Un desprendimiento taponó un arroyo.",
+        "Se hundió el terreno al disolverse la roca del subsuelo.",
+        "Alguien preguntó si faltaba mucho y las Dos Hermanas se pusieron a llorar."
+      ],
+      "answer": 0,
+      "explanation": "La excavó un glaciar. La laguna ocupa la depresión que dejó el hielo.",
+      "source": "https://www.parquenacionalsierraguadarrama.es/normativa/descargas?catid=14&id=124%3A10-laguna&task=download.send#page=54"
+    },
+    {
+      "title": "¿Qué río pasa por la Boca del Asno, en Valsaín?",
+      "options": [
+        "El Lozoya",
+        "El Eresma",
+        "El \"yo por ahí cruzo sin mojarme\", que siempre lleva más agua de la prevista.",
+        "El Moros"
+      ],
+      "answer": 1,
+      "explanation": "El Eresma. En la Boca del Asno discurre encajonado entre rocas.",
+      "source": "https://www.miteco.gob.es/es/parques-nacionales-oapn/centros-fincas/valsain/boca-asno.html"
+    },
+    {
+      "title": "La Boca del Asno suena a respuesta de chiste, pero ¿qué encontrarás allí?",
+      "options": [
+        "Un collado entre dos cumbres",
+        "La boca de tu colega cuando suena el despertador a las seis.",
+        "Un área recreativa junto a un tramo encajonado del río",
+        "La entrada a una antigua mina"
+      ],
+      "answer": 2,
+      "explanation": "Un área recreativa. Está en los montes de Valsaín, junto al Eresma.",
+      "source": "https://www.miteco.gob.es/es/parques-nacionales-oapn/centros-fincas/valsain/boca-asno.html"
+    },
+    {
+      "title": "¿Qué pino caracteriza los montes de Valsaín?",
+      "options": [
+        "El pino piñonero",
+        "El pino resinero",
+        "El pino \"esto ya es todo sombra\", que desaparece justo cuando empieza la cuesta.",
+        "El pino silvestre"
+      ],
+      "answer": 3,
+      "explanation": "El pino silvestre. Es característico de los bosques de esa vertiente.",
+      "source": "https://www.miteco.gob.es/content/dam/miteco/es/ceneam/quienes-somos/instalaciones-ceneam-2024.pdf#page=7"
+    },
+    {
+      "title": "El Manzanares también tiene vida antes de Madrid Río. ¿Dónde nace?",
+      "options": [
+        "En el Ventisquero de la Condesa",
+        "En la Laguna Grande de Peñalara",
+        "En la fuente donde tu amigo dice \"yo he bebido siempre y aquí estoy\".",
+        "En el valle de la Fuenfría"
+      ],
+      "answer": 0,
+      "explanation": "El Ventisquero de la Condesa. Desde allí, el Manzanares baja hacia La Pedriza y el embalse de Santillana.",
+      "source": "https://www.parquenacionalsierraguadarrama.es/normativa/descargas/send/6-legislacion/184-resolucion-manzanares-pedriza#page=2"
+    },
+    {
+      "title": "¿Qué río cruza el Puente del Perdón, frente al monasterio de El Paular?",
+      "options": [
+        "El Eresma",
+        "El Manzanares",
+        "El Lozoya",
+        "El de las disculpas de quien dijo \"hoy volvemos pronto\"."
+      ],
+      "answer": 2,
+      "explanation": "El Lozoya. El puente está en Rascafría, junto a El Paular.",
+      "source": "https://gestiona3.madrid.org/bvirtual/BVCM006264.pdf#page=162"
+    },
+    {
+      "title": "¿Qué dos ciudades comunicaba la vía romana que pasaba por la Fuenfría?",
+      "options": [
+        "Segovia y Ávila",
+        "Segovia y Toledo",
+        "Ávila y Toledo",
+        "El aparcamiento y el aparcamiento, pero dando un rodeo para que cuente como circular."
+      ],
+      "answer": 1,
+      "explanation": "Segovia y Toledo. Se han documentado tramos de la vía en Cercedilla y otros municipios madrileños.",
+      "source": "https://www.comunidad.madrid/transparencia/sites/default/files/regulation/documents/bq.3-vol.5_catalogo_bienes_nov18.pdf#page=47"
+    },
+    {
+      "title": "¿Qué orden religiosa ocupó originalmente el monasterio de El Paular?",
+      "options": [
+        "La cisterciense",
+        "La Orden del Bocata a las Once, aunque se haya desayunado a las diez y media.",
+        "La benedictina",
+        "La cartuja"
+      ],
+      "answer": 3,
+      "explanation": "La cartuja. El monasterio se fundó en 1390 por mandato de Juan I de Castilla.",
+      "source": "https://ipce.cultura.gob.es/conservacion-y-restauracion/inmuebles/historico-religiosa/monasterio-paular.html"
+    },
+    {
+      "title": "¿Desde qué localidad parte la línea ferroviaria de montaña que pasa por Navacerrada y llega a Cotos?",
+      "options": [
+        "Cercedilla",
+        "Los Molinos",
+        "Collado Mediano",
+        "El sitio donde alguien dice \"en tren seguro que tardamos menos\"."
+      ],
+      "answer": 0,
+      "explanation": "Cercedilla. Es el origen de la línea C-9, que pasa por el puerto de Navacerrada y termina en Cotos.",
+      "source": "https://www.parquenacionalsierraguadarrama.es/visita/info-act/regulacion-accesos/88-puntos-como-llegar?idU=1"
+    },
+    {
+      "title": "¿En qué año se declaró el Parque Nacional de la Sierra de Guadarrama?",
+      "options": [
+        "2007",
+        "2016",
+        "2013",
+        "El primer domingo que el aparcamiento de Cotos se llenó antes de que saliera el sol."
+      ],
+      "answer": 2,
+      "explanation": "2013. La declaración se aprobó en junio de ese año.",
+      "source": "https://www.parquenacionalsierraguadarrama.es/parque/info-pnsg/86-ficha-pnsg"
+    },
+    {
+      "title": "¿Entre qué dos comunidades autónomas se reparte el parque nacional?",
+      "options": [
+        "Comunidad de Madrid y Castilla-La Mancha",
+        "Comunidad de Madrid y Castilla y León",
+        "Castilla y León y Castilla-La Mancha",
+        "La de los que van en manga corta y la de los que han traído el plumas."
+      ],
+      "answer": 1,
+      "explanation": "Madrid y Castilla y León. La parte castellana del parque está en la provincia de Segovia.",
+      "source": "https://www.parquenacionalsierraguadarrama.es/parque/info-pnsg/86-ficha-pnsg"
+    }
+  ],
+  "sender": [
+    {
+      "title": "Te proponen una ruta para el domingo. ¿Qué preguntas primero?",
+      "options": [
+        "¿Dónde vamos a comer después?",
+        "¿Hay vistas bonitas?",
+        "¿Cuántos metros de desnivel tiene?"
+      ]
+    },
+    {
+      "title": "¿Qué es lo primero que miras de una ruta?",
+      "options": [
+        "Dónde podemos desayunar.",
+        "Las fotos y las vistas.",
+        "El desnivel positivo. A ver si hay chicha."
+      ]
+    },
+    {
+      "title": "Suena el despertador a las 6 de la mañana…",
+      "options": [
+        "Espero que sea una equivocación.",
+        "Venga, que merece la pena.",
+        "¡Por fin! Se nos está haciendo tarde."
+      ]
+    },
+    {
+      "title": "Aparece una cuesta considerable. ¿Qué piensas?",
+      "options": [
+        "¿No había una versión por abajo?",
+        "Bueno, poco a poco.",
+        "Esto empieza a ponerse interesante."
+      ]
+    },
+    {
+      "title": "¿Qué llevas en la mochila?",
+      "options": [
+        "Un bocadillo que merece su propio reportaje.",
+        "Lo necesario y algún caprichito.",
+        "Material suficiente para fundar un refugio."
+      ]
+    },
+    {
+      "title": "Llegas a la cima. ¿Qué haces?",
+      "options": [
+        "Me siento y saco el queso.",
+        "Disfruto de las vistas y hago fotos.",
+        "Miro qué otra cima hay cerca."
+      ]
+    },
+    {
+      "title": "Alguien propone alargar la ruta 5 km…",
+      "options": [
+        "¿Y la reserva del restaurante?",
+        "Depende de lo que haya que ver.",
+        "Me parece un detalle precioso."
+      ]
+    },
+    {
+      "title": "¿Cómo sabes que ha sido un buen día de montaña?",
+      "options": [
+        "Porque he comido fenomenal.",
+        "Porque he visto sitios increíbles.",
+        "Porque mañana bajar escaleras será un proyecto personal."
+      ]
+    },
+    {
+      "title": "¿Qué dices al llegar a casa?",
+      "options": [
+        "Qué bien se está en el sofá.",
+        "Tenemos que repetir.",
+        "¿Y mañana qué hacemos?"
+      ]
+    }
+  ],
+  "profiles": [
+    {
+      "title": "Senderista disfrutón",
+      "body": "Practicas senderismo de aprovechamiento hostelero. Te gusta la naturaleza, especialmente cuando tiene una terraza cerca. No necesitas coronar ninguna cima para sentirte realizado.",
+      "motto": "Tu lema: \"La cima es opcional. El aperitivo no.\""
+    },
+    {
+      "title": "Senderista contemplativo",
+      "body": "Vas a la montaña a disfrutar del camino, respirar aire puro y hacer 84 fotos de la misma piedra. Tu velocidad media depende de lo bonito que sea el paisaje.",
+      "motto": "Tu lema: \"Esperad, que hago una foto.\""
+    },
+    {
+      "title": "Senderista intensito",
+      "body": "Tu concepto de ruta fácil ha deteriorado varias amistades. Tienes una relación sentimental con el desnivel positivo. Cuando dices \"queda poco\", no dispones de ninguna evidencia que lo respalde.",
+      "motto": "Tu lema: \"Ya que estamos aquí, subimos.\""
+    }
+  ],
+  "cards": [
+    "¿Qué parte de tu vida te ilusiona más ahora mismo?",
+    "¿Qué plan sencillo disfrutas más?",
+    "¿Hay alguna conversación que lleves tiempo posponiendo?",
+    "¿Qué gesto pequeño te hace sentir muy querido/a?",
+    "¿Qué aspecto de tu rutina te gustaría cambiar primero?",
+    "¿Hay algún recuerdo que conserves o que te acompañe regularmente?",
+    "¿Qué te hace sentir más tranquilo/a?",
+    "¿Qué tema te motiva tanto que podrías hablar horas?",
+    "¿Qué has aprendido tarde pero te ha ayudado mucho?",
+    "¿Hay algo de ti mismo/a que te cueste aceptar?",
+    "¿Qué te gustaría hacer más a menudo, aunque parezca una tontería?",
+    "¿Qué te hace desconectar del móvil de verdad?",
+    "¿Qué comentario te marcó para bien?",
+    "¿Qué hábito te gustaría mantener?",
+    "¿Qué parte de ti sientes que la gente entiende peor?",
+    "¿Qué te hace sentir orgullo últimamente?",
+    "¿Qué podemos hacer los demás por ti?",
+    "¿Qué te gustaría conservar siempre en tu vida?",
+    "¿Qué cosa simple te ayuda cuando te saturas?",
+    "¿Qué te hace sentir más comprendido/a?",
+    "¿Qué valoras más en una amistad de verdad?",
+    "¿Qué te hace sentir cerca de los demás?",
+    "¿Qué has descubierto sobre ti este último año?",
+    "¿Qué te gustaría olvidar?",
+    "¿Qué parte de tu vida te gustaría cuidar mejor?",
+    "¿Qué te da más energía?",
+    "¿Qué inseguridad te visita más de lo que te gustaría?",
+    "¿Qué te gustaría mejorar en tus relaciones?",
+    "¿Qué te hace sentir realmente escuchado/a?",
+    "¿Qué necesitas más en tu día a día?",
+    "¿Qué te gustaría decir más veces y no dices?",
+    "¿Qué te hace sentir querido/a sin necesidad de palabras?",
+    "¿Qué preocupación ocupa demasiado espacio últimamente?",
+    "¿Qué cosa de tu pasado miras ahora con más ternura?",
+    "¿Qué te gustaría repetir muchas más veces?",
+    "¿Qué te hace sentir tranquilo/a casi de inmediato?",
+    "¿Qué te gustaría entender mejor de alguien cercano?",
+    "¿Qué te hace sentir más tú?",
+    "¿Qué cambio de perspectiva te vendría bien ahora?",
+    "¿Qué te hace sentir acompañado/a incluso en silencio?",
+    "¿Qué harías si supieras que no vas a fallar?",
+    "¿Qué te hace sentir agradecido/a aunque no lo digas mucho?",
+    "¿Qué te gustaría compartir más con la gente que quieres?",
+    "¿Qué te hace sentir satisfecho/a al terminar el día?",
+    "¿Qué te gustaría hacer diferente este mes?",
+    "¿Qué hábito te gustaría cambiar poco a poco?",
+    "¿Qué te gustaría construir a medio plazo?",
+    "¿Qué te hace sentir valorado/a de verdad?",
+    "¿Qué te gustaría aprender ahora por gusto?",
+    "¿Qué te hace sentir orgullo hoy?",
+    "Tu casa, con todo lo que tienes dentro, se incendia. Después de salvar a tus seres queridos y a tus mascotas, aún tienes tiempo de entrar una vez más a rescatar un solo objeto. ¿Cuál sería? ¿Por qué?",
+    "Si fueras a morir esta noche sin poder comunicarte con nadie, ¿qué lamentarías más no haber dicho a alguien? ¿Por qué no se lo has dicho todavía?",
+    "Dile a tu interlocutor/a algo positivo",
+    "¿Hay algo demasiado serio como para bromear sobre ello?",
+    "Comparte un problema personal y pídele a tu interlocutor/a que te diga cómo lo afrontaría",
+    "¿Cuándo fue la última vez que lloraste delante de otra persona? ¿Y a solas?",
+    "¿Recuerdas algún momento embarazoso de tu vida?",
+    "¿Hay algo que te gustaría compartir con otras personas pero no has sido capaz de hacerlo?",
+    "Di al menos 3 características positivas de la persona de tu derecha",
+    "¿Qué te hace sentir feliz sin necesitar gran cosa?",
+    "¿Qué es lo que más valoras en una amistad?",
+    "¿Cuál es tu recuerdo más preciado?",
+    "¿Cuál es tu recuerdo más terrible?",
+    "¿Qué te hace sentir bien contigo cuando nadie te mira?",
+    "Si supieras que dentro de un año vas a morir de repente, ¿cambiarías algo de tu forma de vivir? ¿Por qué?",
+    "¿Qué te hace sentir orgulloso/a hoy?",
+    "¿Qué te gustaría escuchar más a menudo?",
+    "En cuatro minutos, cuéntanos la historia de tu vida con el mayor detalle posible",
+    "Si mañana pudieras despertarte habiendo adquirido una cualidad o habilidad, ¿cuál sería?",
+    "¿Hay algo que lleves mucho tiempo soñando con hacer? ¿Por qué no lo has hecho todavía?",
+    "¿Cuál es el mayor logro de tu vida?",
+    "Si pudieras vivir hasta los 90 años y conservar durante los últimos 60 o la mente o el cuerpo de alguien de 30, ¿qué elegirías?",
+    "¿Tienes una corazonada secreta sobre cómo vas a morir?",
+    "Nombra tres cosas que parezca que tienes en común con la persona de tu derecha",
+    "¿Qué te hace sentir inspirado/a?",
+    "¿Qué te gustaría mantener siempre en tu vida?",
+    "¿Qué aspecto de tu vida te hace sentir más agradecido/a?",
+    "Si pudieras cambiar algo de cómo te criaron, ¿qué sería?",
+    "¿Cómo sería para ti un día perfecto?",
+    "¿Qué te gustaría hacer con más calma?",
+    "Antes de hacer una llamada telefónica, ¿ensayas alguna vez lo que vas a decir? ¿Por qué?",
+    "¿Qué te gustaría cultivar más en tus vínculos?",
+    "¿Te gustaría ser famoso/a? ¿De qué manera?",
+    "Si pudieras elegir a cualquier persona del mundo, ¿a quién invitarías a cenar?",
+    "¿Qué te suele hacer reír fácilmente?",
+    "¿Qué pequeña cosa mejora mucho tu día?",
+    "¿Qué tipo de personas te caen bien casi al instante?",
+    "¿Qué te gusta hacer cuando tienes tiempo solo/a?",
+    "¿Qué detalle de la persona de tu derecha te resulta especialmente agradable?",
+    "¿Qué lugar te transmite calma de inmediato?",
+    "¿Qué has cambiado en ti en los últimos años?",
+    "¿Qué te gustaría mejorar en tu forma de relacionarte?",
+    "¿Hay alguna parte de tu historia que te haya marcado especialmente?",
+    "¿Cuál es el mejor regalo que te han hecho?",
+    "¿Cuál sería un buen regalo para ti?",
+    "Si pudiéramos hacer un pronóstico del tiempo sobre ti, ¿qué diría?",
+    "¿Te consideras una persona matutina?",
+    "¿Cómo crees que te describen los demás?",
+    "¿Hay alguna relación que recuerdes con cariño?",
+    "Si la persona de tu derecha fuera un emoji, ¿cuál sería?",
+    "Si la persona de tu derecha se presenta en tu casa a las 3 de la mañana ¿qué piensas?",
+    "¿Qué te cuesta pedir cuando estás mal?",
+    "¿A quién le haces más bizums?",
+    "¿Te sientes cómodo/a dando abrazos? ¿y recibiendo?",
+    "¿Qué emoción sientes más a menudo?",
+    "¿Qué te gustaría hacer más por ti?",
+    "¿Qué libros disfrutas más?",
+    "¿Cuál es tu lugar favorito?",
+    "Si tuvieras que cambiar de vida con alguien un día, ¿con quién sería?",
+    "Si tuvieras que cambiar de profesión, ¿qué harías?",
+    "¿Cuál es tu comida favorita?",
+    "¿Cuál es tu postre favorito?",
+    "¿Cuál es el mejor límite que has puesto?",
+    "¿Qué te gustaría aprender de alguien cercano?",
+    "¿Qué le dirías a tu yo del pasado? ¿y a tu yo del futuro?",
+    "¿Qué te gustaría que no se te olvidara nunca?",
+    "¿En qué ciudad te gustaría vivir?",
+    "¿A qué lugar te teletransportarías ahora mismo?",
+    "¿Qué comida podrías comer todos los días?",
+    "¿Quién sería incapaz de disimular una mentira?",
+    "¿Quién sería peor llevando una doble vida?",
+    "¿En quién confiarías para conducir durante horas?",
+    "¿Quién envía los mejores stickers?",
+    "¿Quién organiza los mejores eventos?",
+    "¿Quién podría liderar al grupo si se pierde en un bosque?",
+    "¿Quién se maneja mejor en una competición?",
+    "¿Qué relación parece bien solo en fotos?",
+    "¿Quién sería la persona que podría cocinar más rico para todos?",
+    "¿En quién se puede confiar para esconder un cadáver?",
+    "¿Quién podría liderar un partido político?",
+    "¿Quién dejaría todo lo que está haciendo para ayudar?",
+    "¿Quién es más atractivo en persona que en fotos?",
+    "¿Quién tendría que hacerse influencer?",
+    "¿Quién cuenta mejores anécdotas?",
+    "¿Qué te gustaría que tu yo de hace cinco años supiera de ti hoy?",
+    "¿Qué te gustaría desaprender?",
+    "¿Qué parte de ti ha cambiado más en el último año?",
+    "¿Qué te gustaría permitirte sin tener que ganártelo primero?",
+    "¿Hay alguna frase que creas que te ayuda?",
+    "¿Cuál es el mejor viaje que has hecho?",
+    "¿Qué te gustaría que alguien te preguntara más a menudo?",
+    "¿Qué conversación te gustaría tener sin prisa y de noche?",
+    "¿Qué persona te conoce mejor?",
+    "¿Te imaginas escenas cuando lees un libro?",
+    "¿Qué cosas valoras de la persona de tu derecha?",
+    "¿Qué cosas tienes en común con la persona de tu derecha?",
+    "¿Qué plan improvisado te ha salido mejor de lo esperado?",
+    "¿Qué palabra te gustaría escuchar más a menudo?",
+    "¿Qué te gusta de la persona en la que te estás convirtiendo?",
+    "¿Qué excusa inventarías para desaparecer un día entero?",
+    "¿Qué objeto de tu casa diría más cosas sobre ti si hablara?",
+    "¿Qué te gusta de cómo resolvemos las cosas?",
+    "Si te persiguiera una cabra, ¿cuál sería tu estrategia?",
+    "¿Qué talento inútil te podría hacer famoso/a?",
+    "Si tu nevera te juzgara, ¿por qué sería?",
+    "Si hoy fueras un meme, ¿cuál serías?",
+    "¿Qué parte de tu infancia recuerdas con más calidez?",
+    "¿Qué harías si te confunden con alguien famoso/a?",
+    "Si tu grupo de amigos fuera una serie, ¿qué papel tendrías?",
+    "Si te obligaran a llevar un disfraz una semana, ¿cuál eliges?",
+    "Si mañana te haces viral, ¿por qué sería?",
+    "Si te regalaran un pato, ¿cómo lo llamarías?",
+    "Si tuvieras que impresionar a un alien, ¿qué le enseñas?",
+    "Si fueras una bebida, ¿cuál serías y por qué?",
+    "Si tu agenda tuviera sentimientos, ¿te respetaría?",
+    "Si solo pudieras responder con un emoji un día, ¿cuál eliges?",
+    "Si organizamos una quedada de power points ¿qué presentarías? ¿qué te gustaría que presentaran los demás?",
+    "¿Qué snack te representa?",
+    "¿Qué harías si tu timbre suena y fuera un mariachi para ti?",
+    "Si tuvieras que poner nombre a esta etapa de tu vida, ¿cuál sería?",
+    "Si te tuvieras que describir con un botón del ascensor, ¿cuál sería?",
+    "Si fueras una playlist, ¿qué nombre tendrías?",
+    "Si fueras una tienda, ¿qué venderías?",
+    "Si tuvieras que escoger un color como estado de ánimo oficial, ¿cuál sería?",
+    "¿Qué gesto de cariño te llega más?",
+    "¿Qué plan de domingo nos pega más?",
+    "¿Qué te gusta de cómo resolvemos las cosas?",
+    "¿Qué cosa tuya te gusta compartir conmigo?",
+    "¿Qué momento pequeño valoras más conmigo?",
+    "Si tuvieras que dar una rueda de prensa sobre tu semana, ¿qué titular habría?",
+    "Si tu vida tuviera un narrador, ¿quién sería?",
+    "¿Qué objeto de papelería te representa mejor?",
+    "Si fueras una palabra que usas demasiado, ¿cuál serías?",
+    "Si tu mejor amigo/a fuera una patata, ¿cómo lo cocinarías?",
+    "¿Qué plan de amistad nunca falla aunque sea simple?",
+    "¿Qué recuerdo conmigo es el primero que se te viene a la mente?",
+    "¿Qué crees que yo hago por la gente que a veces ni noto?",
+    "¿Qué momento de nuestra amistad es el que más valoras?",
+    "¿Qué te resulta más fácil: pedir ayuda a un amigo/a o ofrecerla?",
+    "¿Qué famoso/a crees que sería tu mejor amigo/a?",
+    "¿Qué harías primero si ganaras muchísimo dinero?",
+    "¿Qué es lo último que has aprendido gracias a Internet?",
+    "¿Cuál es la compra más absurda que has hecho?",
+    "¿Qué superpoder sería inútil pero divertido tener?",
+    "¿Qué cosa pequeña te mejora muchísimo el día?",
+    "¿Qué “vibe” crees que das la primera vez que alguien te conoce?",
+    "¿Qué versión tuya sale a las 2 de la mañana?",
+    "Si fueras una app del móvil, ¿cuál serías?",
+    "Tenemos que comprar una comida de una gasolinera, ¿qué escogerías?",
+    "Si pudiéramos ir ahora mismo a cualquier lugar del mundo, ¿dónde elegirías?",
+    "¿Qué lugar sientes como “hogar” aunque no vivas allí?",
+    "Si fueras una señal de tráfico, ¿cuál serías?",
+    "¿Qué harías si mañana no funcionara internet?",
+    "¿Qué le preguntarías a tu yo de 80 años?",
+    "Si fueras un cartel luminoso en carretera, ¿qué frase pondrías?",
+    "Si te regalaran una suscripción a algo, ¿cuál elegirías?",
+    "¿Qué planes disfrutas más¿",
+    "¿Qué planes te gustaría hacer pero todavía no has hecho? ¿por qué?",
+    "¿A qué país te mudarías?",
+    "¿Qué harías si mañana desapareciera tu trabajo?",
+    "Si tuvieras que pasar el día entero dentro de una película, ¿cuál elegirías?",
+    "¿Playa o montaña?",
+    "Ikea, ¿buen plan o pereza?",
+    "Te invitan a una cadena de comida rápida de tu elección, ¿cuál eliges?",
+    "¿Qué sabor de pizza es el que más te gusta?",
+    "(Si tienes coche) ¿Qué diría tu coche de ti?",
+    "¿Qué pueblito nos recomendarías?",
+    "¿Cuál es la mejor compra que has hecho?",
+    "¿Qué consejo podrías darnos para vivir mejor?"
+  ]
+}

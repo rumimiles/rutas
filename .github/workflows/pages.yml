@@ -1,0 +1,52 @@
+name: Publicar Rumimiles
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '27 */4 * * *'
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: rumimiles-pages
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v5
+      - name: Preparar portada y datos
+        run: |
+          cp -a site dist
+          touch dist/.nojekyll
+          if curl --fail --silent --show-error --max-time 20 https://static-aludes.aragon.es/bulletins/latest/ES-AR_es_CAAMLv6.json -o /tmp/rumimiles-aludes.json; then
+            if jq -e '.bulletins | type == "array"' /tmp/rumimiles-aludes.json >/dev/null; then
+              cp /tmp/rumimiles-aludes.json dist/aludes.json
+            fi
+          fi
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist
+      - name: Esperar a que GitHub registre el paquete
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          endpoint="repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?name=github-pages"
+          for attempt in {1..12}; do
+            if artifact_id=$(gh api "$endpoint" --jq '.artifacts[] | select(.expired == false) | .id') &&
+              [[ -n "$artifact_id" ]]; then
+              exit 0
+            fi
+            sleep 5
+          done
+          echo "::error::GitHub todavía no muestra el paquete github-pages tras la subida."
+          exit 1
+      - uses: actions/deploy-pages@v4
+        id: deployment

@@ -7968,6 +7968,949 @@
       "difficulty": "Fácil",
       "description": "Tramo lineal entre Passo Pordoi y Fedaia. Organiza el regreso.",
       "snow": "https://aineva.it/bollettini/"
+    },
+    {
+      "id": "wk160259532",
+      "name": "Real Monasterio del Escorial desde la estación",
+      "zone": "Abantos y El Escorial",
+      "region": "Guadarrama y alrededores",
+      "subzones": [
+        "Abantos y El Escorial"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-a-pie/el-escorial-desde-estacion-cercanias-160259532",
+      "points": [
+        [
+          "Inicio del track · Abantos y El Escorial",
+          40.585437,
+          -4.13156
+        ]
+      ],
+      "km": 5.15,
+      "gain": 105,
+      "difficulty": "Fácil",
+      "description": "Itinerario circular. Consulta el recorrido en la ficha.",
+      "scenic": false
+    },
+    {
+      "id": "wk291892040",
+      "name": "Paseo por las Dehesas de Cercedilla",
+      "zone": "Cercedilla y Fuenfría",
+      "region": "Guadarrama y alrededores",
+      "subzones": [
+        "Cercedilla y Fuenfría"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/madrid-dehesas-de-cercedilla-291892040",
+      "points": [
+        [
+          "Inicio del track · Cercedilla y Fuenfría",
+          40.767948,
+          -4.06932
+        ]
+      ],
+      "km": 4.1,
+      "gain": 176,
+      "difficulty": "Fácil",
+      "description": "Itinerario circular. Consulta el recorrido en la ficha.",
+      "scenic": false
+    },
+    {
+      "id": "wk275086897",
+      "name": "Camino del Agua en Cercedilla",
+      "zone": "Cercedilla y Fuenfría",
+      "region": "Guadarrama y alrededores",
+      "subzones": [
+        "Cercedilla y Fuenfría"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/camino-del-agua-cercedilla-circulos-azules-275086897",
+      "points": [
+        [
+          "Inicio del track · Cercedilla y Fuenfría",
+          40.741343,
+          -4.055434
+        ]
+      ],
+      "km": 5.45,
+      "gain": 201,
+      "difficulty": "Fácil",
+      "description": "Itinerario lineal. Planifica el regreso. Consulta el recorrido en la ficha.",
+      "scenic": false
+    },
+    {
+      "id": "wk157112918",
+      "name": "Del Tranco a Canto Cochino por la Garganta de la Camorza",
+      "zone": "La Pedriza y Los Porrones",
+      "region": "Guadarrama y alrededores",
+      "subzones": [
+        "La Pedriza y Los Porrones"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/del-tranco-a-canto-cochino-26-11-2023-157112918",
+      "points": [
+        [
+          "Inicio del track · La Pedriza y Los Porrones",
+          40.737366,
+          -3.875855
+        ]
+      ],
+      "km": 6.52,
+      "gain": 118,
+      "difficulty": "Fácil",
+      "description": "Itinerario lineal. Planifica el regreso. Consulta el recorrido en la ficha.",
+      "scenic": false
+    },
+    {
+      "id": "wk208370509",
+      "name": "Dehesa de Roblellano y necrópolis Tumba del Moro",
+      "zone": "La Cabrera",
+      "region": "Guadarrama y alrededores",
+      "subzones": [
+        "La Cabrera"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/dehesa-roblellano-necropolis-tumba-del-moro-desde-la-cabrera-208370509",
+      "points": [
+        [
+          "Inicio del track · La Cabrera",
+          40.856144,
+          -3.613351
+        ]
+      ],
+      "km": 8.52,
+      "gain": 82,
+      "difficulty": "Fácil",
+      "description": "Itinerario circular. Consulta el recorrido en la ficha.",
+      "scenic": false
+    },
+    {
+      "id": "wk125357540",
+      "name": "Mina de San Francisco desde Horcajuelo",
+      "zone": "Sierra Norte",
+      "region": "Guadarrama y alrededores",
+      "subzones": [
+        "Sierra Norte"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/ruta-a-la-mina-de-san-francisco-desde-horcajuelo-de-la-sierra-125357540",
+      "points": [
+        [
+          "Inicio del track · Sierra Norte",
+          41.060138,
+          -3.545552
+        ]
+      ],
+      "km": 6.15,
+      "gain": 258,
+      "difficulty": "Fácil",
+      "description": "Itinerario circular. Consulta el recorrido en la ficha.",
+      "scenic": false
+    },
+    {
+      "id": "wk14716845",
+      "name": "Cerro del Puerco desde la Pradera de Navalhorno",
+      "zone": "Valsaín y La Granja",
+      "region": "Guadarrama y alrededores",
+      "subzones": [
+        "Valsaín y La Granja"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/pradera-de-navalhorno-valsain-cerro-del-puerco-ruta-belica-14716845",
+      "points": [
+        [
+          "Inicio del track · Valsaín y La Granja",
+          40.873014,
+          -4.020407
+        ]
+      ],
+      "km": 9.8,
+      "gain": 250,
+      "difficulty": "Fácil",
+      "description": "Itinerario circular. Consulta el recorrido en la ficha.",
+      "scenic": true
+    },
+    {
+      "id": "wk224056905",
+      "name": "Cascada del Toll Bullidor",
+      "zone": "Andorra",
+      "region": "Pirineos",
+      "subzones": [
+        "Andorra"
+      ],
+      "country": "Andorra",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/cascada-toll-bullidor-224056905",
+      "points": [
+        [
+          "Inicio del track · Andorra",
+          42.554548,
+          1.588427
+        ]
+      ],
+      "km": 2.1,
+      "gain": 76,
+      "difficulty": "Fácil",
+      "description": "Itinerario de ida y vuelta. Consulta el recorrido en la ficha.",
+      "scenic": true
+    },
+    {
+      "id": "wk224796981",
+      "name": "Ruta de las Fuentes de Escaldes-Engordany",
+      "zone": "Andorra",
+      "region": "Pirineos",
+      "subzones": [
+        "Andorra"
+      ],
+      "country": "Andorra",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-a-pie/20250729-ruta-de-las-fuentes-escaldes-engordany-224796981",
+      "points": [
+        [
+          "Inicio del track · Andorra",
+          42.515873,
+          1.569555
+        ]
+      ],
+      "km": 6.25,
+      "gain": 142,
+      "difficulty": "Fácil",
+      "description": "Itinerario circular. Consulta el recorrido en la ficha.",
+      "scenic": true
+    },
+    {
+      "id": "wk220272535",
+      "name": "Paseo entre Bulnes de Abajo y Bulnes de Arriba",
+      "zone": "Picos de Europa",
+      "region": "Cordillera Cantábrica",
+      "subzones": [
+        "Picos de Europa"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/bulnes-de-arriba-bulnes-de-abajo-220272535",
+      "points": [
+        [
+          "Inicio del track · Picos de Europa",
+          43.238183,
+          -4.822057
+        ]
+      ],
+      "km": 2.93,
+      "gain": 108,
+      "difficulty": "Fácil",
+      "description": "El paseo empieza en Bulnes. Calcula la aproximación hasta el pueblo por separado.",
+      "scenic": false
+    },
+    {
+      "id": "wk242753635",
+      "name": "La Fuentona de Ruente desde Ucieda",
+      "zone": "Montaña cántabra",
+      "region": "Cordillera Cantábrica",
+      "subzones": [
+        "Montaña cántabra"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-a-pie/la-fuentona-bonito-paseo-desde-ucieda-a-ruente-en-el-valle-de-cabuerniga-parque-natural-de-saja-bes-242753635",
+      "points": [
+        [
+          "Inicio del track · Montaña cántabra",
+          43.258545,
+          -4.245978
+        ]
+      ],
+      "km": 4.84,
+      "gain": 36,
+      "difficulty": "Fácil",
+      "description": "Itinerario de ida y vuelta. Consulta el recorrido en la ficha.",
+      "scenic": false
+    },
+    {
+      "id": "wk77841041",
+      "name": "Senda fluvial del Minchón",
+      "zone": "Montaña cántabra",
+      "region": "Cordillera Cantábrica",
+      "subzones": [
+        "Montaña cántabra"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-a-pie/senda-fluvial-minchon-cabezon-de-la-sal-77841041",
+      "points": [
+        [
+          "Inicio del track · Montaña cántabra",
+          43.292815,
+          -4.237122
+        ]
+      ],
+      "km": 6,
+      "gain": 19,
+      "difficulty": "Fácil",
+      "description": "Itinerario de ida y vuelta. Consulta el recorrido en la ficha.",
+      "scenic": false
+    },
+    {
+      "id": "wk170217541",
+      "name": "Senda de la Venganza del Conde",
+      "zone": "Montaña palentina",
+      "region": "Cordillera Cantábrica",
+      "subzones": [
+        "Montaña palentina"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/senda-de-la-venganza-del-conde-la-pernia-montana-palentina-170217541",
+      "points": [
+        [
+          "Inicio del track · Montaña palentina",
+          42.968029,
+          -4.494791
+        ]
+      ],
+      "km": 7.07,
+      "gain": 248,
+      "difficulty": "Fácil",
+      "description": "Itinerario circular. Consulta el recorrido en la ficha.",
+      "scenic": false
+    },
+    {
+      "id": "wk26493262",
+      "name": "Senda botánica de la Suerte de Fuente Alta",
+      "zone": "Sierra Nevada",
+      "region": "Sierra Nevada y alrededores",
+      "subzones": [
+        "Sierra Nevada"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/suerte-de-fuente-alta-ruta-botanica-y-entomologica-sierra-nevada-26493262",
+      "points": [
+        [
+          "Inicio del track · Sierra Nevada",
+          37.104561,
+          -3.409491
+        ]
+      ],
+      "km": 5.35,
+      "gain": 182,
+      "difficulty": "Fácil",
+      "description": "Itinerario circular. Consulta el recorrido en la ficha.",
+      "scenic": false
+    },
+    {
+      "id": "wk235895528",
+      "name": "Cascada del Poqueira desde Pampaneira · variante corta",
+      "zone": "Alpujarra",
+      "region": "Sierra Nevada y alrededores",
+      "subzones": [
+        "Alpujarra"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/cascada-rio-poqueira-desde-pampaneira-alpujarra-granada-13-10-2025-235895528",
+      "points": [
+        [
+          "Inicio del track · Alpujarra",
+          36.940192,
+          -3.360984
+        ]
+      ],
+      "km": 2.91,
+      "gain": 80,
+      "difficulty": "Fácil",
+      "description": "Itinerario de ida y vuelta. Consulta el recorrido en la ficha.",
+      "scenic": true
+    },
+    {
+      "id": "wk5839373",
+      "name": "Barranco de Víznar",
+      "zone": "Sierra de Huétor",
+      "region": "Sierra Nevada y alrededores",
+      "subzones": [
+        "Sierra de Huétor"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-a-pie/0557f-barranco-de-viznar-senderos-parque-natural-sierra-de-huetor-20-12-13-5839373",
+      "points": [
+        [
+          "Inicio del track · Sierra de Huétor",
+          37.239973,
+          -3.545346
+        ]
+      ],
+      "km": 3,
+      "gain": 143,
+      "difficulty": "Fácil",
+      "description": "Itinerario de ida y vuelta. Consulta el recorrido en la ficha.",
+      "scenic": true
+    },
+    {
+      "id": "wk185594952",
+      "name": "Llanos del Fraile y Cerro del Púlpito",
+      "zone": "Sierra de Huétor",
+      "region": "Sierra Nevada y alrededores",
+      "subzones": [
+        "Sierra de Huétor"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/llanos-del-fraile-trincheras-hoya-del-esparto-collado-de-las-minas-cerro-del-pulpito-parque-natural-185594952",
+      "points": [
+        [
+          "Inicio del track · Sierra de Huétor",
+          37.269037,
+          -3.521306
+        ]
+      ],
+      "km": 6.12,
+      "gain": 180,
+      "difficulty": "Fácil",
+      "description": "Itinerario circular. Consulta el recorrido en la ficha.",
+      "scenic": true
+    },
+    {
+      "id": "wk94934822",
+      "name": "El Pinarillo y Fuente del Esparto",
+      "zone": "Sierra de Almijara y Tejeda",
+      "region": "Sierra Nevada y alrededores",
+      "subzones": [
+        "Sierra de Almijara y Tejeda"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/area-recreativa-el-pinarillo-fuente-del-esparto-circular-94934822",
+      "points": [
+        [
+          "Inicio del track · Sierra de Almijara y Tejeda",
+          36.796553,
+          -3.850502
+        ]
+      ],
+      "km": 2.66,
+      "gain": 105,
+      "difficulty": "Fácil",
+      "description": "Itinerario circular. Consulta el recorrido en la ficha.",
+      "scenic": false
+    },
+    {
+      "id": "wk241048249",
+      "name": "Ruta de los Molinos entre Canillas de Albaida y Árchez",
+      "zone": "Sierra de Almijara y Tejeda",
+      "region": "Sierra Nevada y alrededores",
+      "subzones": [
+        "Sierra de Almijara y Tejeda"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/ruta-de-los-molinos-canillas-de-albaida-archez-canillas-de-albaida-malaga-241048249",
+      "points": [
+        [
+          "Inicio del track · Sierra de Almijara y Tejeda",
+          36.845863,
+          -3.985822
+        ]
+      ],
+      "km": 7.8,
+      "gain": 208,
+      "difficulty": "Fácil",
+      "description": "Itinerario circular. Consulta el recorrido en la ficha.",
+      "scenic": false
+    },
+    {
+      "id": "wk47844828",
+      "name": "Puerta Verde y El Acebuchal desde Frigiliana",
+      "zone": "Sierra de Almijara y Tejeda",
+      "region": "Sierra Nevada y alrededores",
+      "subzones": [
+        "Sierra de Almijara y Tejeda"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/frigiliana-puerta-verde-acebuchal-47844828",
+      "points": [
+        [
+          "Inicio del track · Sierra de Almijara y Tejeda",
+          36.809311,
+          -3.921921
+        ]
+      ],
+      "km": 8.84,
+      "gain": 159,
+      "difficulty": "Fácil",
+      "description": "Itinerario circular. Consulta el recorrido en la ficha.",
+      "scenic": false
+    },
+    {
+      "id": "wk153707467",
+      "name": "Chorreras de Despeñalagua desde Valverde · circular",
+      "zone": "Sierra de Ayllón",
+      "region": "Otras zonas",
+      "subzones": [
+        "Sierra de Ayllón"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/valverde-de-los-arroyos-chorreas-de-despenalagua-153707467",
+      "points": [
+        [
+          "Inicio del track · Sierra de Ayllón",
+          41.131852,
+          -3.232405
+        ]
+      ],
+      "km": 6.18,
+      "gain": 218,
+      "difficulty": "Fácil",
+      "description": "Itinerario de ida y vuelta. Consulta el recorrido en la ficha.",
+      "scenic": false
+    },
+    {
+      "id": "wk141721209",
+      "name": "Mirador de Uña y Ciudad Encantada",
+      "zone": "Serranía de Cuenca",
+      "region": "Otras zonas",
+      "subzones": [
+        "Serranía de Cuenca"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/una-mirador-de-una-ciudad-encantada-141721209",
+      "points": [
+        [
+          "Inicio del track · Serranía de Cuenca",
+          40.206547,
+          -2.005137
+        ]
+      ],
+      "km": 8.08,
+      "gain": 104,
+      "difficulty": "Fácil",
+      "description": "Itinerario circular. Consulta el recorrido en la ficha.",
+      "scenic": true
+    },
+    {
+      "id": "wk39162178",
+      "name": "Salto de Poveda · variante corta",
+      "zone": "Alto Tajo",
+      "region": "Otras zonas",
+      "subzones": [
+        "Alto Tajo"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/rcgu-49-alto-tajo-el-salto-de-poveda-39162178",
+      "points": [
+        [
+          "Inicio del track · Alto Tajo",
+          40.650012,
+          -1.973897
+        ]
+      ],
+      "km": 4.86,
+      "gain": 137,
+      "difficulty": "Fácil",
+      "description": "Itinerario circular. Consulta el recorrido en la ficha.",
+      "scenic": false
+    },
+    {
+      "id": "wk182642100",
+      "name": "Circular de la cascada de la Fraîche",
+      "zone": "Vanoise",
+      "region": "Alpes franceses",
+      "subzones": [
+        "Vanoise"
+      ],
+      "country": "Francia",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/waterfall-182642100",
+      "points": [
+        [
+          "Inicio del track · Vanoise",
+          45.377886,
+          6.727872
+        ]
+      ],
+      "km": 3.38,
+      "gain": 295,
+      "difficulty": "Fácil",
+      "description": "Itinerario circular. Consulta el recorrido en la ficha.",
+      "scenic": true,
+      "snow": "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche"
+    },
+    {
+      "id": "wk118978849",
+      "name": "Balcón de Mont Bochor y cascada de la Fraîche",
+      "zone": "Vanoise",
+      "region": "Alpes franceses",
+      "subzones": [
+        "Vanoise"
+      ],
+      "country": "Francia",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/mont-bochor-sentier-balcon-cascade-de-la-fraiche-118978849",
+      "points": [
+        [
+          "Inicio del track · Vanoise",
+          45.386472,
+          6.729984
+        ]
+      ],
+      "km": 8.12,
+      "gain": 273,
+      "difficulty": "Fácil",
+      "description": "Tramo lineal desde Mont Bochor. Comprueba el acceso en teleférico y planifica el regreso.",
+      "scenic": true,
+      "snow": "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche"
+    },
+    {
+      "id": "wk185887151",
+      "name": "Del Pont d’Arsine a Villar-d’Arêne",
+      "zone": "Écrins",
+      "region": "Alpes franceses",
+      "subzones": [
+        "Écrins"
+      ],
+      "country": "Francia",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/de-pont-darsine-a-villar-darene-185887151",
+      "points": [
+        [
+          "Inicio del track · Écrins",
+          45.031057,
+          6.362582
+        ]
+      ],
+      "km": 6.55,
+      "gain": 121,
+      "difficulty": "Fácil",
+      "description": "Itinerario circular. Consulta el recorrido en la ficha.",
+      "scenic": false,
+      "snow": "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche"
+    },
+    {
+      "id": "wk5074290",
+      "name": "Paseo por el Val Veny desde La Sorgente",
+      "zone": "Valle de Aosta",
+      "region": "Alpes italianos",
+      "subzones": [
+        "Valle de Aosta"
+      ],
+      "country": "Italia",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-a-pie/da-camping-la-sorgente-in-val-veny-escursione-in-valle-5074290",
+      "points": [
+        [
+          "Inicio del track · Valle de Aosta",
+          45.80521,
+          6.924452
+        ]
+      ],
+      "km": 2.95,
+      "gain": 102,
+      "difficulty": "Fácil",
+      "description": "Itinerario lineal. Planifica el regreso. Consulta el recorrido en la ficha.",
+      "scenic": true,
+      "snow": "https://aineva.it/bollettini/"
+    },
+    {
+      "id": "wk48067622",
+      "name": "Del refugio Quintino Sella a Pian del Re",
+      "zone": "Alpes del Piamonte",
+      "region": "Alpes italianos",
+      "subzones": [
+        "Alpes del Piamonte"
+      ],
+      "country": "Italia",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/e-monviso-tp4-rif-quintinosella-rif-pian-del-re-48067622",
+      "points": [
+        [
+          "Inicio del track · Alpes del Piamonte",
+          44.66579,
+          7.10988
+        ]
+      ],
+      "km": 6.51,
+      "gain": 53,
+      "difficulty": "Fácil",
+      "description": "El track empieza en el refugio Quintino Sella. La duración solo cubre la travesía de bajada a Pian del Re. Planifica la aproximación por separado.",
+      "scenic": false,
+      "snow": "https://aineva.it/bollettini/"
+    },
+    {
+      "id": "wk55343200",
+      "name": "Paseo de Corvara a Colfosco",
+      "zone": "Sella y Alta Badia",
+      "region": "Dolomitas",
+      "subzones": [
+        "Sella y Alta Badia"
+      ],
+      "country": "Italia",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-a-pie/corvara-colfosco-55343200",
+      "points": [
+        [
+          "Inicio del track · Sella y Alta Badia",
+          46.548932,
+          11.872008
+        ]
+      ],
+      "km": 2.15,
+      "gain": 124,
+      "difficulty": "Fácil",
+      "description": "Itinerario lineal de Corvara a Colfosco. Organiza el regreso.",
+      "scenic": false,
+      "snow": "https://aineva.it/bollettini/"
+    },
+    {
+      "id": "wk266584593",
+      "name": "Lago di Braies desde Oberhaus",
+      "zone": "Fanes y Braies",
+      "region": "Dolomitas",
+      "subzones": [
+        "Fanes y Braies"
+      ],
+      "country": "Italia",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/oberhaus-lago-di-braies-7-km-266584593",
+      "points": [
+        [
+          "Inicio del track · Fanes y Braies",
+          46.708905,
+          12.088698
+        ]
+      ],
+      "km": 7.01,
+      "gain": 229,
+      "difficulty": "Fácil",
+      "description": "Itinerario circular. Consulta el recorrido en la ficha.",
+      "scenic": true,
+      "snow": "https://aineva.it/bollettini/"
+    },
+    {
+      "id": "wk190622630",
+      "name": "Cancho de los Brezos · Placas de la Izquierda",
+      "zone": "La Pedriza",
+      "region": "Guadarrama y alrededores",
+      "subzones": [
+        "La Pedriza y Los Porrones"
+      ],
+      "country": "España",
+      "activity": "Escalada",
+      "url": "https://es.wikiloc.com/rutas-escalada/sector-cancho-de-los-brezos-placas-de-la-izquierda-la-pedriza-190622630",
+      "points": [
+        [
+          "Inicio del track · La Pedriza",
+          40.749013,
+          -3.895857
+        ]
+      ],
+      "km": 1.29,
+      "gain": 160,
+      "difficulty": "Moderada",
+      "description": "Escalada en placa. Consulta el croquis y las restricciones del parque.",
+      "scenic": false
+    },
+    {
+      "id": "wk210350399",
+      "name": "El Yelmo · Hermosilla y Esteban Altieri",
+      "zone": "La Pedriza",
+      "region": "Guadarrama y alrededores",
+      "subzones": [
+        "La Pedriza y Los Porrones"
+      ],
+      "country": "España",
+      "activity": "Escalada",
+      "url": "https://es.wikiloc.com/rutas-escalada/via-escalada-hermosilla-esteban-altieri-v-al-yelmopedriza-210350399",
+      "points": [
+        [
+          "Inicio del track · La Pedriza",
+          40.742165,
+          -3.882938
+        ]
+      ],
+      "km": 8.9,
+      "gain": 738,
+      "difficulty": "Moderada",
+      "description": "Combinación de vías de escalada clásica. Consulta el croquis y las restricciones del parque.",
+      "scenic": false
+    },
+    {
+      "id": "wk16072904",
+      "name": "Pico de la Miel · Ezequiel y Espolón Manolín",
+      "zone": "La Cabrera",
+      "region": "Guadarrama y alrededores",
+      "subzones": [
+        "La Cabrera"
+      ],
+      "country": "España",
+      "activity": "Escalada",
+      "url": "https://es.wikiloc.com/rutas-escalada/via-ezequiel-y-via-espolon-manolin-la-cabrera-pico-de-la-miel-16072904",
+      "points": [
+        [
+          "Inicio del track · La Cabrera",
+          40.875957,
+          -3.602928
+        ]
+      ],
+      "km": 2.3,
+      "gain": 193,
+      "difficulty": "Muy difícil",
+      "description": "Combinación de dos vías de escalada clásica en el Pico de la Miel.",
+      "scenic": false
+    },
+    {
+      "id": "wk18847060",
+      "name": "Pico de la Miel · itinerario de escalada clásica",
+      "zone": "La Cabrera",
+      "region": "Guadarrama y alrededores",
+      "subzones": [
+        "La Cabrera"
+      ],
+      "country": "España",
+      "activity": "Escalada",
+      "url": "https://es.wikiloc.com/rutas-escalada/la-cabrera-pico-de-la-miel-18847060",
+      "points": [
+        [
+          "Inicio del track · La Cabrera",
+          40.875633,
+          -3.60341
+        ]
+      ],
+      "km": 4.04,
+      "gain": 1056,
+      "difficulty": "Difícil",
+      "description": "Consulta el croquis y qué tramos incluye el track.",
+      "scenic": false
+    },
+    {
+      "id": "wk35176402",
+      "name": "Pico de la Miel · sector de escalada clásica",
+      "zone": "La Cabrera",
+      "region": "Guadarrama y alrededores",
+      "subzones": [
+        "La Cabrera"
+      ],
+      "country": "España",
+      "activity": "Escalada",
+      "url": "https://es.wikiloc.com/rutas-escalada/escalada-clasica-pico-de-la-miel-la-cabrera-35176402",
+      "points": [
+        [
+          "Inicio del track · La Cabrera",
+          40.874344,
+          -3.607287
+        ]
+      ],
+      "km": 0.8,
+      "gain": 198,
+      "difficulty": "Moderada",
+      "description": "El track recoge el tramo de escalada. Consulta la aproximación y el descenso.",
+      "scenic": false
+    },
+    {
+      "id": "wk53247798",
+      "name": "Patones · sector Perejil",
+      "zone": "Patones",
+      "region": "Guadarrama y alrededores",
+      "subzones": [
+        "Sierra Norte"
+      ],
+      "country": "España",
+      "activity": "Escalada",
+      "url": "https://es.wikiloc.com/rutas-escalada/patones-sector-perejil-53247798",
+      "points": [
+        [
+          "Inicio del track · Patones",
+          40.879916,
+          -3.44382
+        ]
+      ],
+      "km": 0.79,
+      "gain": 26,
+      "difficulty": "Fácil",
+      "description": "El track corresponde al acceso al sector, no a una duración de la jornada de escalada.",
+      "scenic": false
+    },
+    {
+      "id": "wk30935587",
+      "name": "Escalada en el Pontón de la Oliva",
+      "zone": "Patones",
+      "region": "Guadarrama y alrededores",
+      "subzones": [
+        "Sierra Norte"
+      ],
+      "country": "España",
+      "activity": "Escalada",
+      "url": "https://es.wikiloc.com/rutas-escalada/escalada-deportiva-en-patones-ponton-de-la-oliva-30935587",
+      "points": [
+        [
+          "Inicio del track · Patones",
+          40.880068,
+          -3.443579
+        ]
+      ],
+      "km": 1.97,
+      "gain": 263,
+      "difficulty": "Moderada",
+      "description": "Reseña de escalada deportiva en el entorno del Pontón de la Oliva.",
+      "scenic": false
+    },
+    {
+      "id": "wk192109015",
+      "name": "Peña Muñana · Lanchón de Bueyes y Los Lunnis",
+      "zone": "Cadalso de los Vidrios",
+      "region": "Guadarrama y alrededores",
+      "subzones": [
+        "Sierra Oeste"
+      ],
+      "country": "España",
+      "activity": "Escalada",
+      "url": "https://es.wikiloc.com/rutas-escalada/cadalso-de-los-vidrios-escalada-192109015",
+      "points": [
+        [
+          "Inicio del track · Cadalso de los Vidrios",
+          40.299208,
+          -4.42582
+        ]
+      ],
+      "km": 1.57,
+      "gain": 146,
+      "difficulty": "Moderada",
+      "description": "Reseña de dos sectores de escalada de Peña Muñana.",
+      "scenic": false
+    },
+    {
+      "id": "wk28475440",
+      "name": "Peña Muñana · Lanchón de Bueyes",
+      "zone": "Cadalso de los Vidrios",
+      "region": "Guadarrama y alrededores",
+      "subzones": [
+        "Sierra Oeste"
+      ],
+      "country": "España",
+      "activity": "Escalada",
+      "url": "https://es.wikiloc.com/rutas-escalada/cadalso-de-los-vidrios-pena-munana-lanchon-de-los-bueyes-28475440",
+      "points": [
+        [
+          "Inicio del track · Cadalso de los Vidrios",
+          40.298943,
+          -4.424887
+        ]
+      ],
+      "km": 1.01,
+      "gain": 121,
+      "difficulty": "Moderada",
+      "description": "Track de acceso al sector. Consulta el croquis de las vías.",
+      "scenic": false
     }
   ],
   "groups": {

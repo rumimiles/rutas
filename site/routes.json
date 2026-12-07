@@ -1,0 +1,5137 @@
+{
+  "routes": [
+    {
+      "id": "g3",
+      "name": "Paseo por el puerto de Navafría",
+      "zone": "Navafría",
+      "country": "España",
+      "season": "Invierno",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/paseo-por-el-puerto-de-navafria-242319354",
+      "points": [
+        [
+          "Puerto de Navafría (referencia)",
+          41.046,
+          -3.816,
+          1778,
+          "https://www.parquenacionalsierraguadarrama.es/visita/poi-2/112-parking"
+        ]
+      ],
+      "km": 16.73,
+      "gain": 90,
+      "alt": 1815,
+      "duration": "4 h 19 min",
+      "difficulty": "Fácil en Wikiloc",
+      "snow": "https://www.aemet.es/documentos/es/eltiempo/prediccion/montana/boletin_peligro_aludes/AE_Guadarrama.pdf",
+      "variant": "Itinerario de pista desde el puerto, con poco desnivel. Wikiloc lo clasifica como senderismo.",
+      "official": "https://www.parquenacionalsierraguadarrama.es/visita/info-act/condiciones-actuales/meteo",
+      "photo": {
+        "file": "g3.webp",
+        "label": "Puerto de Navafría",
+        "artist": "FDV",
+        "source": "https://commons.wikimedia.org/wiki/File:Puerto-navafria-020110.JPG",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "description": "Paseo por las pistas del puerto de Navafría, con poco desnivel.",
+      "region": "Guadarrama y alrededores",
+      "subzones": [
+        "Valle del Lozoya"
+      ]
+    },
+    {
+      "id": "g5",
+      "name": "Siete Picos y camino Schmid",
+      "zone": "Navacerrada",
+      "country": "España",
+      "season": "Verano",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/puerto-de-navacerrada-casi-siete-picos-collado-ventoso-camino-schmid-108697323",
+      "points": [
+        [
+          "Puerto de Navacerrada (referencia)",
+          40.788,
+          -4.004,
+          1858,
+          "https://www.parquenacionalsierraguadarrama.es/visita/poi-2/112-parking"
+        ]
+      ],
+      "km": 10.35,
+      "gain": 437,
+      "alt": 2130,
+      "duration": "5 h 38 min",
+      "difficulty": "Fácil en Wikiloc",
+      "snow": "",
+      "variant": "Circular desde el puerto por el cordal, el collado Ventoso y el camino Schmid.",
+      "official": "https://www.parquenacionalsierraguadarrama.es/visita/info-act/condiciones-actuales/meteo",
+      "photo": {
+        "file": "g5.webp",
+        "label": "Siete Picos",
+        "artist": "Jlmsaiz",
+        "source": "https://commons.wikimedia.org/wiki/File:Siete_Picos.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "description": "Vuelta circular desde el puerto de Navacerrada por el cordal de Siete Picos, el collado Ventoso y el camino Schmid.",
+      "region": "Guadarrama y alrededores",
+      "subzones": [
+        "Navacerrada y La Barranca"
+      ]
+    },
+    {
+      "id": "g6",
+      "name": "Miradores de la Fuenfría",
+      "zone": "Cercedilla",
+      "country": "España",
+      "season": "Verano",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/ruta-los-miradores-de-la-fuenfria-cerdecilla-245531807",
+      "points": [
+        [
+          "Valle de la Fuenfría (referencia)",
+          40.767,
+          -4.066,
+          1380,
+          "https://www.parquenacionalsierraguadarrama.es/visita/poi-2/112-parking"
+        ]
+      ],
+      "km": 12.45,
+      "gain": 477,
+      "alt": 1719,
+      "duration": "3 h 53 min",
+      "difficulty": "Fácil en Wikiloc",
+      "snow": "",
+      "variant": "Circular por el valle y sus miradores. La ficha de Wikiloc corresponde a una salida de enero.",
+      "official": "https://www.parquenacionalsierraguadarrama.es/visita/info-act/condiciones-actuales/meteo",
+      "photo": {
+        "file": "g6.webp",
+        "label": "Miradores de la Fuenfría",
+        "artist": "Manuel Velazquez",
+        "source": "https://commons.wikimedia.org/wiki/File:CARAMBANOS_EN_LOS_MIRADORES_-_panoramio.jpg",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+      },
+      "description": "Circular por el valle de la Fuenfría, en Cercedilla, que enlaza varios miradores.",
+      "region": "Guadarrama y alrededores",
+      "subzones": [
+        "Cercedilla y Fuenfría"
+      ]
+    },
+    {
+      "id": "g7",
+      "name": "El Yelmo por la chimenea y Corral Ciego",
+      "zone": "La Pedriza",
+      "country": "España",
+      "season": "Verano",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/el-yelmo-desde-cantocochino-corral-ciego-camello-la-pedriza-10983146",
+      "points": [
+        [
+          "Canto Cochino (referencia)",
+          40.75,
+          -3.898,
+          1030,
+          "https://www.parquenacionalsierraguadarrama.es/visita/poi-2/112-parking"
+        ]
+      ],
+      "km": 9.49,
+      "gain": 719,
+      "alt": 1709,
+      "duration": "9 h 40 min",
+      "difficulty": "Difícil",
+      "snow": "",
+      "variant": "Circular desde Canto Cochino. Incluye terreno técnico y la chimenea de acceso a la cumbre.",
+      "official": "https://www.parquenacionalsierraguadarrama.es/visita/info-act/condiciones-actuales/meteo",
+      "photo": {
+        "file": "g7.webp",
+        "label": "El Yelmo, La Pedriza",
+        "artist": "Nicolas Vigier from Paris, France",
+        "source": "https://commons.wikimedia.org/wiki/File:El_Yelmo,_La_Pedriza.jpg",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      },
+      "description": "Circular desde Canto Cochino por Corral Ciego y la chimenea de El Yelmo, con regreso por el entorno del Camello.",
+      "region": "Guadarrama y alrededores",
+      "subzones": [
+        "La Pedriza y Los Porrones"
+      ]
+    },
+    {
+      "id": "g8",
+      "name": "Cuerda Larga de Navacerrada a Morcuera",
+      "zone": "Navacerrada–Morcuera",
+      "country": "España",
+      "season": "Verano",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/cuerda-larga-del-puerto-navacerrada-al-puerto-la-morcuera-sierra-de-guadarrama-4679054",
+      "points": [
+        [
+          "Puerto de Navacerrada (referencia)",
+          40.788,
+          -4.004,
+          1858,
+          "https://www.parquenacionalsierraguadarrama.es/visita/poi-2/112-parking"
+        ]
+      ],
+      "km": 20.64,
+      "gain": 1035,
+      "alt": 2373,
+      "duration": "",
+      "difficulty": "Difícil",
+      "snow": "",
+      "variant": "Travesía lineal de alta montaña. Organiza el regreso desde el puerto de la Morcuera.",
+      "official": "https://www.parquenacionalsierraguadarrama.es/visita/info-act/condiciones-actuales/meteo",
+      "photo": {
+        "file": "g8.webp",
+        "label": "Cuerda Larga",
+        "artist": "Miguel303xm",
+        "source": "https://commons.wikimedia.org/wiki/File:Cuerda_Larga_panor%C3%A1mica.jpg",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+      },
+      "description": "Travesía lineal por el cordal de Cuerda Larga entre los puertos de Navacerrada y la Morcuera.",
+      "region": "Guadarrama y alrededores",
+      "subzones": [
+        "Morcuera y Canencia",
+        "Navacerrada y La Barranca"
+      ]
+    },
+    {
+      "id": "rb1",
+      "name": "Integral de la Cuerda de las Cabrillas",
+      "zone": "Navacerrada",
+      "country": "España",
+      "season": "Verano",
+      "activity": "Alpinismo",
+      "url": "https://es.wikiloc.com/rutas-alpinismo/integral-cuerda-de-las-cabrillas-57132902",
+      "points": [
+        [
+          "Puerto de Navacerrada (referencia)",
+          40.788,
+          -4.004,
+          1858,
+          "https://www.parquenacionalsierraguadarrama.es/visita/poi-2/112-parking"
+        ]
+      ],
+      "km": 14.15,
+      "gain": 712,
+      "alt": 1960,
+      "duration": "4 h 44 min",
+      "difficulty": "Moderada en Wikiloc",
+      "snow": "",
+      "variant": "Recorrido circular por la Cuerda de las Cabrillas. La ficha lo clasifica como alpinismo.",
+      "official": "https://www.parquenacionalsierraguadarrama.es/visita/info-act/condiciones-actuales/meteo",
+      "photo": {
+        "file": "rb1-zona.webp",
+        "label": "Vista del puerto de Navacerrada",
+        "artist": "Rodelar",
+        "source": "https://commons.wikimedia.org/wiki/File:Vista_del_Puerto_de_Navacerrada_01.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "description": "Circular que recorre la Cuerda de las Cabrillas desde el entorno del puerto de Navacerrada.",
+      "region": "Guadarrama y alrededores",
+      "subzones": [
+        "Navacerrada y La Barranca"
+      ]
+    },
+    {
+      "id": "rb2",
+      "name": "Cerro del Telégrafo desde Collado Mediano",
+      "zone": "Collado Mediano",
+      "country": "España",
+      "season": "Verano",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/cerro-del-telegrafo-o-cabeza-mediana-73074501",
+      "points": [
+        [
+          "Collado Mediano (referencia)",
+          40.695,
+          -4.023,
+          null
+        ]
+      ],
+      "km": 9.69,
+      "gain": 394,
+      "alt": 1323,
+      "duration": "3 h 26 min",
+      "difficulty": "Fácil",
+      "snow": "",
+      "variant": "Circular desde Collado Mediano hasta Cabeza Mediana.",
+      "official": "https://www.parquenacionalsierraguadarrama.es/visita/info-act/condiciones-actuales/meteo",
+      "photo": {
+        "file": "rb2.webp",
+        "label": "Telégrafo óptico de Collado Mediano",
+        "artist": "AMolina69",
+        "source": "https://commons.wikimedia.org/wiki/File:Tel%C3%A9grafo_%C3%B3ptico_de_Collado_Mediano_01.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "description": "Circular desde Collado Mediano que sube al Cerro del Telégrafo, también llamado Cabeza Mediana.",
+      "region": "Guadarrama y alrededores",
+      "subzones": [
+        "Navacerrada y La Barranca"
+      ]
+    },
+    {
+      "id": "rb3",
+      "name": "La Najarra por el Pinar de los Cuarteles",
+      "zone": "Miraflores",
+      "country": "España",
+      "season": "Verano",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/la-najarra-por-pinar-de-los-cuarteles-69610360",
+      "points": [
+        [
+          "Miraflores de la Sierra (referencia)",
+          40.814,
+          -3.767,
+          null
+        ]
+      ],
+      "km": 11.39,
+      "gain": 825,
+      "alt": 2115,
+      "duration": "4 h 11 min",
+      "difficulty": "Moderada",
+      "snow": "",
+      "variant": "Circular entre el embalse de Miraflores y La Najarra.",
+      "official": "https://www.parquenacionalsierraguadarrama.es/visita/info-act/condiciones-actuales/meteo",
+      "photo": {
+        "file": "rb3.webp",
+        "label": "La Najarra",
+        "artist": "Miguel303xm",
+        "source": "https://commons.wikimedia.org/wiki/File:La_Najarra.jpg",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+      },
+      "description": "Circular desde el embalse de Miraflores que pasa por el Pinar de los Cuarteles y sube a La Najarra.",
+      "region": "Guadarrama y alrededores",
+      "subzones": [
+        "Morcuera y Canencia"
+      ]
+    },
+    {
+      "id": "rb4",
+      "name": "Callejón de las Abejas y Pared de Santillana",
+      "zone": "La Pedriza",
+      "country": "España",
+      "season": "Verano",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/callejon-de-las-abejas-y-pared-de-santillana-desde-cantocochino-la-pedriza-111817304",
+      "points": [
+        [
+          "Canto Cochino (referencia)",
+          40.75,
+          -3.898,
+          1030,
+          "https://www.parquenacionalsierraguadarrama.es/visita/poi-2/112-parking"
+        ]
+      ],
+      "km": 14.06,
+      "gain": 1037,
+      "alt": 1837,
+      "duration": "10 h 32 min",
+      "difficulty": "Difícil",
+      "snow": "",
+      "variant": "Circular desde Canto Cochino, con mucho desnivel.",
+      "official": "https://www.parquenacionalsierraguadarrama.es/visita/info-act/condiciones-actuales/meteo",
+      "photo": {
+        "file": "rb4-hq.webp",
+        "label": "Peñas y paredes de La Pedriza",
+        "artist": "Carlos Delgado",
+        "source": "https://commons.wikimedia.org/wiki/File:Embalse_de_Santillana_y_La_Pedriza_-_01.jpg",
+        "license": "CC BY-SA 3.0 es",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en"
+      },
+      "description": "Circular desde Canto Cochino por el Callejón de las Abejas y la Pared de Santillana.",
+      "region": "Guadarrama y alrededores",
+      "subzones": [
+        "La Pedriza y Los Porrones"
+      ]
+    },
+    {
+      "id": "rb5",
+      "name": "Bola del Mundo y canales de Peña Cabrita",
+      "zone": "Navacerrada",
+      "country": "España",
+      "season": "Invierno",
+      "activity": "Alpinismo",
+      "url": "https://es.wikiloc.com/rutas-alpinismo/prto-navacerrada-bola-del-mundo-canales-pena-cabrita-206444240",
+      "points": [
+        [
+          "Puerto de Navacerrada (referencia)",
+          40.788,
+          -4.004,
+          1858,
+          "https://www.parquenacionalsierraguadarrama.es/visita/poi-2/112-parking"
+        ]
+      ],
+      "km": 7.77,
+      "gain": 627,
+      "alt": 2260,
+      "duration": "4 h 05 min",
+      "difficulty": "Moderada",
+      "snow": "https://www.aemet.es/documentos/es/eltiempo/prediccion/montana/boletin_peligro_aludes/AE_Guadarrama.pdf",
+      "variant": "Salida de alpinismo desde el puerto de Navacerrada.",
+      "official": "https://www.parquenacionalsierraguadarrama.es/visita/info-act/condiciones-actuales/meteo",
+      "photo": {
+        "file": "rb5-hq.webp",
+        "label": "Bola del Mundo desde Guadarrama",
+        "artist": "CARLOS TEIXIDOR CADENAS",
+        "source": "https://commons.wikimedia.org/wiki/File:Antenas_de_la_Bola_del_Mundo,_en_2025._Sierra_de_Guadarrama._Espa%C3%B1a.jpg",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      },
+      "description": "Recorrido de alpinismo desde el puerto de Navacerrada por la Bola del Mundo y las canales de Peña Cabrita.",
+      "region": "Guadarrama y alrededores",
+      "subzones": [
+        "Navacerrada y La Barranca"
+      ],
+      "technicalNote": "Alpinismo técnico"
+    },
+    {
+      "id": "rb6",
+      "name": "Pico del Nevero por las lagunas glaciares",
+      "zone": "Navafría",
+      "country": "España",
+      "season": "Invierno",
+      "activity": "Alpinismo",
+      "url": "https://es.wikiloc.com/rutas-alpinismo/pico-del-nevero-por-lagunas-glaciares-44323045",
+      "points": [
+        [
+          "Puerto de Navafría (referencia)",
+          41.046,
+          -3.816,
+          1778,
+          "https://www.parquenacionalsierraguadarrama.es/visita/poi-2/112-parking"
+        ]
+      ],
+      "km": 7.12,
+      "gain": 492,
+      "alt": 2208,
+      "duration": "4 h 56 min",
+      "difficulty": "Fácil",
+      "snow": "https://www.aemet.es/documentos/es/eltiempo/prediccion/montana/boletin_peligro_aludes/AE_Guadarrama.pdf",
+      "variant": "Itinerario invernal de alpinismo en el entorno de las lagunillas.",
+      "official": "https://www.parquenacionalsierraguadarrama.es/visita/info-act/condiciones-actuales/meteo",
+      "photo": {
+        "file": "rb6-hq.webp",
+        "label": "Pico del Nevero",
+        "artist": "Benjamín Núñez González",
+        "source": "https://commons.wikimedia.org/wiki/File:El_Nevero,_Sierra_de_Guadarrama,_Madrid,_Espa%C3%B1a,_2020_01.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "description": "Ascensión invernal al pico del Nevero por el entorno de las lagunillas glaciares.",
+      "region": "Guadarrama y alrededores",
+      "subzones": [
+        "Valle del Lozoya"
+      ],
+      "technicalNote": "Alpinismo invernal"
+    },
+    {
+      "id": "rb7",
+      "name": "Peñalara por la Canal Clásica",
+      "zone": "Cotos",
+      "country": "España",
+      "season": "Invierno",
+      "activity": "Alpinismo",
+      "url": "https://es.wikiloc.com/rutas-alpinismo/pto-de-cotos-laguna-grande-canal-clasica-penalara-fuente-de-los-pajaros-senda-del-batallon-alpino-p-15041938",
+      "points": [
+        [
+          "Puerto de Cotos (referencia)",
+          40.823,
+          -3.961,
+          1830,
+          "https://www.parquenacionalsierraguadarrama.es/visita/poi-2/112-parking"
+        ]
+      ],
+      "km": 10.5,
+      "gain": 649,
+      "alt": 2420,
+      "duration": "4 h 44 min",
+      "difficulty": "Difícil",
+      "snow": "https://www.aemet.es/documentos/es/eltiempo/prediccion/montana/boletin_peligro_aludes/AE_Guadarrama.pdf",
+      "variant": "Ascensión por corredor desde el entorno de la Laguna Grande.",
+      "official": "https://www.parquenacionalsierraguadarrama.es/visita/info-act/condiciones-actuales/meteo",
+      "photo": {
+        "file": "g1.webp",
+        "label": "Laguna Grande de Peñalara",
+        "artist": "Miguel303xm",
+        "source": "https://commons.wikimedia.org/wiki/File:Laguna_grande_de_Pe%C3%B1alara.JPG",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5"
+      },
+      "description": "Circular desde Cotos que pasa por la Laguna Grande, sube por la Canal Clásica de Peñalara y vuelve por la Fuente de los Pájaros y el Batallón Alpino.",
+      "region": "Guadarrama y alrededores",
+      "subzones": [
+        "Cotos y Peñalara"
+      ],
+      "technicalNote": "Alpinismo técnico"
+    },
+    {
+      "id": "rb8",
+      "name": "La Maliciosa por el Tubo de la Y",
+      "zone": "La Barranca",
+      "country": "España",
+      "season": "Invierno",
+      "activity": "Alpinismo",
+      "url": "https://es.wikiloc.com/rutas-alpinismo/la-barranca-tubo-de-la-y-la-maliciosa-163624660",
+      "points": [
+        [
+          "Valle de la Barranca (referencia)",
+          40.756,
+          -4.001,
+          null,
+          "https://www.parquenacionalsierraguadarrama.es/visita/poi-2/112-parking"
+        ]
+      ],
+      "km": 7.11,
+      "gain": 913,
+      "alt": 2224,
+      "duration": "3 h 49 min",
+      "difficulty": "Difícil",
+      "snow": "https://www.aemet.es/documentos/es/eltiempo/prediccion/montana/boletin_peligro_aludes/AE_Guadarrama.pdf",
+      "variant": "Ascensión por corredor desde La Barranca.",
+      "official": "https://www.parquenacionalsierraguadarrama.es/visita/info-act/condiciones-actuales/meteo",
+      "photo": {
+        "file": "rb8.webp",
+        "label": "La Maliciosa desde el valle de la Barranca",
+        "artist": "Guimir",
+        "source": "https://commons.wikimedia.org/wiki/File:Lamaliciosadesdelabarranca.jpg",
+        "license": "Dominio público",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:Lamaliciosadesdelabarranca.jpg"
+      },
+      "description": "Ascensión desde La Barranca a La Maliciosa por el corredor conocido como Tubo de la Y.",
+      "region": "Guadarrama y alrededores",
+      "subzones": [
+        "Navacerrada y La Barranca"
+      ],
+      "technicalNote": "Alpinismo técnico"
+    },
+    {
+      "id": "cl1",
+      "name": "Quebrantaherraduras Inferior",
+      "zone": "La Pedriza",
+      "country": "España",
+      "season": "Verano",
+      "activity": "Escalada",
+      "url": "https://es.wikiloc.com/rutas-escalada/escalada-en-la-pedriza-quebrantaherraduras-inferior-295157422",
+      "sourceLinks": [
+        [
+          "Aproximación en Wikiloc",
+          "https://es.wikiloc.com/rutas-escalada/escalada-en-la-pedriza-quebrantaherraduras-inferior-295157422"
+        ]
+      ],
+      "points": [
+        [
+          "La Pedriza · inicio del track",
+          40.72503,
+          -3.887185
+        ]
+      ],
+      "photo": {
+        "file": "cl1-mim.webp",
+        "label": "Foto de portada de la ruta en Wikiloc",
+        "artist": "MimMiller",
+        "source": "https://es.wikiloc.com/rutas-escalada/escalada-en-la-pedriza-quebrantaherraduras-inferior-295157422",
+        "ownCover": true
+      },
+      "description": "Reseña de acceso y escalada al sector Quebrantaherraduras Inferior, en La Pedriza.",
+      "region": "Guadarrama y alrededores",
+      "km": 3.37,
+      "gain": 108,
+      "difficulty": "Moderada",
+      "scenic": false,
+      "subzones": [
+        "La Pedriza y Los Porrones"
+      ]
+    },
+    {
+      "id": "cl2",
+      "name": "Patones · Perejil, Luna y Zona de Arriba",
+      "zone": "Pontón de la Oliva",
+      "country": "España",
+      "season": "Verano",
+      "activity": "Escalada",
+      "url": "https://es.wikiloc.com/rutas-escalada/escalada-en-patones-sectores-de-iniciacion-calentamiento-perejil-luna-zona-de-arriba-info-294757646",
+      "sourceLinks": [
+        [
+          "Sectores en Wikiloc",
+          "https://es.wikiloc.com/rutas-escalada/escalada-en-patones-sectores-de-iniciacion-calentamiento-perejil-luna-zona-de-arriba-info-294757646"
+        ]
+      ],
+      "points": [
+        [
+          "Pontón de la Oliva · inicio del track",
+          40.879556,
+          -3.443659
+        ]
+      ],
+      "photo": {
+        "file": "cl2-mim.webp",
+        "label": "Foto de portada de la ruta en Wikiloc",
+        "artist": "MimMiller",
+        "source": "https://es.wikiloc.com/rutas-escalada/escalada-en-patones-sectores-de-iniciacion-calentamiento-perejil-luna-zona-de-arriba-info-294757646",
+        "ownCover": true
+      },
+      "description": "Reseña de acceso a los sectores de iniciación y calentamiento cerca del Pontón de la Oliva.",
+      "region": "Guadarrama y alrededores",
+      "km": 5.6,
+      "gain": 299,
+      "difficulty": "Moderada",
+      "scenic": true,
+      "subzones": [
+        "Sierra Norte"
+      ]
+    },
+    {
+      "id": "cl3",
+      "name": "Fisuras y placa de Cadalso",
+      "zone": "Cadalso de los Vidrios",
+      "country": "España",
+      "season": "Verano",
+      "activity": "Escalada",
+      "url": "https://es.wikiloc.com/rutas-escalada/escalada-fisuras-y-placa-cadalso-de-los-vidrios-293086941",
+      "sourceLinks": [
+        [
+          "Aproximación en Wikiloc",
+          "https://es.wikiloc.com/rutas-escalada/escalada-fisuras-y-placa-cadalso-de-los-vidrios-293086941"
+        ]
+      ],
+      "points": [
+        [
+          "Cadalso de los Vidrios · inicio del track",
+          40.298977,
+          -4.427025
+        ]
+      ],
+      "photo": {
+        "file": "cl3-mim.webp",
+        "label": "Foto de portada de la ruta en Wikiloc",
+        "artist": "MimMiller",
+        "source": "https://es.wikiloc.com/rutas-escalada/escalada-fisuras-y-placa-cadalso-de-los-vidrios-293086941",
+        "ownCover": true
+      },
+      "description": "Reseña de acceso a un sector de Cadalso con vías de fisura y placa.",
+      "region": "Guadarrama y alrededores",
+      "km": 1.7,
+      "gain": 77,
+      "difficulty": "Fácil",
+      "scenic": false,
+      "subzones": [
+        "Sierra Oeste"
+      ]
+    },
+    {
+      "id": "cl4",
+      "name": "Sector La Cabeza",
+      "zone": "Toledo",
+      "country": "España",
+      "season": "Verano",
+      "activity": "Escalada",
+      "url": "",
+      "sourceLinks": [
+        [
+          "Ficha en theCrag",
+          "https://www.thecrag.com/es/escalar/spain/toledo/area/5198509656"
+        ],
+        [
+          "Reseña del sector",
+          "https://boulderinbcn.blogspot.com/2020/09/escalada-deportiva-en-toledo-sector-la.html"
+        ]
+      ],
+      "points": [
+        [
+          "Toledo · referencia meteorológica",
+          39.853358,
+          -4.031035,
+          null,
+          "https://www.thecrag.com/es/escalar/spain/toledo/area/5198509656"
+        ]
+      ],
+      "photo": {
+        "file": "cl4.webp",
+        "label": "Toledo desde La Piedra, entorno del sector",
+        "artist": "Thomas.minnesota19",
+        "source": "https://commons.wikimedia.org/wiki/File:Toledo_Spain_from_La_Piedra_IMG.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "description": "Sector de escalada deportiva La Cabeza, en Toledo. Consulta las reseñas para el acceso y las vías.",
+      "region": "Otras zonas",
+      "subzones": [
+        "Otros destinos"
+      ]
+    },
+    {
+      "id": "cl5",
+      "name": "Peña Bermeja",
+      "zone": "Carabaña",
+      "country": "España",
+      "season": "Verano",
+      "activity": "Escalada",
+      "url": "",
+      "sourceLinks": [
+        [
+          "Guía en I Wanna Climb",
+          "https://iwannaclimb.com/escalada-espana/escalada-madrid/pena-bermeja/"
+        ]
+      ],
+      "points": [
+        [
+          "Carabaña · referencia meteorológica",
+          40.2548446,
+          -3.2630347,
+          null,
+          "https://iwannaclimb.com/escalada-espana/escalada-madrid/pena-bermeja/"
+        ]
+      ],
+      "photo": {
+        "file": "cl5.webp",
+        "label": "Carabaña, entorno de Peña Bermeja",
+        "artist": "Luis Rogelio HM",
+        "source": "https://commons.wikimedia.org/wiki/File:Caraba%C3%B1a_-_001_(30601972212).jpg",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "description": "Sector de roca de Peña Bermeja, en Carabaña. La guía enlazada reúne la información de acceso y escalada.",
+      "region": "Otras zonas",
+      "subzones": [
+        "Otros destinos"
+      ]
+    },
+    {
+      "id": "r2",
+      "name": "Tablato por la diagonal NW",
+      "zone": "Panticosa",
+      "country": "España",
+      "season": "Invierno",
+      "activity": "Alpinismo",
+      "url": "https://es.wikiloc.com/rutas-alpinismo/tablato-2-685m-por-la-diagonal-nw-pd-200m-45-invernal-desde-banos-de-panticosa-164943647",
+      "points": [
+        [
+          "Casa de Piedra, Panticosa",
+          42.76251,
+          -0.233464,
+          1637,
+          "https://www.rutaspirineos.org/images/circular-picos-del-infierno-desde-el-balneario-de-panticosa/RUTAS-PIRINEOS-circular-picos-del-infierno-desde-el-balneario-de-panticosa_es.pdf"
+        ]
+      ],
+      "km": 12.29,
+      "gain": 1108,
+      "alt": 2694,
+      "duration": "6 horas 31 minutos",
+      "snowRegion": "ES-AR-08",
+      "variant": "",
+      "photo": {
+        "file": "r2.webp",
+        "label": "Subida al collado de Brazato, Panticosa",
+        "artist": "Tushita108",
+        "source": "https://commons.wikimedia.org/wiki/File:Pujada_al_coll_de_Brazato_des_de_la_casa_de_Piedra.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "description": "Ascensión desde Baños de Panticosa al Tablato por la diagonal noroeste.",
+      "region": "Pirineos",
+      "subzones": [
+        "Aragonés"
+      ],
+      "difficulty": "Difícil"
+    },
+    {
+      "id": "r3",
+      "name": "Peyreget por el corredor sur",
+      "zone": "Aspe–Ossau",
+      "country": "Francia",
+      "season": "Invierno",
+      "activity": "Alpinismo",
+      "url": "https://es.wikiloc.com/rutas-alpinismo/corredor-sur-al-peyreget-desde-parking-del-portalet-257831608",
+      "points": [
+        [
+          "Aparcamiento de Anéou",
+          42.8145738,
+          -0.4181232,
+          null,
+          "https://www.montanapegaso.es/carteles/2024/Iniesqui2024_info.pdf#page=4"
+        ],
+        [
+          "Cumbre del Peyreget",
+          42.8309,
+          -0.44133,
+          2487,
+          "https://mapcarta.com/es/18320712"
+        ]
+      ],
+      "km": 9.15,
+      "gain": 818,
+      "alt": 2479,
+      "duration": "6 horas 56 minutos",
+      "difficulty": "Difícil",
+      "variant": "Corredor sur desde el aparcamiento del Portalet.",
+      "photo": {
+        "file": "r3.webp",
+        "label": "Cara sur del Peyreget y del Midi d’Ossau",
+        "artist": "JM Fumeau from Bearn, France",
+        "source": "https://commons.wikimedia.org/wiki/File:La_star_du_Pic_(9495225694).jpg",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "description": "Ascensión al Peyreget desde el aparcamiento de Anéou por el corredor sur.",
+      "region": "Pirineos",
+      "subzones": [
+        "Francés"
+      ]
+    },
+    {
+      "id": "r4",
+      "name": "Peña Blanca",
+      "zone": "Aspe–Ossau",
+      "country": "Francia",
+      "season": "Invierno",
+      "activity": "Alpinismo",
+      "url": "https://es.wikiloc.com/rutas-alpinismo/pena-blanca-pene-blanc-portalet-31538441",
+      "points": [
+        [
+          "Collado del Portalet",
+          42.8046844,
+          -0.4182529,
+          1794,
+          "https://www.rutaspirineos.org/images/midi-d-ossau-por-refugio-pombie/descargar_pdf.php?id=midi-d-ossau-por-refugio-pombie&usrLng=es#page=9"
+        ]
+      ],
+      "km": 7.09,
+      "gain": 606,
+      "alt": 2374,
+      "duration": "",
+      "difficulty": "Difícil",
+      "variant": "Peña Blanca o Pène Blanc, sector del Portalet.",
+      "photo": {
+        "file": "r4.webp",
+        "label": "Entorno del Portalet",
+        "artist": "Jcb-caz-11",
+        "source": "https://commons.wikimedia.org/wiki/File:Pourtalet_3.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "description": "Ascensión a Peña Blanca, también llamada Pène Blanc, en el entorno del puerto del Portalet.",
+      "region": "Pirineos",
+      "subzones": [
+        "Francés"
+      ]
+    },
+    {
+      "id": "r5",
+      "name": "Gradillère y Arazures",
+      "zone": "Aspe–Ossau",
+      "country": "Francia",
+      "season": "Invierno",
+      "activity": "Alpinismo",
+      "url": "https://es.wikiloc.com/rutas-alpinismo/pic-de-gradillere-y-pic-de-arazures-desde-el-parking-de-aneou-invernal-196116718",
+      "points": [
+        [
+          "Aparcamiento de Anéou",
+          42.8145738,
+          -0.4181232,
+          null,
+          "https://www.montanapegaso.es/carteles/2024/Iniesqui2024_info.pdf#page=4"
+        ]
+      ],
+      "km": 10.21,
+      "gain": 696,
+      "alt": 2258,
+      "duration": "6 horas 27 minutos",
+      "difficulty": "Moderado",
+      "variant": "Circular desde el aparcamiento de Anéou.",
+      "photo": {
+        "file": "r5.webp",
+        "label": "Circo de Anéou y Portalet",
+        "artist": "Capbourrut",
+        "source": "https://commons.wikimedia.org/wiki/File:An%C3%A9ou_Pourtalet.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "description": "Circular desde Anéou que enlaza los picos de Gradillère y Arazures.",
+      "region": "Pirineos",
+      "subzones": [
+        "Francés"
+      ]
+    },
+    {
+      "id": "r6",
+      "name": "Peyreget por Col de Pombie",
+      "zone": "Aspe–Ossau",
+      "country": "Francia",
+      "season": "Invierno",
+      "activity": "Alpinismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/peyreget-2-479-m-invernal-desde-portalet-por-el-col-de-pombie-32402859",
+      "points": [
+        [
+          "Aparcamiento de Anéou",
+          42.8145738,
+          -0.4181232,
+          null,
+          "https://www.montanapegaso.es/carteles/2024/Iniesqui2024_info.pdf#page=4"
+        ],
+        [
+          "Cumbre del Peyreget",
+          42.8309,
+          -0.44133,
+          2487,
+          "https://mapcarta.com/es/18320712"
+        ]
+      ],
+      "km": 11.01,
+      "gain": 909,
+      "alt": 2486,
+      "duration": "6 horas 5 minutos",
+      "difficulty": "Moderado",
+      "variant": "Desde el Portalet por el Col de Pombie.",
+      "photo": {
+        "file": "r6.webp",
+        "label": "Refugio de Pombie",
+        "artist": "France64160",
+        "source": "https://commons.wikimedia.org/wiki/File:Refuge_de_Pombie,_vue_g%C3%A9n%C3%A9rale.JPG",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "description": "Ascensión invernal al Peyreget desde el Portalet pasando por el Col de Pombie.",
+      "region": "Pirineos",
+      "subzones": [
+        "Francés"
+      ]
+    },
+    {
+      "id": "r9",
+      "name": "Ibones Azules y Bachimaña",
+      "zone": "Panticosa",
+      "country": "España",
+      "season": "Invierno",
+      "activity": "Alpinismo",
+      "url": "https://es.wikiloc.com/rutas-alpinismo/banos-de-panticosa-ibones-azules-refugio-de-bachimana-invernal-263453955",
+      "points": [
+        [
+          "Casa de Piedra, Panticosa",
+          42.76251,
+          -0.233464,
+          1637,
+          "https://www.rutaspirineos.org/images/circular-picos-del-infierno-desde-el-balneario-de-panticosa/RUTAS-PIRINEOS-circular-picos-del-infierno-desde-el-balneario-de-panticosa_es.pdf"
+        ]
+      ],
+      "km": 9.71,
+      "gain": 894,
+      "alt": 2396,
+      "duration": "7 horas 13 minutos",
+      "difficulty": "Moderado",
+      "snowRegion": "ES-AR-08",
+      "variant": "",
+      "photo": {
+        "file": "r9.webp",
+        "label": "Ibón Azul inferior",
+        "artist": "Francisco Lera",
+        "source": "https://commons.wikimedia.org/wiki/File:Ib%C3%B3n_Azul_inferior_II.JPG",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "description": "Desde Baños de Panticosa hacia los ibones Azules, pasando por el entorno del refugio de Bachimaña.",
+      "region": "Pirineos",
+      "subzones": [
+        "Aragonés"
+      ]
+    },
+    {
+      "id": "r10",
+      "name": "Infierno Central por el corredor sur",
+      "zone": "Panticosa",
+      "country": "España",
+      "season": "Invierno",
+      "activity": "Alpinismo",
+      "url": "https://es.wikiloc.com/rutas-alpinismo/banos-de-panticosa-pico-infierno-central-corredor-sur-pd-aguja-arnales-invernal-122093338",
+      "points": [
+        [
+          "Casa de Piedra, Panticosa",
+          42.76251,
+          -0.233464,
+          1637,
+          "https://www.rutaspirineos.org/images/circular-picos-del-infierno-desde-el-balneario-de-panticosa/RUTAS-PIRINEOS-circular-picos-del-infierno-desde-el-balneario-de-panticosa_es.pdf"
+        ]
+      ],
+      "km": 10.21,
+      "gain": 1562,
+      "alt": 3134,
+      "duration": "4 horas 53 minutos en movimiento",
+      "difficulty": "Moderado",
+      "snowRegion": "ES-AR-08",
+      "variant": "Corredor sur desde Baños de Panticosa. La descripción de la ficha identifica el corredor como PD−.",
+      "photo": {
+        "file": "r10.webp",
+        "label": "Pico del Infierno Central",
+        "artist": "Pacopac",
+        "source": "https://commons.wikimedia.org/wiki/File:Infierno_Central.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "description": "Ascensión desde Baños de Panticosa al Infierno Central por el corredor sur, con la Aguja de Arnales en la reseña.",
+      "region": "Pirineos",
+      "subzones": [
+        "Aragonés"
+      ]
+    },
+    {
+      "id": "r13",
+      "name": "Monte Perdido invernal",
+      "zone": "Ordesa",
+      "country": "España",
+      "season": "Invierno",
+      "activity": "Alpinismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/monte-perdido-desde-refugio-de-goriz-por-la-escupidera-invernal-290443667",
+      "points": [
+        [
+          "Refugio de Góriz",
+          42.6632,
+          0.01851,
+          2200,
+          "https://visor.montanasegura.com/punto/ficha/48"
+        ],
+        [
+          "Cumbre de Monte Perdido",
+          42.65416,
+          0.00275,
+          3348,
+          "https://www.summitpost.org/monte-perdido-summit/376022"
+        ]
+      ],
+      "km": 10.02,
+      "gain": 1212,
+      "alt": 3363,
+      "difficulty": "Difícil",
+      "snowRegion": "ES-AR-11",
+      "variant": "Desde Góriz por la Escupidera.",
+      "official": "https://www.aragon.es/-/parque-nacional-de-ordesa-y-monte-perdido",
+      "photo": {
+        "file": "r13.webp",
+        "label": "Monte Perdido",
+        "artist": "Andrzej Zawislak",
+        "source": "https://commons.wikimedia.org/wiki/File:MontePerdido.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "description": "Ascensión invernal a Monte Perdido desde el refugio de Góriz por la Escupidera.",
+      "region": "Pirineos",
+      "subzones": [
+        "Aragonés"
+      ]
+    },
+    {
+      "id": "r14",
+      "name": "Cola de Caballo invernal",
+      "zone": "Ordesa",
+      "country": "España",
+      "season": "Invierno",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/cola-de-caballo-valle-de-ordesa-invernal-91118689",
+      "points": [
+        [
+          "Pradera de Ordesa",
+          42.6494,
+          -0.10638,
+          null,
+          "https://visor.montanasegura.com/punto/ficha/87"
+        ]
+      ],
+      "km": 20.12,
+      "gain": 652,
+      "alt": 1821,
+      "duration": "6 horas 48 minutos",
+      "snowRegion": "ES-AR-11",
+      "variant": "Desde la Pradera por el fondo del valle de Ordesa.",
+      "official": "https://www.aragon.es/-/parque-nacional-de-ordesa-y-monte-perdido",
+      "photo": {
+        "file": "r14.webp",
+        "label": "Nieve en el Parque Nacional de Ordesa",
+        "artist": "Pamelaestertorres",
+        "source": "https://commons.wikimedia.org/wiki/File:Primeras_nieves_en_el_Parque_Nacional_de_Ordesa_y_Monte_Perdido_12.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "description": "Ruta invernal desde la Pradera de Ordesa hasta Cola de Caballo por el fondo del valle.",
+      "region": "Pirineos",
+      "subzones": [
+        "Aragonés"
+      ]
+    },
+    {
+      "id": "r15",
+      "name": "Aneto por el Salterillo",
+      "zone": "Benasque",
+      "country": "España",
+      "season": "Verano",
+      "activity": "Alpinismo",
+      "url": "https://es.wikiloc.com/rutas-alpinismo/aneto-por-salterillo-18635330",
+      "points": [
+        [
+          "La Besurta",
+          42.678812,
+          0.649928,
+          1900,
+          "https://www.rutespirineus.cat/images/forau-de-aigualluts-refugio-renclusa-desde-la-besurta/RUTAS-PIRINEOS-forau-de-aigualluts-refugio-renclusa-desde-la-besurta_ca.pdf#page=2"
+        ],
+        [
+          "Cumbre del Aneto",
+          42.6309917,
+          0.6566861,
+          3404,
+          "https://es.wikipedia.org/wiki/Pico_Aneto"
+        ]
+      ],
+      "km": 15.87,
+      "gain": 1622,
+      "alt": 3404,
+      "difficulty": "Muy difícil",
+      "variant": "Por el Ibón del Salterillo.",
+      "official": "https://montanasegura.com/subir-al-aneto-con-seguridad/",
+      "photo": {
+        "file": "r15.webp",
+        "label": "Aneto y cascada de Aigualluts",
+        "artist": "Miguel303xm",
+        "source": "https://commons.wikimedia.org/wiki/File:Cascada_Aigualluts_y_Aneto.JPG",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5"
+      },
+      "description": "Ascensión al Aneto desde La Besurta que pasa por el ibón del Salterillo.",
+      "region": "Pirineos",
+      "subzones": [
+        "Aragonés"
+      ]
+    },
+    {
+      "id": "r16",
+      "name": "Monte Perdido desde Góriz",
+      "zone": "Ordesa",
+      "country": "España",
+      "season": "Verano",
+      "activity": "Alpinismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/monte-perdido-desde-goriz-282782118",
+      "points": [
+        [
+          "Refugio de Góriz",
+          42.6632,
+          0.01851,
+          2200,
+          "https://visor.montanasegura.com/punto/ficha/48"
+        ],
+        [
+          "Cumbre de Monte Perdido",
+          42.65416,
+          0.00275,
+          3348,
+          "https://www.summitpost.org/monte-perdido-summit/376022"
+        ]
+      ],
+      "km": 8.57,
+      "gain": 1149,
+      "alt": 3348,
+      "duration": "5 horas 22 minutos",
+      "difficulty": "Difícil",
+      "variant": "Desde el refugio, sin contar la aproximación a Góriz.",
+      "official": "https://www.aragon.es/-/parque-nacional-de-ordesa-y-monte-perdido",
+      "photo": {
+        "file": "r16.webp",
+        "label": "Refugio de Góriz",
+        "artist": "Cubix78",
+        "source": "https://commons.wikimedia.org/wiki/File:Refugio_G%C3%B3riz.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "description": "Ascensión a Monte Perdido con salida en el refugio de Góriz. La aproximación al refugio se planifica aparte.",
+      "region": "Pirineos",
+      "subzones": [
+        "Aragonés"
+      ]
+    },
+    {
+      "id": "r17",
+      "name": "Cola de Caballo por el valle",
+      "zone": "Ordesa",
+      "country": "España",
+      "season": "Verano",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/cola-de-caballo-desde-la-pradera-de-ordesa-valle-de-ordesa-289516381",
+      "points": [
+        [
+          "Pradera de Ordesa",
+          42.6494,
+          -0.10638,
+          null,
+          "https://visor.montanasegura.com/punto/ficha/87"
+        ]
+      ],
+      "km": 19.94,
+      "gain": 534,
+      "alt": 1812,
+      "duration": "5 horas 23 minutos",
+      "difficulty": "Moderado",
+      "variant": "Por el fondo del valle.",
+      "official": "https://www.aragon.es/-/parque-nacional-de-ordesa-y-monte-perdido",
+      "photo": {
+        "file": "r17.webp",
+        "label": "Cascada Cola de Caballo",
+        "artist": "Quijotemancha",
+        "source": "https://commons.wikimedia.org/wiki/File:Cola_de_Caballo_de_Ordesa.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "description": "Ida y vuelta desde la Pradera de Ordesa hasta la cascada de Cola de Caballo por el fondo del valle.",
+      "region": "Pirineos",
+      "subzones": [
+        "Aragonés"
+      ]
+    },
+    {
+      "id": "r18",
+      "name": "Cola de Caballo por Faja de Pelay",
+      "zone": "Ordesa",
+      "country": "España",
+      "season": "Verano",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/circular-cola-de-caballo-por-la-faja-de-pelay-58546653",
+      "points": [
+        [
+          "Pradera de Ordesa",
+          42.6494,
+          -0.10638,
+          null,
+          "https://visor.montanasegura.com/punto/ficha/87"
+        ]
+      ],
+      "km": 19.8,
+      "gain": 1433,
+      "alt": 1975,
+      "duration": "7 horas 54 minutos",
+      "variant": "Circular por la Faja, itinerario diferente del fondo del valle.",
+      "official": "https://www.aragon.es/-/parque-nacional-de-ordesa-y-monte-perdido",
+      "photo": {
+        "file": "r18.webp",
+        "label": "Circo de Soaso desde la Faja de Pelay",
+        "artist": "LBM1948",
+        "source": "https://commons.wikimedia.org/wiki/File:Ordesa,_panor%C3%A1micas_(1993)_02.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "description": "Circular desde la Pradera de Ordesa que llega a Cola de Caballo por la Faja de Pelay.",
+      "region": "Pirineos",
+      "subzones": [
+        "Aragonés"
+      ]
+    },
+    {
+      "id": "r19",
+      "name": "Posets desde Ángel Orús",
+      "zone": "Posets–Maladeta",
+      "country": "España",
+      "season": "Verano",
+      "activity": "Alpinismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/posets-desde-refugio-angel-orus-280126327",
+      "points": [
+        [
+          "Refugio Ángel Orús",
+          42.6274,
+          0.4575,
+          2150,
+          "https://visor.montanasegura.com/punto/ficha/144"
+        ]
+      ],
+      "km": 9.9,
+      "gain": 1237,
+      "alt": 3324,
+      "duration": "7 horas 42 minutos",
+      "difficulty": "Difícil",
+      "variant": "Desde el refugio Ángel Orús.",
+      "photo": {
+        "file": "r19.webp",
+        "label": "Pico Posets",
+        "artist": "Miguel303xm",
+        "source": "https://commons.wikimedia.org/wiki/File:Pico_Posets_from_Forqueta.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "description": "Ascensión al Posets desde el refugio Ángel Orús.",
+      "region": "Pirineos",
+      "subzones": [
+        "Aragonés"
+      ]
+    },
+    {
+      "id": "wk284052236",
+      "name": "Cerro Minguete y Montón de Trigo",
+      "zone": "Puerto de Navacerrada",
+      "country": "España",
+      "season": "Verano",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/cerro-minguete-y-monton-de-trigo-desde-puerto-de-cotos-284052236",
+      "points": [
+        [
+          "Puerto de Navacerrada · inicio del track",
+          40.789533,
+          -4.00136
+        ]
+      ],
+      "km": 15.78,
+      "gain": 640,
+      "difficulty": "Moderada",
+      "description": "El track sube al Cerro Minguete y al Montón de Trigo. El título de Wikiloc menciona Cotos, pero el inicio del track aparece en el puerto de Navacerrada. Comprueba el mapa antes de salir.",
+      "region": "Guadarrama y alrededores",
+      "scenic": true,
+      "photo": {
+        "file": "wk284052236-mim.webp",
+        "label": "Foto de portada de la ruta en Wikiloc",
+        "artist": "MimMiller",
+        "source": "https://es.wikiloc.com/rutas-senderismo/cerro-minguete-y-monton-de-trigo-desde-puerto-de-cotos-284052236",
+        "ownCover": true
+      },
+      "subzones": [
+        "Cercedilla y Fuenfría"
+      ]
+    },
+    {
+      "id": "wk281655787",
+      "name": "Pico Abantos y mirador del Valle de los Caídos",
+      "zone": "San Lorenzo de El Escorial",
+      "country": "España",
+      "season": "Verano",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/pico-abantos-1753m-y-mirador-valle-de-los-caidos-propuesta-de-final-dulce-281655787",
+      "points": [
+        [
+          "San Lorenzo de El Escorial · inicio del track",
+          40.594269,
+          -4.154533
+        ]
+      ],
+      "km": 9.55,
+      "gain": 643,
+      "difficulty": "Moderada",
+      "description": "Ida y vuelta al pico Abantos con paso por un mirador hacia el Valle de los Caídos. La reseña también propone un final dulce.",
+      "region": "Guadarrama y alrededores",
+      "scenic": true,
+      "photo": {
+        "file": "wk281655787-mim.webp",
+        "label": "Foto de portada de la ruta en Wikiloc",
+        "artist": "MimMiller",
+        "source": "https://es.wikiloc.com/rutas-senderismo/pico-abantos-1753m-y-mirador-valle-de-los-caidos-propuesta-de-final-dulce-281655787",
+        "ownCover": true
+      },
+      "subzones": [
+        "Abantos y El Escorial"
+      ]
+    },
+    {
+      "id": "wk268117438",
+      "name": "El Yelmo",
+      "zone": "La Pedriza",
+      "country": "España",
+      "season": "Verano",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/el-yelmo-268117438",
+      "points": [
+        [
+          "La Pedriza · inicio del track",
+          40.761177,
+          -3.824598
+        ]
+      ],
+      "km": 15.64,
+      "gain": 787,
+      "difficulty": "Moderada",
+      "description": "Circular por La Pedriza que sube al Yelmo. Consulta el track para identificar el acceso exacto a la cumbre.",
+      "region": "Guadarrama y alrededores",
+      "scenic": true,
+      "photo": {
+        "file": "wk268117438-mim.webp",
+        "label": "Foto de portada de la ruta en Wikiloc",
+        "artist": "MimMiller",
+        "source": "https://es.wikiloc.com/rutas-senderismo/el-yelmo-268117438",
+        "ownCover": true
+      },
+      "subzones": [
+        "La Pedriza y Los Porrones"
+      ]
+    },
+    {
+      "id": "wk224514851",
+      "name": "Bola del Mundo y Cabezas de Hierro",
+      "zone": "Puerto de Navacerrada",
+      "country": "España",
+      "season": "Verano",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/bola-del-mundo-cabeza-de-hierro-mayor-y-cabeza-de-hierro-menor-desde-parking-navacerrada-224514851",
+      "points": [
+        [
+          "Puerto de Navacerrada · inicio del track",
+          40.789121,
+          -4.002446
+        ]
+      ],
+      "km": 15.41,
+      "gain": 999,
+      "difficulty": "Moderada",
+      "description": "Ida y vuelta desde el aparcamiento de Navacerrada por la Bola del Mundo y las Cabezas de Hierro Mayor y Menor.",
+      "region": "Guadarrama y alrededores",
+      "scenic": true,
+      "photo": {
+        "file": "wk224514851-mim.webp",
+        "label": "Foto de portada de la ruta en Wikiloc",
+        "artist": "MimMiller",
+        "source": "https://es.wikiloc.com/rutas-senderismo/bola-del-mundo-cabeza-de-hierro-mayor-y-cabeza-de-hierro-menor-desde-parking-navacerrada-224514851",
+        "ownCover": true
+      },
+      "subzones": [
+        "Navacerrada y La Barranca",
+        "Morcuera y Canencia"
+      ]
+    },
+    {
+      "id": "wk224045720",
+      "name": "Peñalara pim pam pum",
+      "zone": "Puerto de Cotos",
+      "country": "España",
+      "season": "Verano",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/penalara-pim-pam-pum-224045720",
+      "points": [
+        [
+          "Puerto de Cotos · inicio del track",
+          40.823106,
+          -3.959913
+        ]
+      ],
+      "km": 11.06,
+      "gain": 591,
+      "difficulty": "Moderada",
+      "description": "Circular con salida y regreso en Cotos por el macizo de Peñalara.",
+      "region": "Guadarrama y alrededores",
+      "scenic": true,
+      "photo": {
+        "file": "wk224045720-mim.webp",
+        "label": "Foto de portada de la ruta en Wikiloc",
+        "artist": "MimMiller",
+        "source": "https://es.wikiloc.com/rutas-senderismo/penalara-pim-pam-pum-224045720",
+        "ownCover": true
+      },
+      "subzones": [
+        "Cotos y Peñalara"
+      ]
+    },
+    {
+      "id": "wk172824051",
+      "name": "Dinosaurio de la Maliciosa, pico Jarator y collado de Majaespino",
+      "zone": "Becerril de la Sierra",
+      "country": "España",
+      "season": "Verano",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/dinosaurio-de-la-maliciosa-pico-jarator-y-collado-de-majaespino-desde-becerril-de-la-sierra-172824051",
+      "points": [
+        [
+          "Becerril de la Sierra · inicio del track",
+          40.732008,
+          -3.979877
+        ]
+      ],
+      "km": 9.09,
+      "gain": 597,
+      "difficulty": "Moderada",
+      "description": "Circular desde Becerril que enlaza el Dinosaurio de la Maliciosa, el pico Jarator y el collado de Majaespino.",
+      "region": "Guadarrama y alrededores",
+      "scenic": true,
+      "photo": {
+        "file": "wk172824051-hq.webp",
+        "label": "La Maliciosa desde Becerril",
+        "artist": "jacinta lluch valero",
+        "source": "https://commons.wikimedia.org/wiki/File:La_Maliciosa_desde_Becerril_de_la_Sierra.jpg",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "subzones": [
+        "Navacerrada y La Barranca"
+      ]
+    },
+    {
+      "id": "wk191854564",
+      "name": "Mirador del Cerro, Telégrafo y pico Martillo",
+      "zone": "Moralzarzal",
+      "country": "España",
+      "season": "Verano",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/mirador-del-cerro-cerro-del-telegrafo-y-pico-martillo-datos-historicos-quiz-de-preguntas-191854564",
+      "points": [
+        [
+          "Moralzarzal · inicio del track",
+          40.68019,
+          -3.977048
+        ]
+      ],
+      "km": 8.99,
+      "gain": 346,
+      "difficulty": "Moderada",
+      "description": "Circular que enlaza el Mirador del Cerro, el cerro del Telégrafo y el pico Martillo. La reseña trae datos históricos y un quiz.",
+      "region": "Guadarrama y alrededores",
+      "scenic": true,
+      "photo": {
+        "file": "wk191854564-mim.webp",
+        "label": "Foto de portada de la ruta en Wikiloc",
+        "artist": "MimMiller",
+        "source": "https://es.wikiloc.com/rutas-senderismo/mirador-del-cerro-cerro-del-telegrafo-y-pico-martillo-datos-historicos-quiz-de-preguntas-191854564",
+        "ownCover": true
+      },
+      "subzones": [
+        "Navacerrada y La Barranca"
+      ]
+    },
+    {
+      "id": "wk192843642",
+      "name": "Siete Picos, la ruta mítica de Guadarrama",
+      "zone": "Puerto de Navacerrada",
+      "country": "España",
+      "season": "Verano",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/siete-picos-la-ruta-mitica-de-la-sierra-de-guadarrama-192843642",
+      "points": [
+        [
+          "Puerto de Navacerrada · inicio del track",
+          40.789338,
+          -4.002198
+        ]
+      ],
+      "km": 12.32,
+      "gain": 633,
+      "difficulty": "Moderada",
+      "description": "Circular desde el puerto de Navacerrada por Siete Picos. La reseña añade la leyenda y un quiz.",
+      "region": "Guadarrama y alrededores",
+      "scenic": true,
+      "photo": {
+        "file": "wk192843642-mim.webp",
+        "label": "Foto de portada de la ruta en Wikiloc",
+        "artist": "MimMiller",
+        "source": "https://es.wikiloc.com/rutas-senderismo/siete-picos-la-ruta-mitica-de-la-sierra-de-guadarrama-192843642",
+        "ownCover": true
+      },
+      "subzones": [
+        "Navacerrada y La Barranca"
+      ]
+    },
+    {
+      "id": "wk194890093",
+      "name": "Mirador de los Poetas",
+      "zone": "Cercedilla",
+      "country": "España",
+      "season": "Verano",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/ruta-del-mirador-de-los-poetas-cercedilla-194890093",
+      "points": [
+        [
+          "Cercedilla · inicio del track",
+          40.770348,
+          -4.067736
+        ]
+      ],
+      "km": 9.88,
+      "gain": 361,
+      "difficulty": "Moderada",
+      "description": "Circular por la Fuenfría que pasa por el Mirador de los Poetas.",
+      "region": "Guadarrama y alrededores",
+      "scenic": true,
+      "photo": {
+        "file": "wk194890093-mim.webp",
+        "label": "Foto de portada de la ruta en Wikiloc",
+        "artist": "MimMiller",
+        "source": "https://es.wikiloc.com/rutas-senderismo/ruta-del-mirador-de-los-poetas-cercedilla-194890093",
+        "ownCover": true
+      },
+      "subzones": [
+        "Cercedilla y Fuenfría"
+      ]
+    },
+    {
+      "id": "wk213139304",
+      "name": "La Peñota y Peña del Águila",
+      "zone": "Las Dehesas de Cercedilla",
+      "country": "España",
+      "season": "Verano",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/la-penota-pena-del-aguila-y-collado-de-marichiva-desde-las-dehesas-213139304",
+      "points": [
+        [
+          "Las Dehesas de Cercedilla · inicio del track",
+          40.770217,
+          -4.06959
+        ]
+      ],
+      "km": 12.15,
+      "gain": 837,
+      "difficulty": "Moderada",
+      "description": "Circular desde Las Dehesas que pasa por el collado de Marichiva, la Peña del Águila y La Peñota.",
+      "region": "Guadarrama y alrededores",
+      "scenic": true,
+      "photo": {
+        "file": "wk213139304-mim.webp",
+        "label": "Foto de portada de la ruta en Wikiloc",
+        "artist": "MimMiller",
+        "source": "https://es.wikiloc.com/rutas-senderismo/la-penota-pena-del-aguila-y-collado-de-marichiva-desde-las-dehesas-213139304",
+        "ownCover": true
+      },
+      "subzones": [
+        "Cercedilla y Fuenfría"
+      ]
+    },
+    {
+      "id": "wk191146705",
+      "name": "Miradores de La Barranca · versión con desnivel",
+      "zone": "La Barranca",
+      "country": "España",
+      "season": "Verano",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/ruta-de-miradores-desde-la-barranca-version-desnivel-191146705",
+      "points": [
+        [
+          "La Barranca · inicio del track",
+          40.749878,
+          -3.993339
+        ]
+      ],
+      "km": 11.11,
+      "gain": 564,
+      "difficulty": "Moderada",
+      "description": "Circular por los miradores de La Barranca en la variante con más desnivel.",
+      "region": "Guadarrama y alrededores",
+      "scenic": true,
+      "photo": {
+        "file": "wk191146705-mim.webp",
+        "label": "Foto de portada de la ruta en Wikiloc",
+        "artist": "MimMiller",
+        "source": "https://es.wikiloc.com/rutas-senderismo/ruta-de-miradores-desde-la-barranca-version-desnivel-191146705",
+        "ownCover": true
+      },
+      "subzones": [
+        "Navacerrada y La Barranca"
+      ]
+    },
+    {
+      "id": "wk181925017",
+      "name": "Bosque Finlandés, mirador de Robledos y Las Presillas",
+      "zone": "Rascafría",
+      "country": "España",
+      "season": "Verano",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/ruta-escenica-por-el-bosque-finlandes-el-mirador-de-robledos-y-visita-a-las-presillas-desde-rascafr-181925017",
+      "points": [
+        [
+          "Rascafría · inicio del track",
+          40.901648,
+          -3.878227
+        ]
+      ],
+      "km": 18,
+      "gain": 234,
+      "difficulty": "Moderada",
+      "description": "Circular desde Rascafría que enlaza el Bosque Finlandés, el mirador de Robledos y Las Presillas.",
+      "region": "Guadarrama y alrededores",
+      "scenic": true,
+      "photo": {
+        "file": "wk181925017-mim.webp",
+        "label": "Foto de portada de la ruta en Wikiloc",
+        "artist": "MimMiller",
+        "source": "https://es.wikiloc.com/rutas-senderismo/ruta-escenica-por-el-bosque-finlandes-el-mirador-de-robledos-y-visita-a-las-presillas-desde-rascafr-181925017",
+        "ownCover": true
+      },
+      "subzones": [
+        "Valle del Lozoya"
+      ]
+    },
+    {
+      "id": "wk182843194",
+      "name": "Valdelatas · Senda del Sr. Burns",
+      "zone": "Monte de Valdelatas",
+      "country": "España",
+      "season": "Verano",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/ruta-con-vistas-por-valdelatas-senda-del-sr-burns-accesible-con-coche-o-transporte-publico-quiz-de-182843194",
+      "points": [
+        [
+          "Monte de Valdelatas · inicio del track",
+          40.531949,
+          -3.662312
+        ]
+      ],
+      "km": 11.78,
+      "gain": 176,
+      "difficulty": "Fácil",
+      "description": "Circular por el monte de Valdelatas. Se puede acceder en coche o transporte público, según la reseña.",
+      "region": "Otras zonas",
+      "scenic": true,
+      "photo": {
+        "file": "wk182843194-mim.webp",
+        "label": "Foto de portada de la ruta en Wikiloc",
+        "artist": "MimMiller",
+        "source": "https://es.wikiloc.com/rutas-senderismo/ruta-con-vistas-por-valdelatas-senda-del-sr-burns-accesible-con-coche-o-transporte-publico-quiz-de-182843194",
+        "ownCover": true
+      },
+      "subzones": [
+        "Otros destinos"
+      ]
+    },
+    {
+      "id": "wk182742059",
+      "name": "Miradores de La Barranca",
+      "zone": "La Barranca",
+      "country": "España",
+      "season": "Verano",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/ruta-de-miradores-desde-la-barranca-navacerrada-con-vistas-a-bola-del-mundo-y-maliciosa-182742059",
+      "points": [
+        [
+          "La Barranca · inicio del track",
+          40.754036,
+          -3.994361
+        ]
+      ],
+      "km": 10.72,
+      "gain": 367,
+      "difficulty": "Fácil",
+      "description": "Circular con vistas a la Bola del Mundo y La Maliciosa desde el valle de La Barranca.",
+      "region": "Guadarrama y alrededores",
+      "scenic": true,
+      "photo": {
+        "file": "wk182742059-mim.webp",
+        "label": "Foto de portada de la ruta en Wikiloc",
+        "artist": "MimMiller",
+        "source": "https://es.wikiloc.com/rutas-senderismo/ruta-de-miradores-desde-la-barranca-navacerrada-con-vistas-a-bola-del-mundo-y-maliciosa-182742059",
+        "ownCover": true
+      },
+      "subzones": [
+        "Navacerrada y La Barranca"
+      ]
+    },
+    {
+      "id": "wk184031923",
+      "name": "Cabezas de Hierro y collado de Valdemartín",
+      "zone": "Puerto de Cotos",
+      "country": "España",
+      "season": "Verano",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/cabeza-de-hierro-mayor-cabeza-de-hierro-menor-y-collado-de-valdemartin-desde-puerto-de-cotos-quiz-d-184031923",
+      "points": [
+        [
+          "Puerto de Cotos · inicio del track",
+          40.822823,
+          -3.957814
+        ]
+      ],
+      "km": 14.34,
+      "gain": 1041,
+      "difficulty": "Difícil",
+      "description": "Circular desde Cotos que enlaza las Cabezas de Hierro Mayor y Menor con el collado de Valdemartín.",
+      "region": "Guadarrama y alrededores",
+      "scenic": true,
+      "photo": {
+        "file": "wk184031923-mim.webp",
+        "label": "Foto de portada de la ruta en Wikiloc",
+        "artist": "MimMiller",
+        "source": "https://es.wikiloc.com/rutas-senderismo/cabeza-de-hierro-mayor-cabeza-de-hierro-menor-y-collado-de-valdemartin-desde-puerto-de-cotos-quiz-d-184031923",
+        "ownCover": true
+      },
+      "subzones": [
+        "Cotos y Peñalara",
+        "Morcuera y Canencia"
+      ]
+    },
+    {
+      "id": "wk189622096",
+      "name": "Mujer Muerta · vuelta campo a través",
+      "zone": "Sierra de Guadarrama · vertiente segoviana",
+      "country": "España",
+      "season": "Verano",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/mujer-muerta-vuelta-con-aventura-sin-sendero-campo-a-traves-189622096",
+      "points": [
+        [
+          "Sierra de Guadarrama · vertiente segoviana · inicio del track",
+          40.749175,
+          -4.150935
+        ]
+      ],
+      "km": 22.65,
+      "gain": 1068,
+      "difficulty": "Difícil",
+      "description": "Circular en el cordal de La Mujer Muerta. La vuelta incluye tramos campo a través, sin sendero.",
+      "region": "Guadarrama y alrededores",
+      "scenic": true,
+      "photo": {
+        "file": "wk189622096-mim.webp",
+        "label": "Foto de portada de la ruta en Wikiloc",
+        "artist": "MimMiller",
+        "source": "https://es.wikiloc.com/rutas-senderismo/mujer-muerta-vuelta-con-aventura-sin-sendero-campo-a-traves-189622096",
+        "ownCover": true
+      },
+      "subzones": [
+        "Valsaín y La Granja"
+      ]
+    },
+    {
+      "id": "wk190410403",
+      "name": "Sierra de La Cabrera, del Pico de la Miel a Cancho Gordo",
+      "zone": "La Cabrera",
+      "country": "España",
+      "season": "Verano",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/sierra-de-la-cabrera-desde-pico-de-la-miel-hasta-cancho-gordo-190410403",
+      "points": [
+        [
+          "La Cabrera · inicio del track",
+          40.875509,
+          -3.603211
+        ]
+      ],
+      "km": 11.69,
+      "gain": 701,
+      "difficulty": "Moderada",
+      "description": "Circular de la sierra de La Cabrera que enlaza el Pico de la Miel con Cancho Gordo.",
+      "region": "Guadarrama y alrededores",
+      "scenic": true,
+      "photo": {
+        "file": "wk190410403-mim.webp",
+        "label": "Foto de portada de la ruta en Wikiloc",
+        "artist": "MimMiller",
+        "source": "https://es.wikiloc.com/rutas-senderismo/sierra-de-la-cabrera-desde-pico-de-la-miel-hasta-cancho-gordo-190410403",
+        "ownCover": true
+      },
+      "subzones": [
+        "La Cabrera"
+      ]
+    },
+    {
+      "id": "wk200110140",
+      "name": "Peñalara invernal por Canal Central",
+      "zone": "Puerto de Cotos",
+      "country": "España",
+      "season": "Invierno",
+      "activity": "Alpinismo",
+      "url": "https://es.wikiloc.com/rutas-alpinismo/penalara-invernal-por-canal-central-200110140",
+      "points": [
+        [
+          "Puerto de Cotos · inicio del track",
+          40.823116,
+          -3.959034
+        ]
+      ],
+      "km": 11.16,
+      "gain": 607,
+      "difficulty": "Difícil",
+      "description": "Circular desde Cotos con ascenso a Peñalara por la Canal Central.",
+      "region": "Guadarrama y alrededores",
+      "scenic": true,
+      "snow": "https://www.aemet.es/es/eltiempo/prediccion/montana/boletin_peligro_aludes",
+      "photo": {
+        "file": "wk200110140-mim.webp",
+        "label": "Foto de portada de la ruta en Wikiloc",
+        "artist": "MimMiller",
+        "source": "https://es.wikiloc.com/rutas-alpinismo/penalara-invernal-por-canal-central-200110140",
+        "ownCover": true
+      },
+      "subzones": [
+        "Cotos y Peñalara"
+      ]
+    },
+    {
+      "id": "wk200948265",
+      "name": "Peñalara invernal por el Tubo de Ruau",
+      "zone": "Puerto de Cotos",
+      "country": "España",
+      "season": "Invierno",
+      "activity": "Alpinismo",
+      "url": "https://es.wikiloc.com/rutas-alpinismo/penalara-invernal-por-canal-sureste-tubo-de-ruau-200948265",
+      "points": [
+        [
+          "Puerto de Cotos · inicio del track",
+          40.823043,
+          -3.958677
+        ]
+      ],
+      "km": 10.87,
+      "gain": 647,
+      "difficulty": "Difícil",
+      "description": "Circular desde Cotos por la canal sureste de Peñalara, también llamada Tubo de Ruau.",
+      "region": "Guadarrama y alrededores",
+      "scenic": true,
+      "snow": "https://www.aemet.es/es/eltiempo/prediccion/montana/boletin_peligro_aludes",
+      "photo": {
+        "file": "wk200948265-mim.webp",
+        "label": "Foto de portada de la ruta en Wikiloc",
+        "artist": "MimMiller",
+        "source": "https://es.wikiloc.com/rutas-alpinismo/penalara-invernal-por-canal-sureste-tubo-de-ruau-200948265",
+        "ownCover": true
+      },
+      "subzones": [
+        "Cotos y Peñalara"
+      ]
+    },
+    {
+      "id": "wk204959632",
+      "name": "Maliciosa por el Tubo de Todos",
+      "zone": "La Barranca",
+      "country": "España",
+      "season": "Invierno",
+      "activity": "Alpinismo",
+      "url": "https://es.wikiloc.com/rutas-alpinismo/subida-a-maliciosa-por-el-tubo-de-todos-204959632",
+      "points": [
+        [
+          "La Barranca · inicio del track",
+          40.750304,
+          -3.993159
+        ]
+      ],
+      "km": 9.09,
+      "gain": 932,
+      "difficulty": "Difícil",
+      "description": "Circular desde La Barranca con ascenso a La Maliciosa por el Tubo de Todos.",
+      "region": "Guadarrama y alrededores",
+      "scenic": true,
+      "photo": {
+        "file": "wk204959632-mim.webp",
+        "label": "Foto de portada de la ruta en Wikiloc",
+        "artist": "MimMiller",
+        "source": "https://es.wikiloc.com/rutas-alpinismo/subida-a-maliciosa-por-el-tubo-de-todos-204959632",
+        "ownCover": true
+      },
+      "snow": "https://www.aemet.es/es/eltiempo/prediccion/montana/boletin_peligro_aludes",
+      "subzones": [
+        "Navacerrada y La Barranca"
+      ]
+    },
+    {
+      "id": "wk206614260",
+      "name": "Pico del Nevero invernal",
+      "zone": "Puerto de Navafría",
+      "country": "España",
+      "season": "Invierno",
+      "activity": "Alpinismo",
+      "url": "https://es.wikiloc.com/rutas-alpinismo/mirador-pena-del-cuervo-pico-del-nevero-y-lagunillas-del-nevero-desde-parking-las-lagunillas-206614260",
+      "points": [
+        [
+          "Puerto de Navafría · inicio del track",
+          40.983384,
+          -3.817041
+        ]
+      ],
+      "km": 7.22,
+      "gain": 446,
+      "difficulty": "Moderada",
+      "description": "Ida y vuelta desde el aparcamiento de Las Lagunillas, pasando por el mirador de Peña del Cuervo y las lagunillas del Nevero.",
+      "region": "Guadarrama y alrededores",
+      "scenic": true,
+      "photo": {
+        "file": "wk206614260-mim.webp",
+        "label": "Foto de portada de la ruta en Wikiloc",
+        "artist": "MimMiller",
+        "source": "https://es.wikiloc.com/rutas-alpinismo/mirador-pena-del-cuervo-pico-del-nevero-y-lagunillas-del-nevero-desde-parking-las-lagunillas-206614260",
+        "ownCover": true
+      },
+      "snow": "https://www.aemet.es/es/eltiempo/prediccion/montana/boletin_peligro_aludes",
+      "subzones": [
+        "Valle del Lozoya"
+      ]
+    },
+    {
+      "id": "wk206796058",
+      "name": "Bola del Mundo y Maliciosa invernal",
+      "zone": "Puerto de Navacerrada",
+      "country": "España",
+      "season": "Invierno",
+      "activity": "Alpinismo",
+      "url": "https://es.wikiloc.com/rutas-alpinismo/bola-del-mundo-y-maliciosa-invernal-206796058",
+      "points": [
+        [
+          "Puerto de Navacerrada · inicio del track",
+          40.789348,
+          -4.00226
+        ]
+      ],
+      "km": 10.52,
+      "gain": 764,
+      "difficulty": "Moderada",
+      "description": "Circular invernal desde Navacerrada que enlaza la Bola del Mundo con La Maliciosa.",
+      "region": "Guadarrama y alrededores",
+      "scenic": true,
+      "photo": {
+        "file": "wk206796058-mim.webp",
+        "label": "Foto de portada de la ruta en Wikiloc",
+        "artist": "MimMiller",
+        "source": "https://es.wikiloc.com/rutas-alpinismo/bola-del-mundo-y-maliciosa-invernal-206796058",
+        "ownCover": true
+      },
+      "snow": "https://www.aemet.es/es/eltiempo/prediccion/montana/boletin_peligro_aludes",
+      "subzones": [
+        "Navacerrada y La Barranca"
+      ]
+    },
+    {
+      "id": "wk7108467",
+      "name": "Laguna Grande de Gredos",
+      "zone": "Plataforma de Gredos",
+      "country": "España",
+      "season": "Verano",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/laguna-grande-gredos-7108467",
+      "points": [
+        [
+          "Plataforma de Gredos · inicio del track",
+          40.274776,
+          -5.232453
+        ]
+      ],
+      "km": 14.44,
+      "gain": 659,
+      "difficulty": "Fácil",
+      "description": "Ida y vuelta desde La Plataforma hacia la Laguna Grande por el entorno de Los Barrerones.",
+      "region": "Sierra de Gredos",
+      "scenic": true,
+      "photo": {
+        "file": "laguna-gredos.webp",
+        "label": "Laguna Grande de Gredos",
+        "artist": "Merzes",
+        "source": "https://commons.wikimedia.org/wiki/File:Laguna_grande,_Gredos.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "variant": "La ficha de Wikiloc la clasifica como fácil. Patrimonio Natural describe la senda oficial como de dificultad media-alta.",
+      "sourceLinks": [
+        [
+          "Abrir track en Wikiloc",
+          "https://es.wikiloc.com/rutas-senderismo/laguna-grande-gredos-7108467"
+        ],
+        [
+          "Senda oficial de la Laguna Grande",
+          "https://patrimonionatural.org/senderos/senda-de-la-laguna-grande"
+        ]
+      ],
+      "subzones": [
+        "Gredos norte"
+      ]
+    },
+    {
+      "id": "wk228665381",
+      "name": "Cabezo del Antiñuelo y Cabezo Solana",
+      "zone": "Plataforma de Gredos",
+      "country": "España",
+      "season": "Verano",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/cabezo-del-antinuelo-y-cabezo-solana-desde-la-plataforma-de-gredos-228665381",
+      "points": [
+        [
+          "Plataforma de Gredos · inicio del track",
+          40.274967,
+          -5.232471
+        ]
+      ],
+      "km": 5.96,
+      "gain": 349,
+      "difficulty": "Fácil",
+      "description": "Circular desde La Plataforma de Gredos que enlaza el Cabezo del Antiñuelo y el Cabezo Solana.",
+      "region": "Sierra de Gredos",
+      "scenic": true,
+      "photo": {
+        "file": "wk228665381-zona.webp",
+        "label": "Sierra de Gredos desde Hoyos del Espino",
+        "artist": "Xemenendura",
+        "source": "https://commons.wikimedia.org/wiki/File:Gredos_central_Hoyos_del_Espino.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "subzones": [
+        "Gredos norte"
+      ]
+    },
+    {
+      "id": "wk164318184",
+      "name": "Senda del Pinar de Navarredonda",
+      "zone": "Navarredonda de Gredos",
+      "country": "España",
+      "season": "Verano",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/fuente-de-la-ladera-refugio-pena-historica-y-capilla-del-parador-desde-navarredonda-de-gredos-164318184",
+      "points": [
+        [
+          "Navarredonda de Gredos · inicio del track",
+          40.358757,
+          -5.132673
+        ]
+      ],
+      "km": 7.68,
+      "gain": 129,
+      "difficulty": "Fácil",
+      "description": "Ida y vuelta por la Senda del Pinar PR-AV 19, entre Navarredonda y el Parador de Gredos.",
+      "region": "Sierra de Gredos",
+      "scenic": true,
+      "photo": {
+        "file": "pinar-gredos.webp",
+        "label": "Pinar de Navarredonda de Gredos",
+        "artist": "Xemenendura",
+        "source": "https://commons.wikimedia.org/wiki/File:Pradera_pinar_de_Navarredonda.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "subzones": [
+        "Gredos norte"
+      ]
+    },
+    {
+      "id": "wk18725436",
+      "name": "Ruta del Cares",
+      "zone": "Poncebos",
+      "region": "Cordillera Cantábrica",
+      "subzones": [
+        "Picos de Europa"
+      ],
+      "country": "España",
+      "season": "Verano",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/ruta-del-cares-poncebos-cain-poncebos-asturias-leon-650-m-d-18725436",
+      "points": [
+        [
+          "Poncebos · inicio del track",
+          43.257164,
+          -4.832458
+        ]
+      ],
+      "km": 13.24,
+      "gain": 2203,
+      "difficulty": "Moderada",
+      "description": "Desde Poncebos hasta Caín por el desfiladero del Cares, con vuelta por el mismo camino.",
+      "scenic": true,
+      "photo": {
+        "file": "wk18725436-zona.webp",
+        "label": "Desfiladero del Cares",
+        "artist": "Javier Mendia García from leioa",
+        "source": "https://commons.wikimedia.org/wiki/File:Ruta_del_Cares_(14111030633).jpg",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      }
+    },
+    {
+      "id": "wk29603244",
+      "name": "Fuente Dé y Puertos de Áliva",
+      "zone": "Fuente Dé",
+      "region": "Cordillera Cantábrica",
+      "subzones": [
+        "Picos de Europa"
+      ],
+      "country": "España",
+      "season": "Verano",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/fuente-de-puertos-de-aliva-picos-de-europa-29603244",
+      "points": [
+        [
+          "Fuente Dé · inicio del track",
+          43.153691,
+          -4.805471
+        ]
+      ],
+      "km": 13.77,
+      "gain": 226,
+      "difficulty": "Fácil",
+      "description": "Itinerario entre Fuente Dé y los pastos de Áliva, bajo el macizo central de Picos.",
+      "scenic": true,
+      "photo": {
+        "file": "wk29603244-zona.webp",
+        "label": "Circo de Fuente Dé",
+        "artist": "Javiersanchezechevarria",
+        "source": "https://commons.wikimedia.org/wiki/File:Parque_nacional_de_Picos_de_Europa_-_Fuente_D%C3%A9.png",
+        "license": "CC BY-SA 3.0 es",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en"
+      }
+    },
+    {
+      "id": "wk105363522",
+      "name": "Pueblos de Sajambre por la Senda del Arcediano",
+      "zone": "Oseja de Sajambre",
+      "region": "Cordillera Cantábrica",
+      "subzones": [
+        "Picos de Europa"
+      ],
+      "country": "España",
+      "season": "Verano",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/pueblos-de-oseja-de-sajambre-oseja-ribota-soto-pr-pnpe-10-y-gr-101-senda-del-arcediano-105363522",
+      "points": [
+        [
+          "Oseja de Sajambre · inicio del track",
+          43.136523,
+          -5.038334
+        ]
+      ],
+      "km": 12.34,
+      "gain": 497,
+      "difficulty": "Fácil",
+      "description": "Enlaza Oseja, Ribota y Soto de Sajambre, con tramos de la Senda del Arcediano.",
+      "scenic": true,
+      "photo": {
+        "file": "wk105363522-hq.webp",
+        "label": "Valle de Sajambre",
+        "artist": "ROSUROB",
+        "source": "https://commons.wikimedia.org/wiki/File:Raices_de_tejo_en_el_hayedo_oto%C3%B1al._Cotorra_de_Escoba%C3%B1o._Oseja_de_Sajambre_(Le%C3%B3n)._Parque_Nacional_Picos_de_Europa._ES000003._ROSUROB.JPG",
+        "license": "CC BY-SA 3.0 es",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en"
+      }
+    },
+    {
+      "id": "wk139921579",
+      "name": "Lagos de Saliencia desde La Farrapona",
+      "zone": "Somiedo",
+      "region": "Cordillera Cantábrica",
+      "subzones": [
+        "Montaña asturiana"
+      ],
+      "country": "España",
+      "season": "Verano",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/lagos-de-saliencia-desde-el-alto-de-la-farrapona-corta-139921579",
+      "points": [
+        [
+          "Somiedo · inicio del track",
+          43.056944,
+          -6.090084
+        ]
+      ],
+      "km": 7.89,
+      "gain": 361,
+      "difficulty": "Fácil",
+      "description": "Variante corta hacia los lagos de Saliencia desde el alto de La Farrapona.",
+      "scenic": true,
+      "photo": {
+        "file": "wk139921579-hq.webp",
+        "label": "Lagos de Saliencia, Somiedo",
+        "artist": "Tanja Freibott",
+        "source": "https://commons.wikimedia.org/wiki/File:Camino_hacia_los_Lagos_de_Saliencia_Parque_Natural_de_Somiedo_Asturias.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "id": "wk82716398",
+      "name": "Nacimiento del Asón",
+      "zone": "Asón",
+      "region": "Cordillera Cantábrica",
+      "subzones": [
+        "Montaña cántabra"
+      ],
+      "country": "España",
+      "season": "Verano",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/nacimiento-del-ason-82716398",
+      "points": [
+        [
+          "Asón · inicio del track",
+          43.239655,
+          -3.606095
+        ]
+      ],
+      "km": 10.9,
+      "gain": 419,
+      "difficulty": "Moderada",
+      "description": "Paseo por el valle del Asón junto al río hasta su cascada.",
+      "scenic": true,
+      "photo": {
+        "file": "wk82716398-hq.webp",
+        "label": "Cascada del Asón",
+        "artist": "Tono Reguera",
+        "source": "https://commons.wikimedia.org/wiki/File:Nacimiento_del_r%C3%ADo_As%C3%B3n_(Cantabria).jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "id": "wk292884031",
+      "name": "Pico Susarón desde Puebla de Lillo",
+      "zone": "Puebla de Lillo",
+      "region": "Cordillera Cantábrica",
+      "subzones": [
+        "Montaña leonesa"
+      ],
+      "country": "España",
+      "season": "Verano",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/picu-susaron-desde-puebla-de-lillo-292884031",
+      "points": [
+        [
+          "Puebla de Lillo · inicio del track",
+          43.005778,
+          -5.276522
+        ]
+      ],
+      "km": 12.64,
+      "gain": 756,
+      "difficulty": "Moderada",
+      "description": "Circular al Susarón con vistas hacia el embalse del Porma.",
+      "scenic": true,
+      "photo": {
+        "file": "wk292884031-zona.webp",
+        "label": "Pico Susarón, León",
+        "artist": "Susaron",
+        "source": "https://commons.wikimedia.org/wiki/File:Vista_desde_nido_ametralladora_Lillo.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "id": "wk82273397",
+      "name": "Bosque Fósil de Verdeña",
+      "zone": "Verdeña",
+      "region": "Cordillera Cantábrica",
+      "subzones": [
+        "Montaña palentina"
+      ],
+      "country": "España",
+      "season": "Verano",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/bosque-fosil-cervera-de-pisuerga-82273397",
+      "points": [
+        [
+          "Verdeña · inicio del track",
+          42.94155,
+          -4.460911
+        ]
+      ],
+      "km": 3.58,
+      "gain": 120,
+      "difficulty": "Fácil",
+      "description": "Senda por el entorno de Verdeña hasta el bosque fósil.",
+      "scenic": true,
+      "photo": {
+        "file": "wk82273397-zona.webp",
+        "label": "Bosque fósil de Verdeña",
+        "artist": "FFroi",
+        "source": "https://commons.wikimedia.org/wiki/File:Bosque_f%C3%B3sil_de_Verde%C3%B1a.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "id": "wk9801330",
+      "name": "Lagunas de las Yeguas y del Dílar",
+      "zone": "Hoya de la Mora",
+      "region": "Sierra Nevada y alrededores",
+      "subzones": [
+        "Sierra Nevada"
+      ],
+      "country": "España",
+      "season": "Verano",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/2015-05-27-s-a-nevada-chorreras-del-molinillo-cabecera-del-dilar-lagunas-yeguas-virgen-torcal-ermit-9801330",
+      "points": [
+        [
+          "Hoya de la Mora · inicio del track",
+          37.094837,
+          -3.386537
+        ]
+      ],
+      "km": 15.61,
+      "gain": 848,
+      "difficulty": "Difícil",
+      "description": "Itinerario de alta montaña que enlaza varias lagunas en la cabecera del Dílar.",
+      "scenic": true,
+      "photo": {
+        "file": "wk9801330-hq.webp",
+        "label": "Laguna de las Yeguas, Sierra Nevada",
+        "artist": "kallerna",
+        "source": "https://commons.wikimedia.org/wiki/File:Sierra_Nevada_Laguna_de_las_Yeguas_1.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "id": "wk40551631",
+      "name": "Capileira y refugio del Poqueira",
+      "zone": "Capileira",
+      "region": "Sierra Nevada y alrededores",
+      "subzones": [
+        "Alpujarra"
+      ],
+      "country": "España",
+      "season": "Verano",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/capileira-refugio-poqueira-capilleira-40551631",
+      "points": [
+        [
+          "Capileira · inicio del track",
+          37.010355,
+          -3.336871
+        ]
+      ],
+      "km": 12.38,
+      "gain": 523,
+      "difficulty": "Moderada",
+      "description": "Salida desde Capileira por el barranco del Poqueira hacia el refugio.",
+      "scenic": true,
+      "photo": {
+        "file": "wk40551631-hq.webp",
+        "label": "Capileira y barranco del Poqueira",
+        "artist": "José Luis Filpo Cabana",
+        "source": "https://commons.wikimedia.org/wiki/File:Barranco_del_Poqueira._Capileira.jpg",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+      }
+    },
+    {
+      "id": "wk13556932",
+      "name": "Chullo y Laguna Seca desde la Ragua",
+      "zone": "Puerto de la Ragua",
+      "region": "Sierra Nevada y alrededores",
+      "subzones": [
+        "Sierra Nevada"
+      ],
+      "country": "España",
+      "season": "Verano",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/puerto-de-la-ragua-chullo-laguna-seca-sulayr-13556932",
+      "points": [
+        [
+          "Puerto de la Ragua · inicio del track",
+          37.113687,
+          -3.029512
+        ]
+      ],
+      "km": 14.84,
+      "gain": 637,
+      "difficulty": "Moderada",
+      "description": "Desde el Puerto de la Ragua al Chullo y la Laguna Seca.",
+      "scenic": true,
+      "photo": {
+        "file": "wk13556932-hq.webp",
+        "label": "Puerto de la Ragua, Sierra Nevada",
+        "artist": "Ziegler175",
+        "source": "https://commons.wikimedia.org/wiki/File:Alm10PuertoDeLaRagua.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "id": "wk246761994",
+      "name": "Cruz de Víznar y Cueva del Agua",
+      "zone": "Puerto Lobo",
+      "region": "Sierra Nevada y alrededores",
+      "subzones": [
+        "Sierra de Huétor"
+      ],
+      "country": "España",
+      "season": "Verano",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/puerto-lobo-collado-de-viznar-puesto-de-observacion-cruz-de-viznar-cueva-del-agua-sierra-de-huetor-246761994",
+      "points": [
+        [
+          "Puerto Lobo · inicio del track",
+          37.238791,
+          -3.532769
+        ]
+      ],
+      "km": 10.79,
+      "gain": 389,
+      "difficulty": "Moderada",
+      "description": "Circular por la Cruz de Víznar, el collado de la Rata y la Cueva del Agua.",
+      "scenic": true,
+      "photo": {
+        "file": "wk246761994-hq.webp",
+        "label": "Entorno de la Sierra de Huétor",
+        "artist": "José Antonio Huertas",
+        "source": "https://commons.wikimedia.org/wiki/File:Arboretum_de_la_Alfaguara_(Sierra_de_Hu%C3%A9tor,_Granada).jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "id": "wk129379485",
+      "name": "El Lucero desde Puerto Blanquillo",
+      "zone": "Cómpeta",
+      "region": "Sierra Nevada y alrededores",
+      "subzones": [
+        "Sierra de Almijara y Tejeda"
+      ],
+      "country": "España",
+      "season": "Verano",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/sierra-almijara-subida-al-pico-el-lucero-desde-puerto-blanquillo-129379485",
+      "points": [
+        [
+          "Cómpeta · inicio del track",
+          36.868783,
+          -3.927233
+        ]
+      ],
+      "km": 10.13,
+      "gain": 752,
+      "difficulty": "Difícil",
+      "description": "Ida y vuelta al pico Lucero desde Puerto Blanquillo, en la Sierra de Almijara.",
+      "scenic": true,
+      "photo": {
+        "file": "wk129379485-zona.webp",
+        "label": "Almijara desde la cumbre del Lucero",
+        "artist": "Salvi Lopez",
+        "source": "https://commons.wikimedia.org/wiki/File:Panor%C3%A1mica_oriental_de_la_Sierra_de_Almijara_desde_la_cumbre_del_Lucero_o_de_Los_Moriscos.JPG",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "id": "wk13419534",
+      "name": "Senda de las Carretas en Tejera Negra",
+      "zone": "Cantalojas",
+      "region": "Otras zonas",
+      "subzones": [
+        "Sierra de Ayllón"
+      ],
+      "country": "España",
+      "season": "Verano",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/hayedo-tejera-negra-senda-de-las-carretas-en-primavera-p-nt-sierra-norte-guadalajara-sierra-de-ayll-13419534",
+      "points": [
+        [
+          "Cantalojas · inicio del track",
+          41.235883,
+          -3.349162
+        ]
+      ],
+      "km": 9.81,
+      "gain": 281,
+      "difficulty": "Fácil",
+      "description": "Recorrido entre hayas en el Hayedo de Tejera Negra. Consulta las condiciones de acceso del parque.",
+      "scenic": true,
+      "photo": {
+        "file": "wk13419534-hq.webp",
+        "label": "Hayedo de Tejera Negra",
+        "artist": "Roman Santos from Madrid, Spain",
+        "source": "https://commons.wikimedia.org/wiki/File:Hayedo_de_Tejera_Negra_(4064400333).jpg",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      }
+    },
+    {
+      "id": "wk70030009",
+      "name": "Arroyo de Poyatos y puente romano",
+      "zone": "Poyatos",
+      "region": "Otras zonas",
+      "subzones": [
+        "Serranía de Cuenca"
+      ],
+      "country": "España",
+      "season": "Verano",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/poyatos-arroyo-de-poyatos-puente-romano-70030009",
+      "points": [
+        [
+          "Poyatos · inicio del track",
+          40.415836,
+          -2.031601
+        ]
+      ],
+      "km": 6.7,
+      "gain": 288,
+      "difficulty": "Fácil",
+      "description": "Ruta junto al arroyo de Poyatos hasta el entorno del puente.",
+      "scenic": true,
+      "photo": {
+        "file": "wk70030009-zona.webp",
+        "label": "Entorno de Poyatos, Serranía de Cuenca",
+        "artist": "LBM1948",
+        "source": "https://commons.wikimedia.org/wiki/File:Cuenca_(provincia)_1975_10.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "id": "wk18437880",
+      "name": "Puente de San Pedro y cascada de la Escaleruela",
+      "zone": "Zaorejas",
+      "region": "Otras zonas",
+      "subzones": [
+        "Alto Tajo"
+      ],
+      "country": "España",
+      "season": "Verano",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/puente-de-san-pedro-cascada-de-campillo-mirador-zaorejas-cascada-escaleruela-18437880",
+      "points": [
+        [
+          "Zaorejas · inicio del track",
+          40.798193,
+          -2.155332
+        ]
+      ],
+      "km": 16.53,
+      "gain": 391,
+      "difficulty": "Moderada",
+      "description": "Circular que enlaza el puente de San Pedro, el mirador de Zaorejas y dos cascadas.",
+      "scenic": true,
+      "photo": {
+        "file": "wk18437880-zona.webp",
+        "label": "Mirador del Tajo en Zaorejas",
+        "artist": "Olisacu",
+        "source": "https://commons.wikimedia.org/wiki/File:Mirador_del_Tajo_en_Zaorejas.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "id": "wk3000610",
+      "name": "San Nicolás de Bujaruelo y valle de Otal",
+      "zone": "Bujaruelo",
+      "region": "Pirineos",
+      "subzones": [
+        "Aragonés"
+      ],
+      "country": "España",
+      "season": "Verano",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/san-nicolas-de-bujaruelo-a-valle-del-otal-3000610",
+      "points": [
+        [
+          "Bujaruelo · inicio del track",
+          42.691142,
+          -0.155727
+        ]
+      ],
+      "km": 7.96,
+      "gain": 7,
+      "difficulty": "Fácil",
+      "description": "Desde San Nicolás de Bujaruelo al valle de Otal, por su pista de acceso.",
+      "scenic": true,
+      "photo": {
+        "file": "wk3000610-hq.webp",
+        "label": "Valle de Otal, Bujaruelo",
+        "artist": "Jose Miguel Pintor Ortego",
+        "source": "https://commons.wikimedia.org/wiki/File:Valle_de_Otal.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "id": "wk30760274",
+      "name": "GR-11 · Ochagavía a Villanueva de Aezkoa",
+      "zone": "Selva de Irati",
+      "region": "Pirineos",
+      "subzones": [
+        "Navarro"
+      ],
+      "country": "España",
+      "season": "Verano",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/gr-11-navarra-etapa-41-etapa-6-de-la-fnm-ochagavia-villanueva-de-aezcoa-2017-30760274",
+      "points": [
+        [
+          "Selva de Irati · inicio del track",
+          42.905037,
+          -1.090249
+        ]
+      ],
+      "km": 20.41,
+      "gain": 939,
+      "difficulty": "Fácil",
+      "description": "Etapa del GR-11 entre Ochagavía y Villanueva de Aezkoa. Organiza el regreso desde el final de la etapa.",
+      "scenic": true,
+      "photo": {
+        "file": "wk30760274-hq.webp",
+        "label": "Selva de Irati",
+        "artist": "Pacodonderis",
+        "source": "https://commons.wikimedia.org/wiki/File:SELVA_DE_IRATI_5.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "id": "wk226380233",
+      "name": "Puigmal desde la Vall de Núria",
+      "zone": "Vall de Núria",
+      "region": "Pirineos",
+      "subzones": [
+        "Catalán"
+      ],
+      "country": "España",
+      "season": "Verano",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/el-puigmal-2-910-m-desde-la-vall-de-nuria-ruta-lineal-de-ida-y-vuelta-226380233",
+      "points": [
+        [
+          "Vall de Núria · inicio del track",
+          42.396557,
+          2.152571
+        ]
+      ],
+      "km": 9.25,
+      "gain": 939,
+      "difficulty": "Moderada",
+      "description": "Ascensión de ida y vuelta al Puigmal desde la Vall de Núria.",
+      "scenic": true,
+      "photo": {
+        "file": "wk226380233-zona.webp",
+        "label": "Vall de Núria",
+        "artist": "Marxoaj83",
+        "source": "https://commons.wikimedia.org/wiki/File:La_Vall_de_N%C3%BAria.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "id": "wk13680574",
+      "name": "Lago de Engolasters por el Camí de les Pardines",
+      "zone": "Encamp",
+      "region": "Pirineos",
+      "subzones": [
+        "Andorra"
+      ],
+      "country": "Andorra",
+      "season": "Verano",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-a-pie/cami-de-les-pardines-al-lago-dengolasters-lago-de-engolasters-13680574",
+      "points": [
+        [
+          "Encamp · inicio del track",
+          42.530299,
+          1.59941
+        ]
+      ],
+      "km": 8.57,
+      "gain": 45,
+      "difficulty": "Fácil",
+      "description": "Desde Encamp por el Camí de les Pardines, con una vuelta alrededor del lago.",
+      "scenic": true,
+      "photo": {
+        "file": "wk13680574-hq.webp",
+        "label": "Lago de Engolasters",
+        "artist": "Luis Miguel Bugallo Sánchez (Lmbuga)",
+        "source": "https://commons.wikimedia.org/wiki/File:Encoro_de_Engolasters._Andorra_254.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "id": "wk57466626",
+      "name": "Puerto del Pico y Peña La Fría",
+      "zone": "Puerto del Pico",
+      "region": "Sierra de Gredos",
+      "subzones": [
+        "Gredos sur y Valle del Tiétar"
+      ],
+      "country": "España",
+      "season": "Verano",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/puerto-del-pico-risco-del-biezo-pena-la-fria-1-983-m-risco-del-duque-puerto-del-pico-senda-de-la-ru-57466626",
+      "points": [
+        [
+          "Puerto del Pico · inicio del track",
+          40.322221,
+          -5.013852
+        ]
+      ],
+      "km": 11.43,
+      "gain": 741,
+      "difficulty": "Difícil",
+      "description": "Salida del Puerto del Pico por el Risco del Biezo y Peña La Fría.",
+      "scenic": true,
+      "photo": {
+        "file": "wk57466626-hq.webp",
+        "label": "Puerto del Pico, Gredos",
+        "artist": "Xemenendura",
+        "source": "https://commons.wikimedia.org/wiki/File:Venta_Rasquilla_Puerto_del_Pico.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "id": "wk18285291",
+      "name": "Garganta de los Caballeros desde Navalguijo",
+      "zone": "Navalguijo",
+      "region": "Sierra de Gredos",
+      "subzones": [
+        "Gredos occidental"
+      ],
+      "country": "España",
+      "season": "Verano",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/garganta-de-los-caballeros-y-chorrera-del-lanchon-desde-navalguijo-gredos-18285291",
+      "points": [
+        [
+          "Navalguijo · inicio del track",
+          40.25319,
+          -5.520994
+        ]
+      ],
+      "km": 13.08,
+      "gain": 339,
+      "difficulty": "Fácil",
+      "description": "Desde Navalguijo hacia la garganta y la Chorrera del Lanchón.",
+      "scenic": true,
+      "photo": {
+        "file": "wk18285291-zona.webp",
+        "label": "Garganta de los Caballeros",
+        "artist": "Xemenendura",
+        "source": "https://commons.wikimedia.org/wiki/File:Garganta_de_los_Caballeros.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "id": "wk174470305",
+      "name": "Aneto por la Renclusa",
+      "zone": "Benasque",
+      "region": "Pirineos",
+      "subzones": [
+        "Aragonés"
+      ],
+      "country": "España",
+      "activity": "Alpinismo",
+      "url": "https://es.wikiloc.com/rutas-alpinismo/aneto-3404-ruta-clasica-por-la-renclusa-174470305",
+      "points": [
+        [
+          "Benasque · inicio del track",
+          42.678364,
+          0.650529
+        ]
+      ],
+      "km": 14.6,
+      "gain": 1661,
+      "difficulty": "Muy difícil",
+      "description": "La clásica de la Renclusa, el Portillón Superior y el Paso de Mahoma. La presencia de nieve, hielo y pasos expuestos exige experiencia alpina.",
+      "scenic": true,
+      "exploreOnly": true,
+      "medal": true
+    },
+    {
+      "id": "wk85257223",
+      "name": "Balaitús por Latour y la Gran Diagonal",
+      "zone": "La Sarra y Respomuso",
+      "region": "Pirineos",
+      "subzones": [
+        "Aragonés"
+      ],
+      "country": "España",
+      "activity": "Alpinismo",
+      "url": "https://es.wikiloc.com/rutas-alpinismo/balaitus-por-la-brecha-de-latour-y-la-gran-diagonal-85257223",
+      "points": [
+        [
+          "La Sarra y Respomuso · inicio del track",
+          42.796681,
+          -0.331513
+        ]
+      ],
+      "km": 19.52,
+      "gain": 1810,
+      "difficulty": "Muy difícil",
+      "description": "Travesía circular por la Brecha de Latour y la Gran Diagonal. Terreno técnico y expuesto.",
+      "scenic": true,
+      "exploreOnly": true,
+      "medal": true
+    },
+    {
+      "id": "wk39532701",
+      "name": "Gran Facha desde Respomuso",
+      "zone": "Respomuso",
+      "region": "Pirineos",
+      "subzones": [
+        "Aragonés"
+      ],
+      "country": "España",
+      "activity": "Alpinismo",
+      "url": "https://es.wikiloc.com/rutas-alpinismo/la-gran-facha-desde-el-refugio-respomuso-39532701",
+      "points": [
+        [
+          "Respomuso · inicio del track",
+          42.819227,
+          -0.294164
+        ]
+      ],
+      "km": 12.6,
+      "gain": 983,
+      "difficulty": "Difícil",
+      "description": "Ascensión al tresmil fronterizo desde el refugio de Respomuso por el collado de la Facha.",
+      "scenic": true,
+      "exploreOnly": true,
+      "medal": true
+    },
+    {
+      "id": "wk18716968",
+      "name": "Vignemale por Ossoue",
+      "zone": "Valle de Ossoue",
+      "region": "Pirineos",
+      "subzones": [
+        "Francés"
+      ],
+      "country": "Francia",
+      "activity": "Alpinismo",
+      "url": "https://es.wikiloc.com/rutas-alpinismo/vignemale-desde-el-valle-de-ossoue-18716968",
+      "points": [
+        [
+          "Valle de Ossoue · inicio del track",
+          42.75716,
+          -0.093331
+        ]
+      ],
+      "km": 13.54,
+      "gain": 1520,
+      "difficulty": "Muy difícil",
+      "description": "Ascensión al Vignemale desde el valle de Ossoue. Itinerario glaciar con tramo final de roca y exposición.",
+      "scenic": true,
+      "exploreOnly": true,
+      "medal": true
+    },
+    {
+      "id": "wk282140435",
+      "name": "Taillón por la Brecha de Rolando",
+      "zone": "Gavarnie · Col de Tentes",
+      "region": "Pirineos",
+      "subzones": [
+        "Francés"
+      ],
+      "country": "Francia",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/taillon-y-brecha-de-rolando-desde-col-de-tentes-con-bivac-en-la-cueva-de-la-brecha-282140435",
+      "points": [
+        [
+          "Gavarnie · Col de Tentes · inicio del track",
+          42.713721,
+          -0.050544
+        ]
+      ],
+      "km": 16.02,
+      "gain": 1213,
+      "difficulty": "Difícil",
+      "description": "Circular desde el Col de Tentes por Taillón, la Brecha de Rolando y Sarradets. El track recoge una variante que evita el tramo clásico bajo Punta Bazillac. Confirma los avisos vigentes con el refugio.",
+      "scenic": true,
+      "exploreOnly": true,
+      "medal": true
+    },
+    {
+      "id": "wk5347642",
+      "name": "Pica d’Estats desde Vallferrera",
+      "zone": "Vall Ferrera",
+      "region": "Pirineos",
+      "subzones": [
+        "Catalán"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/pica-estats-refugi-vallferrera-5347642",
+      "points": [
+        [
+          "Vall Ferrera · inicio del track",
+          42.625528,
+          1.387968
+        ]
+      ],
+      "km": 17.78,
+      "gain": 1526,
+      "difficulty": "Difícil",
+      "description": "La vía clásica por los lagos y el Port de Sotllo, con paso por la vertiente francesa. Puede conservar neveros.",
+      "scenic": true,
+      "exploreOnly": true,
+      "medal": true
+    },
+    {
+      "id": "wk227096129",
+      "name": "Lac Blanc y lagos de Chéserys",
+      "zone": "Chamonix · La Flégère",
+      "region": "Alpes franceses",
+      "subzones": [
+        "Chamonix y Mont Blanc"
+      ],
+      "country": "Francia",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/lac-blanc-lacs-des-cheserys-chamonix-227096129",
+      "points": [
+        [
+          "Chamonix · La Flégère · inicio del track",
+          45.960749,
+          6.886919
+        ]
+      ],
+      "km": 6.99,
+      "gain": 532,
+      "difficulty": "Moderada",
+      "description": "Circular por dos de los rincones más conocidos del balcón sur del valle de Chamonix, con vistas al macizo del Mont Blanc.",
+      "scenic": true,
+      "exploreOnly": true,
+      "medal": true,
+      "snow": "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche"
+    },
+    {
+      "id": "wk15190015",
+      "name": "Grand Balcon Nord y Mer de Glace",
+      "zone": "Chamonix · Plan de l’Aiguille",
+      "region": "Alpes franceses",
+      "subzones": [
+        "Chamonix y Mont Blanc"
+      ],
+      "country": "Francia",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/plan-de-laiguille-lac-bleu-grand-balcon-nord-mer-de-glace-refugio-rochers-des-mottets-chamonix-15190015",
+      "points": [
+        [
+          "Chamonix · Plan de l’Aiguille · inicio del track",
+          45.901422,
+          6.88502
+        ]
+      ],
+      "km": 14.05,
+      "gain": 156,
+      "difficulty": "Moderada",
+      "description": "Travesía desde Plan de l’Aiguille por Lac Bleu y Montenvers, con descenso a Chamonix por Rochers des Mottets.",
+      "scenic": true,
+      "exploreOnly": true,
+      "medal": true,
+      "snow": "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche"
+    },
+    {
+      "id": "wk257908256",
+      "name": "Tour del Mont Blanc en siete etapas",
+      "zone": "Les Houches",
+      "region": "Alpes franceses",
+      "subzones": [
+        "Chamonix y Mont Blanc"
+      ],
+      "country": "Francia",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/tour-del-mont-blanc-tmb-7-etapas-257908256",
+      "points": [
+        [
+          "Les Houches · inicio del track",
+          45.873885,
+          6.779217
+        ]
+      ],
+      "km": 117.44,
+      "gain": 6732,
+      "difficulty": "Difícil",
+      "description": "Travesía de varios días por Francia, Italia y Suiza. La reseña enlaza los tracks de cada etapa y sus variantes.",
+      "scenic": true,
+      "exploreOnly": true,
+      "medal": true,
+      "snow": "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche",
+      "snowExtra": [
+        "Boletines de Italia · AINEVA",
+        "https://aineva.it/bollettini/"
+      ]
+    },
+    {
+      "id": "wk284630935",
+      "name": "Lac des Vaches y Col de la Vanoise",
+      "zone": "Pralognan-la-Vanoise",
+      "region": "Alpes franceses",
+      "subzones": [
+        "Vanoise"
+      ],
+      "country": "Francia",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/pralognan-la-vanoise-lac-des-vaches-col-de-la-vanoise-cirque-de-lancelin-284630935",
+      "points": [
+        [
+          "Pralognan-la-Vanoise · inicio del track",
+          45.378069,
+          6.727062
+        ]
+      ],
+      "km": 15.07,
+      "gain": 1085,
+      "difficulty": "Fácil",
+      "description": "Circular de alta montaña por el Lac des Vaches, el Col de la Vanoise y el circo de l’Ancelin. Acumula más de 1.000 m de subida.",
+      "scenic": true,
+      "exploreOnly": true,
+      "medal": true,
+      "snow": "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche"
+    },
+    {
+      "id": "wk225620920",
+      "name": "Mont Blanc por Goûter",
+      "zone": "Saint-Gervais · Nid d’Aigle",
+      "region": "Alpes franceses",
+      "subzones": [
+        "Chamonix y Mont Blanc"
+      ],
+      "country": "Francia",
+      "activity": "Alpinismo",
+      "url": "https://es.wikiloc.com/rutas-alpinismo/mont-blanc-ruta-gouter-225620920",
+      "points": [
+        [
+          "Saint-Gervais · Nid d’Aigle · inicio del track",
+          45.858887,
+          6.797916
+        ]
+      ],
+      "km": 18.08,
+      "gain": 2466,
+      "difficulty": "Muy difícil",
+      "description": "Ascensión en tres jornadas por Tête Rousse y el refugio de Goûter. Hay terreno glaciar, gran altitud y exposición a desprendimientos en el Grand Couloir.",
+      "scenic": true,
+      "exploreOnly": true,
+      "medal": true,
+      "snow": "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche"
+    },
+    {
+      "id": "wk57083888",
+      "name": "Courmayeur, Bertone y Rifugio Bonatti",
+      "zone": "Courmayeur",
+      "region": "Alpes italianos",
+      "subzones": [
+        "Valle de Aosta"
+      ],
+      "country": "Italia",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/italia-tmb-tour-du-mont-blanc-de-courmayeur-a-villair-rifugio-bertone-y-rifugio-walter-bonatti-57083888",
+      "points": [
+        [
+          "Courmayeur · inicio del track",
+          45.79127,
+          6.970769
+        ]
+      ],
+      "km": 12.08,
+      "gain": 1096,
+      "difficulty": "Difícil",
+      "description": "Etapa lineal del Tour del Mont Blanc por Villair y el refugio Bertone hasta el refugio Bonatti, con vistas a la vertiente italiana del macizo.",
+      "scenic": true,
+      "exploreOnly": true,
+      "medal": true,
+      "snow": "https://aineva.it/bollettini/"
+    },
+    {
+      "id": "wk81344750",
+      "name": "Gran Paradiso por Vittorio Emanuele II",
+      "zone": "Pont · Valsavarenche",
+      "region": "Alpes italianos",
+      "subzones": [
+        "Valle de Aosta"
+      ],
+      "country": "Italia",
+      "activity": "Alpinismo",
+      "url": "https://es.wikiloc.com/rutas-alpinismo/gran-paradiso-81344750",
+      "points": [
+        [
+          "Pont · Valsavarenche · inicio del track",
+          45.523908,
+          7.201415
+        ]
+      ],
+      "km": 19.25,
+      "gain": 2087,
+      "difficulty": "Difícil",
+      "description": "Cuatro mil del Valle de Aosta desde Pont, pasando por el refugio Vittorio Emanuele II. Ascensión glaciar de alta montaña.",
+      "scenic": true,
+      "exploreOnly": true,
+      "medal": true,
+      "snow": "https://aineva.it/bollettini/"
+    },
+    {
+      "id": "wk41525003",
+      "name": "Mont Chétif y lago de Miage",
+      "zone": "Courmayeur · Val Veny",
+      "region": "Alpes italianos",
+      "subzones": [
+        "Valle de Aosta"
+      ],
+      "country": "Italia",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/val-veny-courmayeur-a-mont-chatif-mas-lac-du-miage-41525003",
+      "points": [
+        [
+          "Courmayeur · Val Veny · inicio del track",
+          45.795284,
+          6.964534
+        ]
+      ],
+      "km": 21.12,
+      "gain": 1703,
+      "difficulty": "Fácil",
+      "description": "Jornada larga que combina el mirador del Mont Chétif y el lago glaciar de Miage. Comprueba el final del track y organiza el regreso.",
+      "scenic": true,
+      "exploreOnly": true,
+      "medal": true,
+      "snow": "https://aineva.it/bollettini/"
+    },
+    {
+      "id": "wk224005154",
+      "name": "Tre Cime de Lavaredo y Cadini di Misurina",
+      "zone": "Rifugio Auronzo",
+      "region": "Dolomitas",
+      "subzones": [
+        "Cortina y Cadore"
+      ],
+      "country": "Italia",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/tre-cime-di-lavaredo-cuevas-refugio-locatelli-cadini-di-misurina-224005154",
+      "points": [
+        [
+          "Rifugio Auronzo · inicio del track",
+          46.612799,
+          12.293753
+        ]
+      ],
+      "km": 14.45,
+      "gain": 588,
+      "difficulty": "Fácil",
+      "description": "Circular por las Tre Cime y el refugio Locatelli, con una extensión al mirador de Cadini. El sendero al mirador tiene tramos estrechos y expuestos.",
+      "scenic": true,
+      "exploreOnly": true,
+      "medal": true,
+      "snow": "https://aineva.it/bollettini/"
+    },
+    {
+      "id": "wk178798506",
+      "name": "Lago di Sorapis · circular de altura",
+      "zone": "Passo Tre Croci",
+      "region": "Dolomitas",
+      "subzones": [
+        "Cortina y Cadore"
+      ],
+      "country": "Italia",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/lago-sorapis-dolomitas-178798506",
+      "points": [
+        [
+          "Passo Tre Croci · inicio del track",
+          46.556613,
+          12.202942
+        ]
+      ],
+      "km": 16.25,
+      "gain": 1420,
+      "difficulty": "Difícil",
+      "description": "Lago glaciar al pie del Dito di Dio. Esta variante circular supera los 1.400 m de subida y tiene tramos expuestos.",
+      "scenic": true,
+      "exploreOnly": true,
+      "medal": true,
+      "snow": "https://aineva.it/bollettini/"
+    },
+    {
+      "id": "wk27831586",
+      "name": "Seceda y las Odle",
+      "zone": "Val Gardena",
+      "region": "Dolomitas",
+      "subzones": [
+        "Val Gardena y Odle"
+      ],
+      "country": "Italia",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/seceda-odle-27831586",
+      "points": [
+        [
+          "Val Gardena · inicio del track",
+          46.566395,
+          11.724549
+        ]
+      ],
+      "km": 15.89,
+      "gain": 901,
+      "difficulty": "Fácil",
+      "description": "Vuelta por los prados de Seceda al pie de las agujas del grupo Odle. Jornada de casi 16 km y 900 m de subida.",
+      "scenic": true,
+      "exploreOnly": true,
+      "medal": true,
+      "snow": "https://aineva.it/bollettini/"
+    },
+    {
+      "id": "wk26759459",
+      "name": "Tofana di Mezzo por Punta Anna y Aglio",
+      "zone": "Rifugio Dibona",
+      "region": "Dolomitas",
+      "subzones": [
+        "Cortina y Cadore"
+      ],
+      "country": "Italia",
+      "activity": "Vía ferrata",
+      "url": "https://es.wikiloc.com/rutas-via-ferrata/dolomites-tofana-di-mezzo-ferrata-punta-anna-aglio-26759459",
+      "points": [
+        [
+          "Rifugio Dibona · inicio del track",
+          46.533079,
+          12.071185
+        ]
+      ],
+      "km": 11.73,
+      "gain": 1962,
+      "difficulty": "Difícil",
+      "description": "Encadenamiento de dos ferratas de alta montaña hasta la Tofana di Mezzo, con mucho desnivel y tramos aéreos.",
+      "scenic": true,
+      "exploreOnly": true,
+      "medal": true,
+      "snow": "https://aineva.it/bollettini/"
+    },
+    {
+      "id": "wk285683576",
+      "name": "Ferrata Tridentina y Pisciadù",
+      "zone": "Passo Gardena",
+      "region": "Dolomitas",
+      "subzones": [
+        "Sella y Alta Badia"
+      ],
+      "country": "Italia",
+      "activity": "Vía ferrata",
+      "url": "https://es.wikiloc.com/rutas-via-ferrata/via-ferrata-brigata-tridantina-pisciadu-285683576",
+      "points": [
+        [
+          "Passo Gardena · inicio del track",
+          46.547362,
+          11.821207
+        ]
+      ],
+      "km": 6.5,
+      "gain": 705,
+      "difficulty": "Moderada",
+      "description": "Ferrata del grupo Sella con paredes verticales, puente colgante y paso por el refugio Franco Cavazza al Pisciadù.",
+      "scenic": true,
+      "exploreOnly": true,
+      "medal": true,
+      "snow": "https://aineva.it/bollettini/"
+    },
+    {
+      "id": "wk293441315",
+      "name": "Abedular de Canencia",
+      "zone": "Puerto de Canencia",
+      "region": "Guadarrama y alrededores",
+      "subzones": [
+        "Morcuera y Canencia"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/circular-por-el-abedular-de-canencia-desde-el-puerto-de-canencia-sierra-de-guadarrama-293441315",
+      "points": [
+        [
+          "Puerto de Canencia · inicio del track",
+          40.870647,
+          -3.764905
+        ]
+      ],
+      "km": 14.53,
+      "gain": 477,
+      "difficulty": "Moderada",
+      "description": "Circular de bosque desde el Puerto de Canencia, con paso por el abedular.",
+      "scenic": true,
+      "exploreOnly": true
+    },
+    {
+      "id": "wk284507012",
+      "name": "Almanzor por la Plataforma",
+      "zone": "Plataforma de Gredos",
+      "region": "Sierra de Gredos",
+      "subzones": [
+        "Gredos norte"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/pico-almanzor-desde-plataforma-de-gredos-284507012",
+      "points": [
+        [
+          "Plataforma de Gredos · inicio del track",
+          40.276442,
+          -5.231597
+        ]
+      ],
+      "km": 22.24,
+      "gain": 1454,
+      "difficulty": "Muy difícil",
+      "description": "Ascensión al techo de Gredos por la Laguna Grande. El tramo final es rocoso y expuesto.",
+      "scenic": true,
+      "exploreOnly": true
+    },
+    {
+      "id": "wk258722959",
+      "name": "Charco Verde desde Guisando",
+      "zone": "Guisando",
+      "region": "Sierra de Gredos",
+      "subzones": [
+        "Gredos sur y Valle del Tiétar"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/charco-verde-desde-guisando-circular-258722959",
+      "points": [
+        [
+          "Guisando · inicio del track",
+          40.220856,
+          -5.141047
+        ]
+      ],
+      "km": 3.42,
+      "gain": 134,
+      "difficulty": "Fácil",
+      "description": "Paseo circular desde Guisando hasta el Charco Verde.",
+      "scenic": true,
+      "exploreOnly": true
+    },
+    {
+      "id": "wk11225586",
+      "name": "Miradores de Revilla y garganta de Escuaín",
+      "zone": "Revilla",
+      "region": "Pirineos",
+      "subzones": [
+        "Aragonés"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/miradores-de-revilla-de-la-garganta-de-escuain-y-vuelta-por-la-loresa-pirineo-aragones-11225586",
+      "points": [
+        [
+          "Revilla · inicio del track",
+          42.597609,
+          0.142191
+        ]
+      ],
+      "km": 4.71,
+      "gain": 254,
+      "difficulty": "Fácil",
+      "description": "Circular corta entre los miradores de la garganta de Escuaín y el regreso por La Loresa.",
+      "scenic": true,
+      "exploreOnly": true
+    },
+    {
+      "id": "wk268574584",
+      "name": "Sant Maurici y Amitges",
+      "zone": "Espot",
+      "region": "Pirineos",
+      "subzones": [
+        "Catalán"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/sant-maurici-y-amitges-en-el-parque-nacional-de-aiguestortes-268574584",
+      "points": [
+        [
+          "Espot · inicio del track",
+          42.58456,
+          1.047283
+        ]
+      ],
+      "km": 19.59,
+      "gain": 839,
+      "difficulty": "Fácil",
+      "description": "Circular por los lagos de Sant Maurici y Amitges dentro de Aigüestortes. Jornada larga de casi 20 km.",
+      "scenic": true,
+      "exploreOnly": true
+    },
+    {
+      "id": "wk237846207",
+      "name": "Cascadas de Úrsula",
+      "zone": "Lamiña",
+      "region": "Cordillera Cantábrica",
+      "subzones": [
+        "Montaña cántabra"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/cascadas-de-ursula-en-lamina-237846207",
+      "points": [
+        [
+          "Lamiña · inicio del track",
+          43.233985,
+          -4.281663
+        ]
+      ],
+      "km": 9.34,
+      "gain": 238,
+      "difficulty": "Fácil",
+      "description": "Circular desde Lamiña por bosque y cascadas en la zona del Saja.",
+      "scenic": true,
+      "exploreOnly": true
+    },
+    {
+      "id": "wk297894962",
+      "name": "Cascadas y molinos de Bustaleguín",
+      "zone": "Bustaleguín",
+      "region": "Cordillera Cantábrica",
+      "subzones": [
+        "Montaña cántabra"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/valles-pasiegos-ruta-de-las-cascadas-y-los-molinos-de-bustaleguin-bosque-magico-y-pasarelas-297894962",
+      "points": [
+        [
+          "Bustaleguín · inicio del track",
+          43.110349,
+          -3.80005
+        ]
+      ],
+      "km": 4.2,
+      "gain": 87,
+      "difficulty": "Moderada",
+      "description": "Paseo de ida y vuelta por el bosque, los molinos y las pasarelas de Bustaleguín.",
+      "scenic": true,
+      "exploreOnly": true
+    },
+    {
+      "id": "wk237981834",
+      "name": "Tejeda de Tosande",
+      "zone": "Dehesa de Montejo",
+      "region": "Cordillera Cantábrica",
+      "subzones": [
+        "Montaña palentina"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/bosque-hayas-tejeda-de-tosande-y-mirador-de-la-tejeda-de-tosande-desde-aparcamiento-tosande-237981834",
+      "points": [
+        [
+          "Dehesa de Montejo · inicio del track",
+          42.825547,
+          -4.516765
+        ]
+      ],
+      "km": 10.76,
+      "gain": 424,
+      "difficulty": "Moderada",
+      "description": "Circular por el hayedo y los tejos de Tosande, con subida al mirador.",
+      "scenic": true,
+      "exploreOnly": true
+    },
+    {
+      "id": "wk85625911",
+      "name": "Lagos de Covadonga y miradores",
+      "zone": "Lagos de Covadonga",
+      "region": "Cordillera Cantábrica",
+      "subzones": [
+        "Picos de Europa"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/lagos-covadonga-con-miradores-85625911",
+      "points": [
+        [
+          "Lagos de Covadonga · inicio del track",
+          43.276302,
+          -4.985858
+        ]
+      ],
+      "km": 12.35,
+      "gain": 294,
+      "difficulty": "Moderada",
+      "description": "Circular por los lagos de Covadonga y sus miradores en los Picos de Europa.",
+      "scenic": true,
+      "exploreOnly": true
+    },
+    {
+      "id": "wk264062523",
+      "name": "Vereda de la Estrella",
+      "zone": "Güéjar Sierra",
+      "region": "Sierra Nevada y alrededores",
+      "subzones": [
+        "Sierra Nevada"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/vereda-de-la-estrella-guejar-sierra-264062523",
+      "points": [
+        [
+          "Güéjar Sierra · inicio del track",
+          37.157937,
+          -3.442741
+        ]
+      ],
+      "km": 15,
+      "gain": 421,
+      "difficulty": "Fácil",
+      "description": "Recorrido por el valle del Genil desde Güéjar Sierra, con vistas hacia las cumbres de Sierra Nevada.",
+      "scenic": true,
+      "exploreOnly": true
+    },
+    {
+      "id": "wk285448728",
+      "name": "Mulhacén desde el Alto del Chorrillo",
+      "zone": "Capileira · Alto del Chorrillo",
+      "region": "Sierra Nevada y alrededores",
+      "subzones": [
+        "Sierra Nevada"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/mulhacen-desde-alto-del-chorrillo-capileira-285448728",
+      "points": [
+        [
+          "Capileira · Alto del Chorrillo · inicio del track",
+          37.013322,
+          -3.303592
+        ]
+      ],
+      "km": 31.96,
+      "gain": 708,
+      "difficulty": "Difícil",
+      "description": "Travesía lineal de alta montaña por la vertiente de Capileira. Revisa el final del track y la logística de regreso.",
+      "scenic": true,
+      "exploreOnly": true
+    },
+    {
+      "id": "wk193446361",
+      "name": "Circular por los Pueblos Negros",
+      "zone": "Campillejo",
+      "region": "Otras zonas",
+      "subzones": [
+        "Sierra de Ayllón"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/circular-por-los-pueblos-negros-campillejo-el-espinar-roblelacasa-campillo-de-ranas-robleluengo-y-m-193446361",
+      "points": [
+        [
+          "Campillejo · inicio del track",
+          41.062885,
+          -3.29026
+        ]
+      ],
+      "km": 18.72,
+      "gain": 370,
+      "difficulty": "Fácil",
+      "description": "Circular entre seis pueblos de pizarra de la Sierra de Ayllón.",
+      "scenic": true,
+      "exploreOnly": true
+    },
+    {
+      "id": "wk293128979",
+      "name": "Aragosa y Puente de la Cabrera",
+      "zone": "Aragosa",
+      "region": "Otras zonas",
+      "subzones": [
+        "Otros destinos"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/iglesia-aragosa-los-heros-y-puente-de-la-cabrera-desde-aragosa-293128979",
+      "points": [
+        [
+          "Aragosa · inicio del track",
+          40.969593,
+          -2.714966
+        ]
+      ],
+      "km": 16.18,
+      "gain": 138,
+      "difficulty": "Fácil",
+      "description": "Recorrido por el Barranco del Río Dulce desde Aragosa, pasando por Los Heros y el puente de la Cabrera.",
+      "scenic": true,
+      "exploreOnly": true
+    },
+    {
+      "id": "wk27838524",
+      "name": "Nacimiento del río Mundo",
+      "zone": "Riópar",
+      "region": "Otras zonas",
+      "subzones": [
+        "Otros destinos"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/nacimiento-rio-mundo-27838524",
+      "points": [
+        [
+          "Riópar · inicio del track",
+          38.468848,
+          -2.45652
+        ]
+      ],
+      "km": 7.96,
+      "gain": 369,
+      "difficulty": "Fácil",
+      "description": "Circular en el entorno de los Chorros del río Mundo, en la Sierra de Alcaraz.",
+      "scenic": true,
+      "exploreOnly": true
+    },
+    {
+      "id": "wk230817337",
+      "name": "Nacedero del Urederra",
+      "zone": "Baquedano · Sierra de Urbasa",
+      "region": "Otras zonas",
+      "subzones": [
+        "Otros destinos"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/parque-natural-del-nacedero-del-urederra-de-baquedano-a-la-fuente-del-capellan-230817337",
+      "points": [
+        [
+          "Baquedano · Sierra de Urbasa · inicio del track",
+          42.783355,
+          -2.122219
+        ]
+      ],
+      "km": 6.35,
+      "gain": 133,
+      "difficulty": "Fácil",
+      "description": "Desde Baquedano, por el entorno del Urederra hasta la Fuente del Capellán. Consulta el sistema de acceso al espacio protegido.",
+      "scenic": true,
+      "exploreOnly": true
+    },
+    {
+      "id": "wk25505373",
+      "name": "Garmo Negro desde Panticosa",
+      "zone": "Baños de Panticosa",
+      "region": "Pirineos",
+      "subzones": [
+        "Aragonés"
+      ],
+      "country": "España",
+      "activity": "Alpinismo",
+      "url": "https://es.wikiloc.com/rutas-alpinismo/garmo-negro-desde-panticosa-25505373",
+      "points": [
+        [
+          "Baños de Panticosa · inicio del track",
+          42.76229,
+          -0.233615
+        ]
+      ],
+      "km": 9.25,
+      "gain": 1419,
+      "difficulty": "Fácil",
+      "description": "Ascensión desde los Baños de Panticosa, con más de 1.400 m de subida en una distancia corta. El terreno y la dificultad cambian con la nieve.",
+      "scenic": true,
+      "exploreOnly": true,
+      "medal": true
+    },
+    {
+      "id": "wk189301412",
+      "name": "Perdiguero por el valle de Lliterola",
+      "zone": "Benasque · Lliterola",
+      "region": "Pirineos",
+      "subzones": [
+        "Aragonés"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/perdiguero-por-el-valle-de-lliterola-580-189301412",
+      "points": [
+        [
+          "Benasque · Lliterola · inicio del track",
+          42.667765,
+          0.578767
+        ]
+      ],
+      "km": 15.12,
+      "gain": 1656,
+      "difficulty": "Muy difícil",
+      "description": "Ida y vuelta desde la carretera de Benasque por el valle de Lliterola. Jornada exigente con un largo tramo de terreno pedregoso.",
+      "scenic": true,
+      "exploreOnly": true,
+      "medal": true
+    },
+    {
+      "id": "wk72494822",
+      "name": "Maladeta por la Renclusa",
+      "zone": "Benasque · La Renclusa",
+      "region": "Pirineos",
+      "subzones": [
+        "Aragonés"
+      ],
+      "country": "España",
+      "activity": "Alpinismo",
+      "url": "https://es.wikiloc.com/rutas-alpinismo/maladeta-3308-m-por-la-renclusa-72494822",
+      "points": [
+        [
+          "Benasque · La Renclusa · inicio del track",
+          42.678336,
+          0.650168
+        ]
+      ],
+      "km": 10.86,
+      "gain": 1410,
+      "difficulty": "Muy difícil",
+      "description": "Ascensión por el refugio de la Renclusa hacia la cumbre de la Maladeta. Itinerario alpino con terreno glaciar y pendiente fuerte.",
+      "scenic": true,
+      "exploreOnly": true,
+      "medal": true
+    },
+    {
+      "id": "wk144041687",
+      "name": "Gran Bachimala y Punta del Sabre",
+      "zone": "Valle de Chistau · Viadós",
+      "region": "Pirineos",
+      "subzones": [
+        "Aragonés"
+      ],
+      "country": "España",
+      "activity": "Alpinismo",
+      "url": "https://es.wikiloc.com/rutas-alpinismo/bachimala-144041687",
+      "points": [
+        [
+          "Valle de Chistau · Viadós · inicio del track",
+          42.659755,
+          0.378756
+        ]
+      ],
+      "km": 13.93,
+      "gain": 1449,
+      "difficulty": "Muy difícil",
+      "description": "Circular desde Viadós por Punta del Sabre y Gran Bachimala. La arista tiene tramos de trepada y exposición.",
+      "scenic": true,
+      "exploreOnly": true,
+      "medal": true
+    },
+    {
+      "id": "wk144254228",
+      "name": "Robiñera desde Petramula",
+      "zone": "Valle de Pineta · Petramula",
+      "region": "Pirineos",
+      "subzones": [
+        "Aragonés"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/robinera-3-003mdesde-parking-petramula-144254228",
+      "points": [
+        [
+          "Valle de Pineta · Petramula · inicio del track",
+          42.682638,
+          0.129709
+        ]
+      ],
+      "km": 8.79,
+      "gain": 1138,
+      "difficulty": "Muy difícil",
+      "description": "Ida y vuelta al Robiñera desde Petramula. La subida combina sendero y pendientes de roca suelta.",
+      "scenic": true,
+      "exploreOnly": true,
+      "medal": true
+    },
+    {
+      "id": "wk233643493",
+      "name": "Los tres Culfredas desde Tabernés",
+      "zone": "Refugio de Tabernés",
+      "region": "Pirineos",
+      "subzones": [
+        "Aragonés"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/picos-de-culfredas-desde-refugio-de-tabernes-puerto-de-la-madera-pic-de-cauarere-culfreda-central-y-233643493",
+      "points": [
+        [
+          "Refugio de Tabernés · inicio del track",
+          42.674207,
+          0.361118
+        ]
+      ],
+      "km": 18.05,
+      "gain": 1452,
+      "difficulty": "Muy difícil",
+      "description": "Ascensión por el Puerto de la Madera y la cresta de los Culfredas, con tres cumbres de más de 3.000 m.",
+      "scenic": true,
+      "exploreOnly": true,
+      "medal": true
+    },
+    {
+      "id": "wk28117538",
+      "name": "Astazous por Pineta y Tucarroya",
+      "zone": "Pineta",
+      "region": "Pirineos",
+      "subzones": [
+        "Aragonés"
+      ],
+      "country": "España",
+      "activity": "Alpinismo",
+      "url": "https://es.wikiloc.com/rutas-alpinismo/astazous-desde-pineta-circular-pasando-por-puerto-lera-y-refugio-tucarroya-28117538",
+      "points": [
+        [
+          "Pineta · inicio del track",
+          42.675678,
+          0.085631
+        ]
+      ],
+      "km": 23.09,
+      "gain": 2264,
+      "difficulty": "Muy difícil",
+      "description": "Circular larga de alta montaña por el Balcón de Pineta y el entorno de Tucarroya, con más de 2.200 m de subida.",
+      "scenic": true,
+      "exploreOnly": true,
+      "medal": true
+    },
+    {
+      "id": "wk284818663",
+      "name": "Faja de las Flores y clavijas de Cotatuero",
+      "zone": "Pradera de Ordesa",
+      "region": "Pirineos",
+      "subzones": [
+        "Aragonés"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-a-pie/faja-de-las-flores-desde-la-pradera-de-ordesa-subida-por-clavijas-de-cotatuero-y-bajada-por-la-faje-284818663",
+      "points": [
+        [
+          "Pradera de Ordesa · inicio del track",
+          42.64963,
+          -0.059851
+        ]
+      ],
+      "km": 16.23,
+      "gain": 1046,
+      "difficulty": "Muy difícil",
+      "description": "Circular por el valle de Ordesa, las clavijas de Cotatuero y la Faja de las Flores, con descenso por la Fajeta. Pasos equipados y exposición.",
+      "scenic": true,
+      "exploreOnly": true,
+      "medal": true
+    },
+    {
+      "id": "wk279968753",
+      "name": "Mesa de los Tres Reyes desde Linza",
+      "zone": "Refugio de Linza",
+      "region": "Pirineos",
+      "subzones": [
+        "Aragonés"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/mesa-de-los-tres-reyes-desde-el-refugio-de-linza-279968753",
+      "points": [
+        [
+          "Refugio de Linza · inicio del track",
+          42.897879,
+          -0.799618
+        ]
+      ],
+      "km": 18.38,
+      "gain": 1299,
+      "difficulty": "Difícil",
+      "description": "Ida y vuelta desde Linza a la cima fronteriza de Navarra y Aragón, en el extremo occidental de los grandes relieves pirenaicos.",
+      "scenic": true,
+      "exploreOnly": true,
+      "medal": true
+    },
+    {
+      "id": "wk181009187",
+      "name": "Tuc de Molières desde Vielha",
+      "zone": "Val d’Aran · Espitau de Vielha",
+      "region": "Pirineos",
+      "subzones": [
+        "Catalán"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/tuc-de-molieres-mulleres-desde-lespitau-de-vielha-563-181009187",
+      "points": [
+        [
+          "Val d’Aran · Espitau de Vielha · inicio del track",
+          42.62729,
+          0.762695
+        ]
+      ],
+      "km": 14.71,
+      "gain": 1403,
+      "difficulty": "Muy difícil",
+      "description": "Ascensión por el valle de Molières desde el Espitau de Vielha, con un tramo final de alta montaña entre bloques.",
+      "scenic": true,
+      "exploreOnly": true,
+      "medal": true
+    },
+    {
+      "id": "wk289787887",
+      "name": "Comaloforno y Besiberri Sud",
+      "zone": "Presa de Cavallers",
+      "region": "Pirineos",
+      "subzones": [
+        "Catalán"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/cumbre-pic-de-comaloforno-y-besiberri-sud-desde-presa-de-cavallers-289787887",
+      "points": [
+        [
+          "Presa de Cavallers · inicio del track",
+          42.584364,
+          0.85518
+        ]
+      ],
+      "km": 13.02,
+      "gain": 1304,
+      "difficulty": "Muy difícil",
+      "description": "Dos tresmiles del macizo de Besiberri desde la presa de Cavallers. Terreno de bloques y tramos aéreos. El track figura como lineal.",
+      "scenic": true,
+      "exploreOnly": true,
+      "medal": true
+    },
+    {
+      "id": "wk257919066",
+      "name": "Carros de Foc en cinco etapas",
+      "zone": "Aigüestortes y Sant Maurici",
+      "region": "Pirineos",
+      "subzones": [
+        "Catalán"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/carros-de-foc-ruta-completa-en-5-etapas-257919066",
+      "points": [
+        [
+          "Aigüestortes y Sant Maurici · inicio del track",
+          42.55146,
+          0.91293
+        ]
+      ],
+      "km": 83.83,
+      "gain": 3969,
+      "difficulty": "Muy difícil",
+      "description": "Travesía circular por los refugios del parque nacional de Aigüestortes i Estany de Sant Maurici. La reseña reúne las cinco etapas.",
+      "scenic": true,
+      "exploreOnly": true,
+      "medal": true
+    },
+    {
+      "id": "wk3166758",
+      "name": "Pic de Néouvielle desde el lago de Aubert",
+      "zone": "Réserve du Néouvielle · Lac d’Aubert",
+      "region": "Pirineos",
+      "subzones": [
+        "Francés"
+      ],
+      "country": "Francia",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/pic-de-neouvielle-desde-el-lago-aubert-3166758",
+      "points": [
+        [
+          "Réserve du Néouvielle · Lac d’Aubert · inicio del track",
+          42.84029,
+          0.144231
+        ]
+      ],
+      "km": 9.94,
+      "gain": 959,
+      "difficulty": "Difícil",
+      "description": "Circular desde el lago de Aubert a la cumbre del Néouvielle, por terreno de grandes bloques. Puede conservar neveros.",
+      "scenic": true,
+      "exploreOnly": true,
+      "medal": true
+    },
+    {
+      "id": "wk27386968",
+      "name": "Estaragne, Campbieil y Lentilla",
+      "zone": "Cap de Long",
+      "region": "Pirineos",
+      "subzones": [
+        "Francés"
+      ],
+      "country": "Francia",
+      "activity": "Alpinismo",
+      "url": "https://es.wikiloc.com/rutas-alpinismo/campbieil-3-173-m-lentilla-3-157-m-y-estaragne-3-006-desde-cap-de-long-27386968",
+      "points": [
+        [
+          "Cap de Long · inicio del track",
+          42.819614,
+          0.141535
+        ]
+      ],
+      "km": 14.28,
+      "gain": 1484,
+      "difficulty": "Muy difícil",
+      "description": "Circular desde Cap de Long que encadena tres tresmiles del sector de Néouvielle, por terreno de alta montaña.",
+      "scenic": true,
+      "exploreOnly": true,
+      "medal": true
+    },
+    {
+      "id": "wk274933967",
+      "name": "La Munia por el circo de Troumouse",
+      "zone": "Circo de Troumouse",
+      "region": "Pirineos",
+      "subzones": [
+        "Francés"
+      ],
+      "country": "Francia",
+      "activity": "Alpinismo",
+      "url": "https://es.wikiloc.com/rutas-alpinismo/cresta-de-la-munia-circo-de-troumouse-274933967",
+      "points": [
+        [
+          "Circo de Troumouse · inicio del track",
+          42.729543,
+          0.091497
+        ]
+      ],
+      "km": 17.88,
+      "gain": 1452,
+      "difficulty": "Difícil",
+      "description": "Ascensión a La Munia por el circo de Troumouse, con cresta y pasos expuestos de trepada.",
+      "scenic": true,
+      "exploreOnly": true,
+      "medal": true
+    },
+    {
+      "id": "wk13924472",
+      "name": "Midi d’Ossau por la vía normal",
+      "zone": "Refugio de Pombie",
+      "region": "Pirineos",
+      "subzones": [
+        "Francés"
+      ],
+      "country": "Francia",
+      "activity": "Alpinismo",
+      "url": "https://es.wikiloc.com/rutas-alpinismo/midi-dossau-via-normal-desde-refuge-pombie-13924472",
+      "points": [
+        [
+          "Refugio de Pombie · inicio del track",
+          42.835831,
+          -0.426899
+        ]
+      ],
+      "km": 11.36,
+      "gain": 932,
+      "difficulty": "Difícil",
+      "description": "Ascensión técnica al Midi d’Ossau por las chimeneas de su vía normal desde Pombie. Revisa el trazado exacto y el descenso en la reseña.",
+      "scenic": true,
+      "exploreOnly": true,
+      "medal": true
+    },
+    {
+      "id": "wk7440595",
+      "name": "Circo de Gavarnie",
+      "zone": "Gavarnie",
+      "region": "Pirineos",
+      "subzones": [
+        "Francés"
+      ],
+      "country": "Francia",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/cirque-du-gavarnie-7440595",
+      "points": [
+        [
+          "Gavarnie · inicio del track",
+          42.732489,
+          -0.009892
+        ]
+      ],
+      "km": 12.86,
+      "gain": 662,
+      "difficulty": "Fácil",
+      "description": "Recorrido por el circo de Gavarnie, entre paredes glaciares y vistas a la gran cascada.",
+      "scenic": true,
+      "exploreOnly": true,
+      "medal": true
+    },
+    {
+      "id": "wk271885518",
+      "name": "Comapedrosa desde Arinsal",
+      "zone": "Arinsal",
+      "region": "Pirineos",
+      "subzones": [
+        "Andorra"
+      ],
+      "country": "Andorra",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/comapedrosa-desde-arinsal-circular-techo-de-andorra-2-942-m-271885518",
+      "points": [
+        [
+          "Arinsal · inicio del track",
+          42.577833,
+          1.479318
+        ]
+      ],
+      "km": 14.96,
+      "gain": 1464,
+      "difficulty": "Difícil",
+      "description": "Circular desde Arinsal al techo de Andorra, con un desnivel importante y terreno de alta montaña.",
+      "scenic": true,
+      "exploreOnly": true,
+      "medal": true
+    },
+    {
+      "id": "wk221209285",
+      "name": "Aiguille du Tour desde Albert 1er",
+      "zone": "Refuge Albert 1er",
+      "region": "Alpes franceses",
+      "subzones": [
+        "Chamonix y Mont Blanc"
+      ],
+      "country": "Francia",
+      "activity": "Alpinismo",
+      "url": "https://es.wikiloc.com/rutas-alpinismo/col-superieur-du-tour-y-aiguille-du-tour-desde-refuge-albert-221209285",
+      "points": [
+        [
+          "Refuge Albert 1er · inicio del track",
+          45.996672,
+          6.986614
+        ]
+      ],
+      "km": 7.7,
+      "gain": 887,
+      "difficulty": "Difícil",
+      "description": "Desde el refugio Albert 1er por el Col Supérieur du Tour hacia la cima. Terreno glaciar y trepada final.",
+      "scenic": true,
+      "exploreOnly": true,
+      "medal": true,
+      "snow": "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche"
+    },
+    {
+      "id": "wk10234396",
+      "name": "Aiguillette des Houches desde Le Bettey",
+      "zone": "Les Houches · Le Bettey",
+      "region": "Alpes franceses",
+      "subzones": [
+        "Chamonix y Mont Blanc"
+      ],
+      "country": "Francia",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/aiguillette-des-houches-desde-le-bettey-10234396",
+      "points": [
+        [
+          "Les Houches · Le Bettey · inicio del track",
+          45.90683,
+          6.790292
+        ]
+      ],
+      "km": 9.41,
+      "gain": 929,
+      "difficulty": "Fácil",
+      "description": "Circular con vistas a la cadena del Mont Blanc, por los prados y crestas de las Aiguilles Rouges.",
+      "scenic": true,
+      "exploreOnly": true,
+      "medal": true,
+      "snow": "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche"
+    },
+    {
+      "id": "wk145681763",
+      "name": "Cirque du Fer-à-Cheval y Bout du Monde",
+      "zone": "Sixt-Fer-à-Cheval",
+      "region": "Alpes franceses",
+      "subzones": [
+        "Giffre y Passy"
+      ],
+      "country": "Francia",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/le-bout-du-monde-cirque-du-fer-a-cheval-145681763",
+      "points": [
+        [
+          "Sixt-Fer-à-Cheval · inicio del track",
+          46.077559,
+          6.838357
+        ]
+      ],
+      "km": 11.67,
+      "gain": 300,
+      "difficulty": "Fácil",
+      "description": "Circular entre las cascadas y las paredes del circo glaciar de Sixt-Fer-à-Cheval.",
+      "scenic": true,
+      "exploreOnly": true,
+      "medal": true,
+      "snow": "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche"
+    },
+    {
+      "id": "wk281681084",
+      "name": "Lac d’Anterne y refugio des Fonts",
+      "zone": "Les Fardelays",
+      "region": "Alpes franceses",
+      "subzones": [
+        "Giffre y Passy"
+      ],
+      "country": "Francia",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/les-fardelays-lac-danterne-petit-col-danterne-refuge-des-fonts-281681084",
+      "points": [
+        [
+          "Les Fardelays · inicio del track",
+          46.024279,
+          6.773944
+        ]
+      ],
+      "km": 19.41,
+      "gain": 1287,
+      "difficulty": "Difícil",
+      "description": "Circular de alta montaña por el lago de Anterne, el Petit Col d’Anterne y el refugio des Fonts.",
+      "scenic": true,
+      "exploreOnly": true,
+      "medal": true,
+      "snow": "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche"
+    },
+    {
+      "id": "wk103407004",
+      "name": "Ferrata de Curalla",
+      "zone": "Passy",
+      "region": "Alpes franceses",
+      "subzones": [
+        "Giffre y Passy"
+      ],
+      "country": "Francia",
+      "activity": "Vía ferrata",
+      "url": "https://es.wikiloc.com/rutas-via-ferrata/via-ferrata-curalla-passy-k2-3-2h30-103407004",
+      "points": [
+        [
+          "Passy · inicio del track",
+          45.939726,
+          6.693637
+        ]
+      ],
+      "km": 3.63,
+      "gain": 460,
+      "difficulty": "Moderada",
+      "description": "Ferrata con travesía aérea sobre Passy, puentes y vistas al macizo del Mont Blanc.",
+      "scenic": true,
+      "exploreOnly": true,
+      "medal": true,
+      "snow": "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche"
+    },
+    {
+      "id": "wk127115390",
+      "name": "Lac Lauvitel",
+      "zone": "La Danchère",
+      "region": "Alpes franceses",
+      "subzones": [
+        "Écrins"
+      ],
+      "country": "Francia",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/lac-lauvitel-parc-nacional-de-ecrins-127115390",
+      "points": [
+        [
+          "La Danchère · inicio del track",
+          44.992178,
+          6.079035
+        ]
+      ],
+      "km": 8.41,
+      "gain": 674,
+      "difficulty": "Moderada",
+      "description": "Circular que sube desde el valle al lago Lauvitel, en el Parque Nacional de los Écrins.",
+      "scenic": true,
+      "exploreOnly": true,
+      "medal": true,
+      "snow": "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche"
+    },
+    {
+      "id": "wk273668632",
+      "name": "Refugio del Glacier Blanc",
+      "zone": "Pré de Madame Carle",
+      "region": "Alpes franceses",
+      "subzones": [
+        "Écrins"
+      ],
+      "country": "Francia",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/glacier-blanc-desde-parking-pre-madame-carle-1874m-273668632",
+      "points": [
+        [
+          "Pré de Madame Carle · inicio del track",
+          44.91667,
+          6.41868
+        ]
+      ],
+      "km": 11.51,
+      "gain": 821,
+      "difficulty": "Difícil",
+      "description": "Ruta desde Pré de Madame Carle hacia el Glacier Blanc y su refugio, entre morrenas y vistas al glaciar.",
+      "scenic": true,
+      "exploreOnly": true,
+      "medal": true,
+      "snow": "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche"
+    },
+    {
+      "id": "wk70629227",
+      "name": "Dôme de Neige des Écrins",
+      "zone": "Sector de Pré de Madame Carle",
+      "region": "Alpes franceses",
+      "subzones": [
+        "Écrins"
+      ],
+      "country": "Francia",
+      "activity": "Alpinismo",
+      "url": "https://es.wikiloc.com/rutas-alpinismo/ascension-a-domes-des-neiges-de-ecrins-parque-nacional-de-ecrins-alpes-franceses-70629227",
+      "points": [
+        [
+          "Sector de Pré de Madame Carle · inicio del track",
+          44.947252,
+          6.383057
+        ]
+      ],
+      "km": 13.43,
+      "gain": 1026,
+      "difficulty": "Moderada",
+      "description": "Ascensión glaciar de más de 4.000 m en el macizo de los Écrins. Las cifras corresponden al track publicado, que figura como lineal.",
+      "scenic": true,
+      "exploreOnly": true,
+      "medal": true,
+      "snow": "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche"
+    },
+    {
+      "id": "wk174766855",
+      "name": "Lago d’Arpy desde Colle San Carlo",
+      "zone": "Colle San Carlo",
+      "region": "Alpes italianos",
+      "subzones": [
+        "Valle de Aosta"
+      ],
+      "country": "Italia",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/lago-darpy-desde-colle-san-carlo-174766855",
+      "points": [
+        [
+          "Colle San Carlo · inicio del track",
+          45.742829,
+          6.989151
+        ]
+      ],
+      "km": 7.29,
+      "gain": 163,
+      "difficulty": "Fácil",
+      "description": "Paseo de ida y vuelta al lago d’Arpy, con vistas al macizo del Mont Blanc desde el lado italiano.",
+      "scenic": true,
+      "exploreOnly": true,
+      "medal": true,
+      "snow": "https://aineva.it/bollettini/"
+    },
+    {
+      "id": "wk224276714",
+      "name": "Rifugio Vittorio Sella y lago de Louson",
+      "zone": "Valnontey · Cogne",
+      "region": "Alpes italianos",
+      "subzones": [
+        "Valle de Aosta"
+      ],
+      "country": "Italia",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/laghetto-del-louson-y-rifugio-vittorio-sella-desde-valnontey-224276714",
+      "points": [
+        [
+          "Valnontey · Cogne · inicio del track",
+          45.586605,
+          7.3406
+        ]
+      ],
+      "km": 14.61,
+      "gain": 1021,
+      "difficulty": "Difícil",
+      "description": "Desde Valnontey, subida al refugio Vittorio Sella y al lago de Louson, en el Parque Nacional del Gran Paradiso.",
+      "scenic": true,
+      "exploreOnly": true,
+      "medal": true,
+      "snow": "https://aineva.it/bollettini/"
+    },
+    {
+      "id": "wk220225220",
+      "name": "Monte Rosa y Capanna Margherita",
+      "zone": "Rifugio Gnifetti",
+      "region": "Alpes italianos",
+      "subzones": [
+        "Monte Rosa y Cervino"
+      ],
+      "country": "Italia",
+      "activity": "Alpinismo",
+      "url": "https://es.wikiloc.com/rutas-alpinismo/zumsteinspitze-corno-nero-y-balmenhorn-desde-staffal-220225220",
+      "points": [
+        [
+          "Rifugio Gnifetti · inicio del track",
+          45.900383,
+          7.8509
+        ]
+      ],
+      "km": 11.12,
+      "gain": 1259,
+      "difficulty": "Difícil",
+      "description": "Itinerario glaciar desde el refugio Gnifetti hasta la Capanna Margherita que enlaza varios cuatromiles, en terreno de gran altitud.",
+      "scenic": true,
+      "exploreOnly": true,
+      "medal": true,
+      "snow": "https://aineva.it/bollettini/"
+    },
+    {
+      "id": "wk19802493",
+      "name": "Breithorn desde el lado italiano",
+      "zone": "Breuil-Cervinia · sector Plateau Rosà",
+      "region": "Alpes italianos",
+      "subzones": [
+        "Monte Rosa y Cervino"
+      ],
+      "country": "Italia",
+      "activity": "Alpinismo",
+      "url": "https://es.wikiloc.com/rutas-alpinismo/ascension-al-breithorn-desde-breuil-cervinia-19802493",
+      "points": [
+        [
+          "Breuil-Cervinia · sector Plateau Rosà · inicio del track",
+          45.933933,
+          7.708407
+        ]
+      ],
+      "km": 8.33,
+      "gain": 777,
+      "difficulty": "Fácil",
+      "description": "Ascensión al Breithorn desde el sector de Cervinia y Plateau Rosà. Itinerario glaciar y track lineal.",
+      "scenic": true,
+      "exploreOnly": true,
+      "medal": true,
+      "snow": "https://aineva.it/bollettini/"
+    },
+    {
+      "id": "wk107696980",
+      "name": "Cervino por la arista del Leone",
+      "zone": "Breuil-Cervinia",
+      "region": "Alpes italianos",
+      "subzones": [
+        "Monte Rosa y Cervino"
+      ],
+      "country": "Italia",
+      "activity": "Alpinismo",
+      "url": "https://es.wikiloc.com/rutas-alpinismo/cervino-cresta-del-leone-107696980",
+      "points": [
+        [
+          "Breuil-Cervinia · inicio del track",
+          45.954757,
+          7.63805
+        ]
+      ],
+      "km": 19.92,
+      "gain": 2419,
+      "difficulty": "Muy difícil",
+      "description": "Escalada alpina por la arista italiana del Cervino. Terreno técnico, gran altitud y exposición.",
+      "scenic": true,
+      "exploreOnly": true,
+      "medal": true,
+      "snow": "https://aineva.it/bollettini/"
+    },
+    {
+      "id": "wk98488493",
+      "name": "Cervinia, Alpe Layet y Lago Blu",
+      "zone": "Breuil-Cervinia",
+      "region": "Alpes italianos",
+      "subzones": [
+        "Monte Rosa y Cervino"
+      ],
+      "country": "Italia",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/cervinia-alpe-layet-lago-blu-98488493",
+      "points": [
+        [
+          "Breuil-Cervinia · inicio del track",
+          45.92627,
+          7.620704
+        ]
+      ],
+      "km": 6.95,
+      "gain": 146,
+      "difficulty": "Fácil",
+      "description": "Circular corta por Alpe Layet y Lago Blu a los pies del Cervino.",
+      "scenic": true,
+      "exploreOnly": true,
+      "medal": true,
+      "snow": "https://aineva.it/bollettini/"
+    },
+    {
+      "id": "wk141381221",
+      "name": "Vuelta al Monviso",
+      "zone": "Pian del Re",
+      "region": "Alpes italianos",
+      "subzones": [
+        "Alpes del Piamonte"
+      ],
+      "country": "Italia",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/tour-del-monviso-141381221",
+      "points": [
+        [
+          "Pian del Re · inicio del track",
+          44.689363,
+          7.098206
+        ]
+      ],
+      "km": 36.02,
+      "gain": 2499,
+      "difficulty": "Muy difícil",
+      "description": "Travesía circular por los refugios, lagos y collados del macizo del Monviso.",
+      "scenic": true,
+      "exploreOnly": true,
+      "medal": true,
+      "snow": "https://aineva.it/bollettini/"
+    },
+    {
+      "id": "wk39022537",
+      "name": "Alta Via 1 de las Dolomitas",
+      "zone": "Lago di Braies",
+      "region": "Dolomitas",
+      "subzones": [
+        "Fanes y Braies"
+      ],
+      "country": "Italia",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/alta-via-1-dolomiti-dolomitas-lago-di-braies-belluno-39022537",
+      "points": [
+        [
+          "Lago di Braies · inicio del track",
+          46.711326,
+          12.096297
+        ]
+      ],
+      "km": 124.89,
+      "gain": 7969,
+      "difficulty": "Difícil",
+      "description": "Travesía clásica de varios días desde el lago de Braies hasta Belluno. El track enlaza refugios y collados a lo largo de unos 125 km.",
+      "scenic": true,
+      "exploreOnly": true,
+      "medal": true,
+      "snow": "https://aineva.it/bollettini/"
+    },
+    {
+      "id": "wk269940919",
+      "name": "Vuelta al lago de Braies",
+      "zone": "Lago di Braies",
+      "region": "Dolomitas",
+      "subzones": [
+        "Fanes y Braies"
+      ],
+      "country": "Italia",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/lago-de-braies-269940919",
+      "points": [
+        [
+          "Lago di Braies · inicio del track",
+          46.699943,
+          12.084945
+        ]
+      ],
+      "km": 4.18,
+      "gain": 97,
+      "difficulty": "Fácil",
+      "description": "Circular corta junto al agua, bajo las paredes del parque natural de Fanes-Sennes-Braies.",
+      "scenic": true,
+      "exploreOnly": true,
+      "medal": true,
+      "snow": "https://aineva.it/bollettini/"
+    },
+    {
+      "id": "wk178473317",
+      "name": "Piz Boè desde Passo Pordoi",
+      "zone": "Passo Pordoi",
+      "region": "Dolomitas",
+      "subzones": [
+        "Sella y Alta Badia"
+      ],
+      "country": "Italia",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/piz-boe-3152-m-desde-passo-pordoi-dolomitas-178473317",
+      "points": [
+        [
+          "Passo Pordoi · inicio del track",
+          46.487723,
+          11.812205
+        ]
+      ],
+      "km": 10.9,
+      "gain": 1120,
+      "difficulty": "Muy difícil",
+      "description": "Circular a la cima del Piz Boè por el macizo del Sella, con más de 1.100 m de subida y terreno de alta montaña.",
+      "scenic": true,
+      "exploreOnly": true,
+      "medal": true,
+      "snow": "https://aineva.it/bollettini/"
+    },
+    {
+      "id": "wk80847166",
+      "name": "Marmolada · Punta Penia por la ferrata",
+      "zone": "Lago di Fedaia",
+      "region": "Dolomitas",
+      "subzones": [
+        "Marmolada"
+      ],
+      "country": "Italia",
+      "activity": "Vía ferrata",
+      "url": "https://es.wikiloc.com/rutas-alpinismo/punta-penia-marmolada-3-343-m-por-la-ferrata-marmolada-80847166",
+      "points": [
+        [
+          "Lago di Fedaia · inicio del track",
+          46.457567,
+          11.866676
+        ]
+      ],
+      "km": 11.21,
+      "gain": 1522,
+      "difficulty": "Muy difícil",
+      "description": "Ascensión a la cumbre de la Marmolada combinando terreno glaciar y la ferrata de la arista oeste.",
+      "scenic": true,
+      "exploreOnly": true,
+      "medal": true,
+      "snow": "https://aineva.it/bollettini/"
+    },
+    {
+      "id": "wk222203912",
+      "name": "Sass Rigais por la vía ferrata",
+      "zone": "Val Gardena",
+      "region": "Dolomitas",
+      "subzones": [
+        "Val Gardena y Odle"
+      ],
+      "country": "Italia",
+      "activity": "Vía ferrata",
+      "url": "https://es.wikiloc.com/rutas-via-ferrata/santa-cristina-valgardena-malga-odles-rifugio-firenze-sass-rigais-pramauron-222203912",
+      "points": [
+        [
+          "Val Gardena · inicio del track",
+          46.566188,
+          11.737212
+        ]
+      ],
+      "km": 13.91,
+      "gain": 1526,
+      "difficulty": "Moderada",
+      "description": "Ascensión equipada al Sass Rigais, una de las grandes cumbres del grupo Odle. Track lineal con tramos aéreos.",
+      "scenic": true,
+      "exploreOnly": true,
+      "medal": true,
+      "snow": "https://aineva.it/bollettini/"
+    },
+    {
+      "id": "wk42281882",
+      "name": "Croda da Lago y lago Fedèra",
+      "zone": "Passo Giau",
+      "region": "Dolomitas",
+      "subzones": [
+        "Cortina y Cadore"
+      ],
+      "country": "Italia",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/dolomitas-paso-giau-lago-federa-r-croda-da-lago-paso-giau-42281882",
+      "points": [
+        [
+          "Passo Giau · inicio del track",
+          46.505976,
+          12.079292
+        ]
+      ],
+      "km": 9.07,
+      "gain": 466,
+      "difficulty": "Fácil",
+      "description": "Desde Passo Giau hasta el lago Fedèra y el refugio Croda da Lago, por prados y collados.",
+      "scenic": true,
+      "exploreOnly": true,
+      "medal": true,
+      "snow": "https://aineva.it/bollettini/"
+    },
+    {
+      "id": "wk179284008",
+      "name": "Monte Paterno por la ferrata Innerkofler",
+      "zone": "Rifugio Auronzo",
+      "region": "Dolomitas",
+      "subzones": [
+        "Cortina y Cadore"
+      ],
+      "country": "Italia",
+      "activity": "Vía ferrata",
+      "url": "https://es.wikiloc.com/rutas-alpinismo/via-ferrata-luca-innerkofler-al-monte-paterno-y-delle-forcelle-desde-rifugio-auronzo-179284008",
+      "points": [
+        [
+          "Rifugio Auronzo · inicio del track",
+          46.612685,
+          12.296418
+        ]
+      ],
+      "km": 12.82,
+      "gain": 1191,
+      "difficulty": "Difícil",
+      "description": "Circular al Monte Paterno por la ferrata Innerkofler y las Forcelle. El itinerario incluye galerías y pasos expuestos.",
+      "scenic": true,
+      "exploreOnly": true,
+      "medal": true,
+      "snow": "https://aineva.it/bollettini/"
+    },
+    {
+      "id": "wk191568109",
+      "name": "Vuelta al Sassolungo",
+      "zone": "Passo Sella",
+      "region": "Dolomitas",
+      "subzones": [
+        "Val Gardena y Odle"
+      ],
+      "country": "Italia",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/vuelta-al-sassolungo-191568109",
+      "points": [
+        [
+          "Passo Sella · inicio del track",
+          46.509235,
+          11.757472
+        ]
+      ],
+      "km": 11.24,
+      "gain": 857,
+      "difficulty": "Fácil",
+      "description": "Circular alrededor del Sassolungo, entre prados, refugios y paredes calizas.",
+      "scenic": true,
+      "exploreOnly": true,
+      "medal": true,
+      "snow": "https://aineva.it/bollettini/"
+    },
+    {
+      "id": "wk225545088",
+      "name": "Lagazuoi desde Falzarego",
+      "zone": "Passo Falzarego",
+      "region": "Dolomitas",
+      "subzones": [
+        "Cortina y Cadore"
+      ],
+      "country": "Italia",
+      "activity": "Alpinismo",
+      "url": "https://es.wikiloc.com/rutas-alpinismo/lagazuoi-y-rifugio-lagazuoi-desde-passo-falzarego-225545088",
+      "points": [
+        [
+          "Passo Falzarego · inicio del track",
+          46.51868,
+          12.008278
+        ]
+      ],
+      "km": 6.06,
+      "gain": 681,
+      "difficulty": "Muy difícil",
+      "description": "Circular desde Passo Falzarego hasta el refugio de Lagazuoi. Revisa en la reseña el trazado exacto de ascenso y descenso.",
+      "scenic": true,
+      "exploreOnly": true,
+      "medal": true,
+      "snow": "https://aineva.it/bollettini/"
+    },
+    {
+      "id": "wk145288616",
+      "name": "Cinque Torri",
+      "zone": "Sector de Cinque Torri",
+      "region": "Dolomitas",
+      "subzones": [
+        "Cortina y Cadore"
+      ],
+      "country": "Italia",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/cinque-torri-dolomitas-145288616",
+      "points": [
+        [
+          "Sector de Cinque Torri · inicio del track",
+          46.499733,
+          12.040716
+        ]
+      ],
+      "km": 5.3,
+      "gain": 94,
+      "difficulty": "Fácil",
+      "description": "Paseo entre las torres de roca y el entorno de las antiguas trincheras. Comprueba en la reseña el inicio y final del track.",
+      "scenic": true,
+      "exploreOnly": true,
+      "medal": true,
+      "snow": "https://aineva.it/bollettini/"
+    },
+    {
+      "id": "wk293292106",
+      "name": "Morezón desde la Plataforma",
+      "zone": "Plataforma de Gredos",
+      "region": "Sierra de Gredos",
+      "subzones": [
+        "Gredos norte"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/subida-a-pico-morezon-desde-plataforma-de-gredos-293292106",
+      "points": [
+        [
+          "Plataforma de Gredos · inicio del track",
+          40.274993,
+          -5.232458
+        ]
+      ],
+      "km": 12.71,
+      "gain": 672,
+      "difficulty": "Moderada",
+      "description": "Circular a uno de los grandes miradores del Circo de Gredos, con vistas hacia la Laguna Grande y el Almanzor.",
+      "scenic": true,
+      "exploreOnly": true,
+      "medal": true
+    },
+    {
+      "id": "wk222665869",
+      "name": "Cinco Lagunas desde Navalperal",
+      "zone": "Navalperal de Tormes",
+      "region": "Sierra de Gredos",
+      "subzones": [
+        "Gredos norte"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/cinco-lagunas-de-gredos-desde-navalperal-de-tormes-222665869",
+      "points": [
+        [
+          "Navalperal de Tormes · inicio del track",
+          40.347398,
+          -5.289857
+        ]
+      ],
+      "km": 25.05,
+      "gain": 989,
+      "difficulty": "Difícil",
+      "description": "Ida y vuelta por la garganta hasta las Cinco Lagunas de Gredos. Caminata larga de unos 25 km.",
+      "scenic": true,
+      "exploreOnly": true,
+      "medal": true
+    },
+    {
+      "id": "wk7243353",
+      "name": "Vega de Urriellu desde Pandébano",
+      "zone": "Pandébano · Sotres",
+      "region": "Cordillera Cantábrica",
+      "subzones": [
+        "Picos de Europa"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/refugio-urriellu-desde-pandebano-sotres-7243353",
+      "points": [
+        [
+          "Pandébano · Sotres · inicio del track",
+          43.232443,
+          -4.77944
+        ]
+      ],
+      "km": 13.34,
+      "gain": 895,
+      "difficulty": "Moderada",
+      "description": "Aproximación al refugio de Urriellu y a la base del Picu Urriellu por el collado de Pandébano. Revisa las condiciones de acceso por carretera.",
+      "scenic": true,
+      "exploreOnly": true,
+      "medal": true
+    },
+    {
+      "id": "wk7232055",
+      "name": "Torrecerredo desde el Jou de los Cabrones",
+      "zone": "Jou de los Cabrones",
+      "region": "Cordillera Cantábrica",
+      "subzones": [
+        "Picos de Europa"
+      ],
+      "country": "España",
+      "activity": "Alpinismo",
+      "url": "https://es.wikiloc.com/rutas-alpinismo/torrecerredo-2650-m-desde-jou-de-los-cabrones-7232055",
+      "points": [
+        [
+          "Jou de los Cabrones · inicio del track",
+          43.21403,
+          -4.857869
+        ]
+      ],
+      "km": 6.25,
+      "gain": 540,
+      "difficulty": "Difícil",
+      "description": "Ascensión técnica desde el refugio de Cabrones hacia la cumbre de los Picos de Europa. El track empieza en el refugio y hay que planificar la aproximación por separado.",
+      "scenic": true,
+      "exploreOnly": true,
+      "medal": true
+    },
+    {
+      "id": "wk5306140",
+      "name": "Peña Vieja desde Fuente Dé",
+      "zone": "El Cable · Fuente Dé",
+      "region": "Cordillera Cantábrica",
+      "subzones": [
+        "Picos de Europa"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/pena-vieja-2-617-m-desde-fuente-de-5306140",
+      "points": [
+        [
+          "El Cable · Fuente Dé · inicio del track",
+          43.154308,
+          -4.806122
+        ]
+      ],
+      "km": 11.37,
+      "gain": 1022,
+      "difficulty": "Difícil",
+      "description": "Ascensión por el entorno de la Canalona a Peña Vieja. Consulta la reseña para organizar el regreso del track lineal.",
+      "scenic": true,
+      "exploreOnly": true,
+      "medal": true
+    },
+    {
+      "id": "wk281681288",
+      "name": "Alcazaba por Siete Lagunas",
+      "zone": "Trevélez",
+      "region": "Sierra Nevada y alrededores",
+      "subzones": [
+        "Sierra Nevada"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/alcazaba-desde-trevelez-pasando-por-las-7-lagunas-sierra-nevada-281681288",
+      "points": [
+        [
+          "Trevélez · inicio del track",
+          37.002567,
+          -3.268542
+        ]
+      ],
+      "km": 26.76,
+      "gain": 1929,
+      "difficulty": "Muy difícil",
+      "description": "Ascensión larga desde Trevélez por la cuenca de Siete Lagunas. Más de 1.900 m de subida y terreno de alta montaña.",
+      "scenic": true,
+      "exploreOnly": true,
+      "medal": true
+    },
+    {
+      "id": "wk290698524",
+      "name": "Veleta desde Hoya de la Mora",
+      "zone": "Hoya de la Mora",
+      "region": "Sierra Nevada y alrededores",
+      "subzones": [
+        "Sierra Nevada"
+      ],
+      "country": "España",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/pico-veleta-desde-hoya-de-la-mora-290698524",
+      "points": [
+        [
+          "Hoya de la Mora · inicio del track",
+          37.092789,
+          -3.388254
+        ]
+      ],
+      "km": 13.75,
+      "gain": 878,
+      "difficulty": "Moderada",
+      "description": "Ida y vuelta desde Hoya de la Mora hasta uno de los grandes tresmiles de Sierra Nevada.",
+      "scenic": true,
+      "exploreOnly": true,
+      "medal": true
+    }
+  ],
+  "groups": {
+    "inicioSendero": [
+      "wk284052236",
+      "wk281655787",
+      "wk268117438",
+      "wk224514851",
+      "wk224045720",
+      "wk172824051",
+      "wk191854564",
+      "wk192843642",
+      "wk194890093",
+      "wk213139304",
+      "wk191146705",
+      "wk181925017",
+      "wk182843194",
+      "wk182742059"
+    ],
+    "avanzado": [
+      "wk184031923",
+      "wk189622096",
+      "wk190410403"
+    ],
+    "inicioAlpino": [
+      "wk200110140",
+      "wk200948265",
+      "wk204959632",
+      "wk206614260",
+      "wk206796058"
+    ],
+    "inicioEscalada": [
+      "cl1",
+      "cl3",
+      "cl2"
+    ],
+    "explorarVerano": [
+      "rb1",
+      "rb2",
+      "rb3",
+      "rb4"
+    ],
+    "explorarInvierno": [
+      "rb5",
+      "rb6",
+      "rb7",
+      "rb8"
+    ],
+    "medallero": [
+      "r15",
+      "r16",
+      "r19",
+      "r10",
+      "wk174470305",
+      "wk85257223",
+      "wk39532701",
+      "wk18716968",
+      "wk282140435",
+      "wk5347642",
+      "wk227096129",
+      "wk15190015",
+      "wk257908256",
+      "wk284630935",
+      "wk225620920",
+      "wk57083888",
+      "wk81344750",
+      "wk41525003",
+      "wk224005154",
+      "wk178798506",
+      "wk27831586",
+      "wk26759459",
+      "wk285683576",
+      "wk25505373",
+      "wk189301412",
+      "wk72494822",
+      "wk144041687",
+      "wk144254228",
+      "wk233643493",
+      "wk28117538",
+      "wk284818663",
+      "wk279968753",
+      "wk181009187",
+      "wk289787887",
+      "wk257919066",
+      "wk3166758",
+      "wk27386968",
+      "wk274933967",
+      "wk13924472",
+      "wk7440595",
+      "wk271885518",
+      "wk221209285",
+      "wk10234396",
+      "wk145681763",
+      "wk281681084",
+      "wk103407004",
+      "wk127115390",
+      "wk273668632",
+      "wk70629227",
+      "wk174766855",
+      "wk224276714",
+      "wk220225220",
+      "wk19802493",
+      "wk107696980",
+      "wk98488493",
+      "wk141381221",
+      "wk39022537",
+      "wk269940919",
+      "wk178473317",
+      "wk80847166",
+      "wk222203912",
+      "wk42281882",
+      "wk179284008",
+      "wk191568109",
+      "wk225545088",
+      "wk145288616",
+      "wk293292106",
+      "wk222665869",
+      "wk7243353",
+      "wk7232055",
+      "wk5306140",
+      "wk281681288",
+      "wk290698524",
+      "wk18725436",
+      "wk7108467"
+    ],
+    "explorarDestacadas": [
+      "wk293441315",
+      "wk284507012",
+      "wk258722959",
+      "wk11225586",
+      "wk268574584",
+      "wk237846207",
+      "wk297894962",
+      "wk237981834",
+      "wk85625911",
+      "wk264062523",
+      "wk285448728",
+      "wk193446361",
+      "wk293128979",
+      "wk27838524",
+      "wk230817337"
+    ]
+  },
+  "rubenLists": {
+    "summer": "https://es.wikiloc.com/wikiloc/user.do?event=favorites&id=11202594&listId=1622620",
+    "winter": "https://es.wikiloc.com/wikiloc/user.do?event=favorites&id=11202594&listId=1622612"
+  }
+}

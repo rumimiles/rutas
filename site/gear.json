@@ -1,0 +1,232 @@
+{
+  "base": [
+    [
+      "gafas",
+      "gafas",
+      0
+    ],
+    [
+      "agua preparada",
+      "botella",
+      1
+    ],
+    [
+      "crema solar",
+      "crema",
+      1
+    ],
+    [
+      "tracks descargados",
+      "mapa",
+      1
+    ]
+  ],
+  "season": {
+    "Verano": [
+      [
+        "frontal cargado",
+        "frontal",
+        1
+      ],
+      [
+        "powerbanks cargadas",
+        "bateria",
+        2
+      ],
+      [
+        "capas de abrigo",
+        "capas",
+        1
+      ],
+      [
+        "algo para comer",
+        "comida",
+        1
+      ]
+    ],
+    "Invierno": [
+      [
+        "abrigo",
+        "chaqueta",
+        0
+      ],
+      [
+        "polar intermedio",
+        null,
+        0
+      ],
+      [
+        "polainas",
+        null,
+        0
+      ],
+      [
+        "calcetín gordo",
+        "calcetin",
+        0
+      ],
+      [
+        "guantes",
+        "guantes",
+        0
+      ],
+      [
+        "gorro",
+        "gorro",
+        0
+      ],
+      [
+        "braga de cuello",
+        null,
+        0
+      ],
+      [
+        "guantes de repuesto",
+        "guantes",
+        1
+      ],
+      [
+        "frontal y pilas",
+        "frontal",
+        1
+      ],
+      [
+        "batería externa",
+        "bateria",
+        2
+      ],
+      [
+        "termos",
+        null,
+        1
+      ],
+      [
+        "algo para comer",
+        "comida",
+        1
+      ],
+      [
+        "cadenas del coche",
+        null,
+        2
+      ]
+    ]
+  },
+  "activity": {
+    "Senderismo": [
+      [
+        "botas",
+        "bota",
+        0
+      ],
+      [
+        "bastones",
+        "bastones",
+        0
+      ]
+    ],
+    "Alpinismo": [
+      [
+        "botas",
+        "bota",
+        0
+      ],
+      [
+        "bastones",
+        "bastones",
+        0
+      ],
+      [
+        "casco",
+        "casco",
+        0
+      ],
+      [
+        "arnés",
+        "arnes",
+        0
+      ],
+      [
+        "piolet",
+        "piolet",
+        2
+      ],
+      [
+        "crampones",
+        "crampon",
+        2
+      ]
+    ],
+    "Escalada": [
+      [
+        "arnés",
+        "arnes",
+        0
+      ],
+      [
+        "casco",
+        "casco",
+        0
+      ],
+      [
+        "cuerda",
+        "cuerda",
+        2
+      ],
+      [
+        "cintas exprés",
+        "cinta",
+        2
+      ],
+      [
+        "pértiga",
+        "pertiga",
+        2
+      ],
+      [
+        "pies de gato",
+        "gatos",
+        0
+      ],
+      [
+        "magnesera",
+        "magnesera",
+        2
+      ],
+      [
+        "asegurador (GriGri)",
+        "grigri",
+        2
+      ]
+    ]
+  },
+  "reserve": [
+    [
+      "botiquín",
+      "botiquin",
+      3
+    ],
+    [
+      "manta térmica",
+      "manta",
+      3
+    ]
+  ],
+  "snow": [
+    [
+      "DVA",
+      "dva",
+      0
+    ],
+    [
+      "pala",
+      "pala",
+      2
+    ],
+    [
+      "sonda",
+      "sonda",
+      2
+    ]
+  ]
+}

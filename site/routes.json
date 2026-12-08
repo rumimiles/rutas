@@ -2801,7 +2801,15 @@
       "description": "La clásica de la Renclusa, el Portillón Superior y el Paso de Mahoma. La presencia de nieve, hielo y pasos expuestos exige experiencia alpina.",
       "scenic": true,
       "exploreOnly": true,
-      "medal": true
+      "medal": true,
+      "photo": {
+        "file": "commons-122047534.webp",
+        "label": "Aneto - P1030659",
+        "artist": "Pere López Brosa",
+        "source": "https://commons.wikimedia.org/wiki/File:Aneto_-_P1030659.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk85257223",
@@ -2827,7 +2835,15 @@
       "description": "Travesía circular por la Brecha de Latour y la Gran Diagonal. Terreno técnico y expuesto.",
       "scenic": true,
       "exploreOnly": true,
-      "medal": true
+      "medal": true,
+      "photo": {
+        "file": "commons-24065287.webp",
+        "label": "Balaitous - Cara S.E",
+        "artist": "Jesús Mari Rodríguez Pozo",
+        "source": "https://commons.wikimedia.org/wiki/File:Balaitous_-_Cara_S.E.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
     },
     {
       "id": "wk39532701",
@@ -2853,7 +2869,15 @@
       "description": "Ascensión al tresmil fronterizo desde el refugio de Respomuso por el collado de la Facha.",
       "scenic": true,
       "exploreOnly": true,
-      "medal": true
+      "medal": true,
+      "photo": {
+        "file": "commons-52090963.webp",
+        "label": "Presa de Respomuso",
+        "artist": "Abel Cerezuela Sanjulián",
+        "source": "https://commons.wikimedia.org/wiki/File:Presa_de_Respomuso.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
     },
     {
       "id": "wk18716968",
@@ -2879,7 +2903,15 @@
       "description": "Ascensión al Vignemale desde el valle de Ossoue. Itinerario glaciar con tramo final de roca y exposición.",
       "scenic": true,
       "exploreOnly": true,
-      "medal": true
+      "medal": true,
+      "photo": {
+        "file": "commons-3294829.webp",
+        "label": "Le Vignemale",
+        "artist": "Philippemarin17",
+        "source": "https://commons.wikimedia.org/wiki/File:Le_Vignemale.jpg",
+        "license": "Public domain",
+        "licenseUrl": ""
+      }
     },
     {
       "id": "wk282140435",
@@ -2905,7 +2937,15 @@
       "description": "Circular desde el Col de Tentes por Taillón, la Brecha de Rolando y Sarradets. El track recoge una variante que evita el tramo clásico bajo Punta Bazillac. Confirma los avisos vigentes con el refugio.",
       "scenic": true,
       "exploreOnly": true,
-      "medal": true
+      "medal": true,
+      "photo": {
+        "file": "commons-144511162.webp",
+        "label": "Brèche de Roland 20060821f",
+        "artist": "Tigerente",
+        "source": "https://commons.wikimedia.org/wiki/File:Br%C3%A8che_de_Roland_20060821f.jpg",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      }
     },
     {
       "id": "wk5347642",
@@ -2931,7 +2971,15 @@
       "description": "La vía clásica por los lagos y el Port de Sotllo, con paso por la vertiente francesa. Puede conservar neveros.",
       "scenic": true,
       "exploreOnly": true,
-      "medal": true
+      "medal": true,
+      "photo": {
+        "file": "commons-8028059.webp",
+        "label": "View of pica de Estats from estany Estats",
+        "artist": "Roberto Lumbreras from Madrid, Spain",
+        "source": "https://commons.wikimedia.org/wiki/File:View_of_pica_de_Estats_from_estany_Estats.jpg",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      }
     },
     {
       "id": "wk227096129",
@@ -2958,7 +3006,15 @@
       "scenic": true,
       "exploreOnly": true,
       "medal": true,
-      "snow": "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche"
+      "snow": "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche",
+      "photo": {
+        "file": "commons-82161540.webp",
+        "label": "Chamonix - Lac Blanc 6",
+        "artist": "Tiia Monto",
+        "source": "https://commons.wikimedia.org/wiki/File:Chamonix_-_Lac_Blanc_6.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
     },
     {
       "id": "wk15190015",
@@ -2985,7 +3041,15 @@
       "scenic": true,
       "exploreOnly": true,
       "medal": true,
-      "snow": "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche"
+      "snow": "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche",
+      "photo": {
+        "file": "commons-196742101.webp",
+        "label": "Mer de Glace from the Grotte de Glace path, Chamonix, Haute-Savoie",
+        "artist": "Christian David",
+        "source": "https://commons.wikimedia.org/wiki/File:Mer_de_Glace_from_the_Grotte_de_Glace_path,_Chamonix,_Haute-Savoie.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk257908256",
@@ -3016,7 +3080,15 @@
       "snowExtra": [
         "Boletines de Italia · AINEVA",
         "https://aineva.it/bollettini/"
-      ]
+      ],
+      "photo": {
+        "file": "commons-189814474.webp",
+        "label": "Detail, Tour Mont-Blanc, Grenoble, 2026",
+        "artist": "DimiTalen",
+        "source": "https://commons.wikimedia.org/wiki/File:Detail,_Tour_Mont-Blanc,_Grenoble,_2026.jpg",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      }
     },
     {
       "id": "wk284630935",
@@ -3043,7 +3115,15 @@
       "scenic": true,
       "exploreOnly": true,
       "medal": true,
-      "snow": "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche"
+      "snow": "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche",
+      "photo": {
+        "file": "commons-121786328.webp",
+        "label": "Lac des Vaches depuis le nord-est côté Pralognan (août 2022)",
+        "artist": "Florian Pépellin",
+        "source": "https://commons.wikimedia.org/wiki/File:Lac_des_Vaches_depuis_le_nord-est_c%C3%B4t%C3%A9_Pralognan_(ao%C3%BBt_2022).JPG",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk225620920",
@@ -3070,7 +3150,15 @@
       "scenic": true,
       "exploreOnly": true,
       "medal": true,
-      "snow": "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche"
+      "snow": "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche",
+      "photo": {
+        "file": "commons-170821686.webp",
+        "label": "Dôme du Goûter et Aiguille du Goûter depuis Merlet",
+        "artist": "Christian David",
+        "source": "https://commons.wikimedia.org/wiki/File:D%C3%B4me_du_Go%C3%BBter_et_Aiguille_du_Go%C3%BBter_depuis_Merlet.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk57083888",
@@ -3097,7 +3185,15 @@
       "scenic": true,
       "exploreOnly": true,
       "medal": true,
-      "snow": "https://aineva.it/bollettini/"
+      "snow": "https://aineva.it/bollettini/",
+      "photo": {
+        "file": "commons-17458829.webp",
+        "label": "Rifugio Walter Bonatti Refuge",
+        "artist": "Cboon",
+        "source": "https://commons.wikimedia.org/wiki/File:Rifugio_Walter_Bonatti_Refuge.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
     },
     {
       "id": "wk81344750",
@@ -3124,7 +3220,15 @@
       "scenic": true,
       "exploreOnly": true,
       "medal": true,
-      "snow": "https://aineva.it/bollettini/"
+      "snow": "https://aineva.it/bollettini/",
+      "photo": {
+        "file": "commons-43898184.webp",
+        "label": "Bergtocht van Gimillan (1805m.) naar Colle Tsa Sètse in Cogne Valley (Italië). Zicht op de omringende alpentoppen van Gran Pa",
+        "artist": "Dominicus Johannes Bergsma",
+        "source": "https://commons.wikimedia.org/wiki/File:Bergtocht_van_Gimillan_(1805m.)_naar_Colle_Tsa_S%C3%A8tse_in_Cogne_Valley_(Itali%C3%AB)._Zicht_op_de_omringende_alpentoppen_van_Gran_Paradiso_01.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk41525003",
@@ -3151,7 +3255,15 @@
       "scenic": true,
       "exploreOnly": true,
       "medal": true,
-      "snow": "https://aineva.it/bollettini/"
+      "snow": "https://aineva.it/bollettini/",
+      "photo": {
+        "file": "commons-43588502.webp",
+        "label": "Lago Miage 03",
+        "artist": "Bbruno",
+        "source": "https://commons.wikimedia.org/wiki/File:Lago_Miage_03.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk224005154",
@@ -3178,7 +3290,15 @@
       "scenic": true,
       "exploreOnly": true,
       "medal": true,
-      "snow": "https://aineva.it/bollettini/"
+      "snow": "https://aineva.it/bollettini/",
+      "photo": {
+        "file": "commons-66775333.webp",
+        "label": "Drei Zinnen Tre Cime di Lavaredo Dolomites",
+        "artist": "Wolfgang Moroder",
+        "source": "https://commons.wikimedia.org/wiki/File:Drei_Zinnen_Tre_Cime_di_Lavaredo_Dolomites.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
     },
     {
       "id": "wk178798506",
@@ -3205,7 +3325,15 @@
       "scenic": true,
       "exploreOnly": true,
       "medal": true,
-      "snow": "https://aineva.it/bollettini/"
+      "snow": "https://aineva.it/bollettini/",
+      "photo": {
+        "file": "commons-82986376.webp",
+        "label": "Lago di Sorapis 1",
+        "artist": "kallerna",
+        "source": "https://commons.wikimedia.org/wiki/File:Lago_di_Sorapis_1.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk27831586",
@@ -3232,7 +3360,15 @@
       "scenic": true,
       "exploreOnly": true,
       "medal": true,
-      "snow": "https://aineva.it/bollettini/"
+      "snow": "https://aineva.it/bollettini/",
+      "photo": {
+        "file": "commons-30513868.webp",
+        "label": "Groomed skirun from Seceda Val Gardena",
+        "artist": "Wolfgang Moroder",
+        "source": "https://commons.wikimedia.org/wiki/File:Groomed_skirun_from_Seceda_Val_Gardena.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
     },
     {
       "id": "wk26759459",
@@ -3259,7 +3395,15 @@
       "scenic": true,
       "exploreOnly": true,
       "medal": true,
-      "snow": "https://aineva.it/bollettini/"
+      "snow": "https://aineva.it/bollettini/",
+      "photo": {
+        "file": "commons-127544258.webp",
+        "label": "Tofana di Dentro, Tofana di Mezzo, Tofana di Rozes, 2013-06-30",
+        "artist": "2015 Michael 2015",
+        "source": "https://commons.wikimedia.org/wiki/File:Tofana_di_Dentro,_Tofana_di_Mezzo,_Tofana_di_Rozes,_2013-06-30.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk285683576",
@@ -3286,7 +3430,15 @@
       "scenic": true,
       "exploreOnly": true,
       "medal": true,
-      "snow": "https://aineva.it/bollettini/"
+      "snow": "https://aineva.it/bollettini/",
+      "photo": {
+        "file": "commons-34746581.webp",
+        "label": "Pisciadù und Pisciadùhütte, Panorama, Böhringer",
+        "artist": "Rufus46",
+        "source": "https://commons.wikimedia.org/wiki/File:Pisciad%C3%B9_und_Pisciad%C3%B9h%C3%BCtte,_Panorama,_B%C3%B6hringer.jpg",
+        "license": "CC BY-SA 3.0 at",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en"
+      }
     },
     {
       "id": "wk293441315",
@@ -3311,7 +3463,15 @@
       "difficulty": "Moderada",
       "description": "Circular de bosque desde el Puerto de Canencia, con paso por el abedular.",
       "scenic": true,
-      "exploreOnly": true
+      "exploreOnly": true,
+      "photo": {
+        "file": "commons-48885865.webp",
+        "label": "ES3110002-Arroyo Sestil de Maillo - Wonderland",
+        "artist": "Aglaya Photography by Armando Gonzalez Alameda",
+        "source": "https://commons.wikimedia.org/wiki/File:ES3110002-Arroyo_Sestil_de_Maillo_-_Wonderland.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk284507012",
@@ -3336,7 +3496,15 @@
       "difficulty": "Muy difícil",
       "description": "Ascensión al techo de Gredos por la Laguna Grande. El tramo final es rocoso y expuesto.",
       "scenic": true,
-      "exploreOnly": true
+      "exploreOnly": true,
+      "photo": {
+        "file": "commons-171687337.webp",
+        "label": "Califato de Córdoba bajo Almanzor - 1000DC",
+        "artist": "DaniCBP",
+        "source": "https://commons.wikimedia.org/wiki/File:Califato_de_C%C3%B3rdoba_bajo_Almanzor_-_1000DC.png",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      }
     },
     {
       "id": "wk258722959",
@@ -3361,7 +3529,15 @@
       "difficulty": "Fácil",
       "description": "Paseo circular desde Guisando hasta el Charco Verde.",
       "scenic": true,
-      "exploreOnly": true
+      "exploreOnly": true,
+      "photo": {
+        "file": "commons-112159133.webp",
+        "label": "Guisando 2",
+        "artist": "Feranza",
+        "source": "https://commons.wikimedia.org/wiki/File:Guisando_2.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk11225586",
@@ -3386,7 +3562,15 @@
       "difficulty": "Fácil",
       "description": "Circular corta entre los miradores de la garganta de Escuaín y el regreso por La Loresa.",
       "scenic": true,
-      "exploreOnly": true
+      "exploreOnly": true,
+      "photo": {
+        "file": "commons-11015087.webp",
+        "label": "02.Garganta Escuaín",
+        "artist": "Juan R. Lascorz",
+        "source": "https://commons.wikimedia.org/wiki/File:02.Garganta_Escua%C3%ADn.JPG",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
     },
     {
       "id": "wk268574584",
@@ -3411,7 +3595,15 @@
       "difficulty": "Fácil",
       "description": "Circular por los lagos de Sant Maurici y Amitges dentro de Aigüestortes. Jornada larga de casi 20 km.",
       "scenic": true,
-      "exploreOnly": true
+      "exploreOnly": true,
+      "photo": {
+        "file": "commons-93382442.webp",
+        "label": "Refugi Amitges, Estany de Sant Maurici National Park",
+        "artist": "Pimlico27",
+        "source": "https://commons.wikimedia.org/wiki/File:Refugi_Amitges,_Estany_de_Sant_Maurici_National_Park.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk237846207",
@@ -3436,7 +3628,15 @@
       "difficulty": "Fácil",
       "description": "Circular desde Lamiña por bosque y cascadas en la zona del Saja.",
       "scenic": true,
-      "exploreOnly": true
+      "exploreOnly": true,
+      "photo": {
+        "file": "commons-76329235.webp",
+        "label": "MTN25-0057c4-1982-Valle de Cabuerniga",
+        "artist": "Centro Nacional de Información Geográfica",
+        "source": "https://commons.wikimedia.org/wiki/File:MTN25-0057c4-1982-Valle_de_Cabuerniga.jpg",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      }
     },
     {
       "id": "wk297894962",
@@ -3461,7 +3661,15 @@
       "difficulty": "Moderada",
       "description": "Paseo de ida y vuelta por el bosque, los molinos y las pasarelas de Bustaleguín.",
       "scenic": true,
-      "exploreOnly": true
+      "exploreOnly": true,
+      "photo": {
+        "file": "commons-122822509.webp",
+        "label": "Valles Pasiegos 1998 06",
+        "artist": "LBM1948",
+        "source": "https://commons.wikimedia.org/wiki/File:Valles_Pasiegos_1998_06.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk237981834",
@@ -3486,7 +3694,15 @@
       "difficulty": "Moderada",
       "description": "Circular por el hayedo y los tejos de Tosande, con subida al mirador.",
       "scenic": true,
-      "exploreOnly": true
+      "exploreOnly": true,
+      "photo": {
+        "file": "commons-135786556.webp",
+        "label": "Ruta Tejeda de Tosande 16",
+        "artist": "Xemenendura",
+        "source": "https://commons.wikimedia.org/wiki/File:Ruta_Tejeda_de_Tosande_16.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk85625911",
@@ -3511,7 +3727,15 @@
       "difficulty": "Moderada",
       "description": "Circular por los lagos de Covadonga y sus miradores en los Picos de Europa.",
       "scenic": true,
-      "exploreOnly": true
+      "exploreOnly": true,
+      "photo": {
+        "file": "commons-80713770.webp",
+        "label": "Lagos de Covadonga,2",
+        "artist": "JavierOlivares",
+        "source": "https://commons.wikimedia.org/wiki/File:Lagos_de_Covadonga,2.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk264062523",
@@ -3536,7 +3760,15 @@
       "difficulty": "Fácil",
       "description": "Recorrido por el valle del Genil desde Güéjar Sierra, con vistas hacia las cumbres de Sierra Nevada.",
       "scenic": true,
-      "exploreOnly": true
+      "exploreOnly": true,
+      "photo": {
+        "file": "commons-45887170.webp",
+        "label": "Vereda de la Estrella 05",
+        "artist": "SkyMaja",
+        "source": "https://commons.wikimedia.org/wiki/File:Vereda_de_la_Estrella_05.JPG",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk285448728",
@@ -3561,7 +3793,15 @@
       "difficulty": "Difícil",
       "description": "Travesía lineal de alta montaña por la vertiente de Capileira. Revisa el final del track y la logística de regreso.",
       "scenic": true,
-      "exploreOnly": true
+      "exploreOnly": true,
+      "photo": {
+        "file": "commons-16921355.webp",
+        "label": "110920 Westwand Mulhacén und Ref.Caldera-jpg",
+        "artist": "Torobravo2011",
+        "source": "https://commons.wikimedia.org/wiki/File:110920_Westwand_Mulhac%C3%A9n_und_Ref.Caldera-jpg.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
     },
     {
       "id": "wk193446361",
@@ -3586,7 +3826,15 @@
       "difficulty": "Fácil",
       "description": "Circular entre seis pueblos de pizarra de la Sierra de Ayllón.",
       "scenic": true,
-      "exploreOnly": true
+      "exploreOnly": true,
+      "photo": {
+        "file": "commons-53769972.webp",
+        "label": "Roblelacasa (pueblos negros de Guadalajara) - Spain",
+        "artist": "diego_cue",
+        "source": "https://commons.wikimedia.org/wiki/File:Roblelacasa_(pueblos_negros_de_Guadalajara)_-_Spain_-_panoramio.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
     },
     {
       "id": "wk293128979",
@@ -3611,7 +3859,15 @@
       "difficulty": "Fácil",
       "description": "Recorrido por el Barranco del Río Dulce desde Aragosa, pasando por Los Heros y el puente de la Cabrera.",
       "scenic": true,
-      "exploreOnly": true
+      "exploreOnly": true,
+      "photo": {
+        "file": "commons-53490146.webp",
+        "label": "Aragosa",
+        "artist": "José Ibáñez",
+        "source": "https://commons.wikimedia.org/wiki/File:Aragosa_-_panoramio.jpg",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+      }
     },
     {
       "id": "wk27838524",
@@ -3636,7 +3892,15 @@
       "difficulty": "Fácil",
       "description": "Circular en el entorno de los Chorros del río Mundo, en la Sierra de Alcaraz.",
       "scenic": true,
-      "exploreOnly": true
+      "exploreOnly": true,
+      "photo": {
+        "file": "commons-10299939.webp",
+        "label": "Nacimiento del Río Mundo III",
+        "artist": "Juan Fernández",
+        "source": "https://commons.wikimedia.org/wiki/File:Nacimiento_del_R%C3%ADo_Mundo_III.jpg",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      }
     },
     {
       "id": "wk230817337",
@@ -3661,7 +3925,15 @@
       "difficulty": "Fácil",
       "description": "Desde Baquedano, por el entorno del Urederra hasta la Fuente del Capellán. Consulta el sistema de acceso al espacio protegido.",
       "scenic": true,
-      "exploreOnly": true
+      "exploreOnly": true,
+      "photo": {
+        "file": "commons-68937909.webp",
+        "label": "Puente sobre el río Urederra en Artavia Navarra 03",
+        "artist": "Casa rural Basaula",
+        "source": "https://commons.wikimedia.org/wiki/File:Puente_sobre_el_r%C3%ADo_Urederra_en_Artavia_Navarra_03.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk25505373",
@@ -3687,7 +3959,15 @@
       "description": "Ascensión desde los Baños de Panticosa, con más de 1.400 m de subida en una distancia corta. El terreno y la dificultad cambian con la nieve.",
       "scenic": true,
       "exploreOnly": true,
-      "medal": true
+      "medal": true,
+      "photo": {
+        "file": "commons-80967618.webp",
+        "label": "Garmo Negro de ras Argualas",
+        "artist": "Willtron",
+        "source": "https://commons.wikimedia.org/wiki/File:Garmo_Negro_de_ras_Argualas.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk189301412",
@@ -3713,7 +3993,15 @@
       "description": "Ida y vuelta desde la carretera de Benasque por el valle de Lliterola. Jornada exigente con un largo tramo de terreno pedregoso.",
       "scenic": true,
       "exploreOnly": true,
-      "medal": true
+      "medal": true,
+      "photo": {
+        "file": "commons-53019417.webp",
+        "label": "Footpath to Perdiguero Mt.",
+        "artist": "Santiago Puig Vilado…",
+        "source": "https://commons.wikimedia.org/wiki/File:Footpath_to_Perdiguero_Mt._-_panoramio.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
     },
     {
       "id": "wk72494822",
@@ -3739,7 +4027,15 @@
       "description": "Ascensión por el refugio de la Renclusa hacia la cumbre de la Maladeta. Itinerario alpino con terreno glaciar y pendiente fuerte.",
       "scenic": true,
       "exploreOnly": true,
-      "medal": true
+      "medal": true,
+      "photo": {
+        "file": "commons-197630755.webp",
+        "label": "El massís de la Maladeta vist des de Bausen - P1150283",
+        "artist": "Pere López Brosa",
+        "source": "https://commons.wikimedia.org/wiki/File:El_mass%C3%ADs_de_la_Maladeta_vist_des_de_Bausen_-_P1150283.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk144041687",
@@ -3765,7 +4061,15 @@
       "description": "Circular desde Viadós por Punta del Sabre y Gran Bachimala. La arista tiene tramos de trepada y exposición.",
       "scenic": true,
       "exploreOnly": true,
-      "medal": true
+      "medal": true,
+      "photo": {
+        "file": "commons-76303542.webp",
+        "label": "MTN25-0147c4-1989-Bachimala",
+        "artist": "Centro Nacional de Información Geográfica",
+        "source": "https://commons.wikimedia.org/wiki/File:MTN25-0147c4-1989-Bachimala.jpg",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      }
     },
     {
       "id": "wk144254228",
@@ -3791,7 +4095,15 @@
       "description": "Ida y vuelta al Robiñera desde Petramula. La subida combina sendero y pendientes de roca suelta.",
       "scenic": true,
       "exploreOnly": true,
-      "medal": true
+      "medal": true,
+      "photo": {
+        "file": "commons-83827656.webp",
+        "label": "Robiñera",
+        "artist": "Fabrice742",
+        "source": "https://commons.wikimedia.org/wiki/File:Robi%C3%B1era.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk233643493",
@@ -3817,7 +4129,15 @@
       "description": "Ascensión por el Puerto de la Madera y la cresta de los Culfredas, con tres cumbres de más de 3.000 m.",
       "scenic": true,
       "exploreOnly": true,
-      "medal": true
+      "medal": true,
+      "photo": {
+        "file": "commons-95066132.webp",
+        "label": "Val de Chistau 2018 002",
+        "artist": "Lluis tgn",
+        "source": "https://commons.wikimedia.org/wiki/File:Val_de_Chistau_2018_002.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk28117538",
@@ -3843,7 +4163,15 @@
       "description": "Circular larga de alta montaña por el Balcón de Pineta y el entorno de Tucarroya, con más de 2.200 m de subida.",
       "scenic": true,
       "exploreOnly": true,
-      "medal": true
+      "medal": true,
+      "photo": {
+        "file": "commons-19935187.webp",
+        "label": "Petit Astazou Gavarnie (1)",
+        "artist": "Père Igor",
+        "source": "https://commons.wikimedia.org/wiki/File:Petit_Astazou_Gavarnie_(1).JPG",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
     },
     {
       "id": "wk284818663",
@@ -3869,7 +4197,15 @@
       "description": "Circular por el valle de Ordesa, las clavijas de Cotatuero y la Faja de las Flores, con descenso por la Fajeta. Pasos equipados y exposición.",
       "scenic": true,
       "exploreOnly": true,
-      "medal": true
+      "medal": true,
+      "photo": {
+        "file": "commons-143559721.webp",
+        "label": "Faja de las Flores (50251171991)",
+        "artist": "Ted Moravec",
+        "source": "https://commons.wikimedia.org/wiki/File:Faja_de_las_Flores_(50251171991).jpg",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      }
     },
     {
       "id": "wk279968753",
@@ -3895,7 +4231,15 @@
       "description": "Ida y vuelta desde Linza a la cima fronteriza de Navarra y Aragón, en el extremo occidental de los grandes relieves pirenaicos.",
       "scenic": true,
       "exploreOnly": true,
-      "medal": true
+      "medal": true,
+      "photo": {
+        "file": "commons-60033295.webp",
+        "label": "HACIA LA MESA DE LOS TRES REYES",
+        "artist": "Manuel Velazquez",
+        "source": "https://commons.wikimedia.org/wiki/File:HACIA_LA_MESA_DE_LOS_TRES_REYES_-_panoramio.jpg",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+      }
     },
     {
       "id": "wk181009187",
@@ -3921,7 +4265,15 @@
       "description": "Ascensión por el valle de Molières desde el Espitau de Vielha, con un tramo final de alta montaña entre bloques.",
       "scenic": true,
       "exploreOnly": true,
-      "medal": true
+      "medal": true,
+      "photo": {
+        "file": "commons-109537908.webp",
+        "label": "Vall de Molières des del Tuc del Port de Viella",
+        "artist": "Contraix",
+        "source": "https://commons.wikimedia.org/wiki/File:Vall_de_Moli%C3%A8res_des_del_Tuc_del_Port_de_Viella.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk289787887",
@@ -3947,7 +4299,15 @@
       "description": "Dos tresmiles del macizo de Besiberri desde la presa de Cavallers. Terreno de bloques y tramos aéreos. El track figura como lineal.",
       "scenic": true,
       "exploreOnly": true,
-      "medal": true
+      "medal": true,
+      "photo": {
+        "file": "commons-113260635.webp",
+        "label": "Besiberri Nord - Tossau deth Lac Tort - Tuc des Estanhets",
+        "artist": "Contraix",
+        "source": "https://commons.wikimedia.org/wiki/File:Besiberri_Nord_-_Tossau_deth_Lac_Tort_-_Tuc_des_Estanhets.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk257919066",
@@ -3973,7 +4333,15 @@
       "description": "Travesía circular por los refugios del parque nacional de Aigüestortes i Estany de Sant Maurici. La reseña reúne las cinco etapas.",
       "scenic": true,
       "exploreOnly": true,
-      "medal": true
+      "medal": true,
+      "photo": {
+        "file": "commons-79288380.webp",
+        "label": "Aigüestortes i estany de Sant Maurici",
+        "artist": "Berta Blanch Julià",
+        "source": "https://commons.wikimedia.org/wiki/File:Aig%C3%BCestortes_i_estany_de_Sant_Maurici.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk3166758",
@@ -3999,7 +4367,15 @@
       "description": "Circular desde el lago de Aubert a la cumbre del Néouvielle, por terreno de grandes bloques. Puede conservar neveros.",
       "scenic": true,
       "exploreOnly": true,
-      "medal": true
+      "medal": true,
+      "photo": {
+        "file": "commons-40200696.webp",
+        "label": "Pic du Néouvielle",
+        "artist": "Ppo~frwiki",
+        "source": "https://commons.wikimedia.org/wiki/File:Pic_du_N%C3%A9ouvielle.JPG",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
     },
     {
       "id": "wk27386968",
@@ -4025,7 +4401,15 @@
       "description": "Circular desde Cap de Long que encadena tres tresmiles del sector de Néouvielle, por terreno de alta montaña.",
       "scenic": true,
       "exploreOnly": true,
-      "medal": true
+      "medal": true,
+      "photo": {
+        "file": "commons-121788085.webp",
+        "label": "Port de Campbieil 15.08.2022",
+        "artist": "Fabrice742",
+        "source": "https://commons.wikimedia.org/wiki/File:Port_de_Campbieil_15.08.2022.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk274933967",
@@ -4051,7 +4435,15 @@
       "description": "Ascensión a La Munia por el circo de Troumouse, con cresta y pasos expuestos de trepada.",
       "scenic": true,
       "exploreOnly": true,
-      "medal": true
+      "medal": true,
+      "photo": {
+        "file": "commons-89784434.webp",
+        "label": "Cirque de Troumouse, mini station météo",
+        "artist": "Celeda",
+        "source": "https://commons.wikimedia.org/wiki/File:Cirque_de_Troumouse,_mini_station_m%C3%A9t%C3%A9o.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk13924472",
@@ -4077,7 +4469,15 @@
       "description": "Ascensión técnica al Midi d’Ossau por las chimeneas de su vía normal desde Pombie. Revisa el trazado exacto y el descenso en la reseña.",
       "scenic": true,
       "exploreOnly": true,
-      "medal": true
+      "medal": true,
+      "photo": {
+        "file": "commons-11263585.webp",
+        "label": "Gentau Pic du Midi Ossau",
+        "artist": "Myrabella",
+        "source": "https://commons.wikimedia.org/wiki/File:Gentau_Pic_du_Midi_Ossau.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
     },
     {
       "id": "wk7440595",
@@ -4103,7 +4503,15 @@
       "description": "Recorrido por el circo de Gavarnie, entre paredes glaciares y vistas a la gran cascada.",
       "scenic": true,
       "exploreOnly": true,
-      "medal": true
+      "medal": true,
+      "photo": {
+        "file": "commons-40908333.webp",
+        "label": "Cirque de Gavarnie, Haute-Pyrénées, France",
+        "artist": "Benh LIEU SONG",
+        "source": "https://commons.wikimedia.org/wiki/File:Cirque_de_Gavarnie,_Haute-Pyr%C3%A9n%C3%A9es,_France.jpg",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      }
     },
     {
       "id": "wk271885518",
@@ -4129,7 +4537,15 @@
       "description": "Circular desde Arinsal al techo de Andorra, con un desnivel importante y terreno de alta montaña.",
       "scenic": true,
       "exploreOnly": true,
-      "medal": true
+      "medal": true,
+      "photo": {
+        "file": "commons-177929152.webp",
+        "label": "Comapedrosa with snow",
+        "artist": "FrameOverdose",
+        "source": "https://commons.wikimedia.org/wiki/File:Comapedrosa_with_snow.jpg",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      }
     },
     {
       "id": "wk221209285",
@@ -4156,7 +4572,15 @@
       "scenic": true,
       "exploreOnly": true,
       "medal": true,
-      "snow": "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche"
+      "snow": "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche",
+      "photo": {
+        "file": "commons-159626602.webp",
+        "label": "Aiguille du Tour @ Le Tour",
+        "artist": "Rémih",
+        "source": "https://commons.wikimedia.org/wiki/File:Aiguille_du_Tour_@_Le_Tour.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk10234396",
@@ -4183,7 +4607,15 @@
       "scenic": true,
       "exploreOnly": true,
       "medal": true,
-      "snow": "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche"
+      "snow": "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche",
+      "photo": {
+        "file": "commons-110958658.webp",
+        "label": "Aiguillette des Houches @ Saint-Gervais-les-Bains (51583022947)",
+        "artist": "Guilhem Vellut from Annecy, France",
+        "source": "https://commons.wikimedia.org/wiki/File:Aiguillette_des_Houches_@_Saint-Gervais-les-Bains_(51583022947).jpg",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      }
     },
     {
       "id": "wk145681763",
@@ -4210,7 +4642,15 @@
       "scenic": true,
       "exploreOnly": true,
       "medal": true,
-      "snow": "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche"
+      "snow": "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche",
+      "photo": {
+        "file": "commons-40602355.webp",
+        "label": "Cirque du Fer-à-Cheval 04",
+        "artist": "Scailyna",
+        "source": "https://commons.wikimedia.org/wiki/File:Cirque_du_Fer-%C3%A0-Cheval_04.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk281681084",
@@ -4237,7 +4677,15 @@
       "scenic": true,
       "exploreOnly": true,
       "medal": true,
-      "snow": "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche"
+      "snow": "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche",
+      "photo": {
+        "file": "commons-153913276.webp",
+        "label": "Path from Lac de Pormenaz to Refuge de Moëde Anterne @ Hike to Col d'Anterne (37097158946)",
+        "artist": "Guilhem Vellut from Annecy, France",
+        "source": "https://commons.wikimedia.org/wiki/File:Path_from_Lac_de_Pormenaz_to_Refuge_de_Mo%C3%ABde_Anterne_@_Hike_to_Col_d%27Anterne_(37097158946).jpg",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      }
     },
     {
       "id": "wk103407004",
@@ -4264,7 +4712,15 @@
       "scenic": true,
       "exploreOnly": true,
       "medal": true,
-      "snow": "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche"
+      "snow": "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche",
+      "photo": {
+        "file": "commons-18608762.webp",
+        "label": "Cimetière de Passy (Haute-Savoie)",
+        "artist": "Patrice78500",
+        "source": "https://commons.wikimedia.org/wiki/File:Cimeti%C3%A8re_de_Passy_(Haute-Savoie).jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
     },
     {
       "id": "wk127115390",
@@ -4291,7 +4747,15 @@
       "scenic": true,
       "exploreOnly": true,
       "medal": true,
-      "snow": "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche"
+      "snow": "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche",
+      "photo": {
+        "file": "commons-41567856.webp",
+        "label": "Bivouac Lauvitel-79",
+        "artist": "Romaric Juvanon",
+        "source": "https://commons.wikimedia.org/wiki/File:2013-06-30-Bivouac_Lauvitel-79.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk273668632",
@@ -4318,7 +4782,15 @@
       "scenic": true,
       "exploreOnly": true,
       "medal": true,
-      "snow": "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche"
+      "snow": "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche",
+      "photo": {
+        "file": "commons-16151000.webp",
+        "label": "Glacier Blanc 001",
+        "artist": "Francofranco56",
+        "source": "https://commons.wikimedia.org/wiki/File:Glacier_Blanc_001.JPG",
+        "license": "Public domain",
+        "licenseUrl": ""
+      }
     },
     {
       "id": "wk70629227",
@@ -4345,7 +4817,15 @@
       "scenic": true,
       "exploreOnly": true,
       "medal": true,
-      "snow": "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche"
+      "snow": "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche",
+      "photo": {
+        "file": "commons-16150880.webp",
+        "label": "Barre et Dome des Ecrins",
+        "artist": "Francofranco56",
+        "source": "https://commons.wikimedia.org/wiki/File:Barre_et_Dome_des_Ecrins.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
     },
     {
       "id": "wk174766855",
@@ -4372,7 +4852,15 @@
       "scenic": true,
       "exploreOnly": true,
       "medal": true,
-      "snow": "https://aineva.it/bollettini/"
+      "snow": "https://aineva.it/bollettini/",
+      "photo": {
+        "file": "commons-43487601.webp",
+        "label": "Lago Arpy",
+        "artist": "Bbruno",
+        "source": "https://commons.wikimedia.org/wiki/File:Lago_Arpy.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk224276714",
@@ -4399,7 +4887,15 @@
       "scenic": true,
       "exploreOnly": true,
       "medal": true,
-      "snow": "https://aineva.it/bollettini/"
+      "snow": "https://aineva.it/bollettini/",
+      "photo": {
+        "file": "commons-117558119.webp",
+        "label": "Sella Vittorio.La Grivola -Dalla P.Ta Pousset. Valle Di Cogne, La Grivola Vista Da Nord Est (dalla Punta Pousset) 26A1",
+        "artist": "Mario Gabinio",
+        "source": "https://commons.wikimedia.org/wiki/File:Sella_Vittorio.La_Grivola_-Dalla_P.Ta_Pousset._Valle_Di_Cogne,_La_Grivola_Vista_Da_Nord_Est_(dalla_Punta_Pousset)_26A1.jpg",
+        "license": "CC BY 3.0 it",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/it/deed.en"
+      }
     },
     {
       "id": "wk220225220",
@@ -4426,7 +4922,15 @@
       "scenic": true,
       "exploreOnly": true,
       "medal": true,
-      "snow": "https://aineva.it/bollettini/"
+      "snow": "https://aineva.it/bollettini/",
+      "photo": {
+        "file": "commons-152399392.webp",
+        "label": "Capanna Regina Margherita from Southwest",
+        "artist": "Capricorn4049",
+        "source": "https://commons.wikimedia.org/wiki/File:Capanna_Regina_Margherita_from_Southwest.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk19802493",
@@ -4453,7 +4957,15 @@
       "scenic": true,
       "exploreOnly": true,
       "medal": true,
-      "snow": "https://aineva.it/bollettini/"
+      "snow": "https://aineva.it/bollettini/",
+      "photo": {
+        "file": "commons-89801925.webp",
+        "label": "Breithorn and Klein Matterhorn 20190717 0853",
+        "artist": "Ka23 13",
+        "source": "https://commons.wikimedia.org/wiki/File:Breithorn_and_Klein_Matterhorn_20190717_0853.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk107696980",
@@ -4480,7 +4992,15 @@
       "scenic": true,
       "exploreOnly": true,
       "medal": true,
-      "snow": "https://aineva.it/bollettini/"
+      "snow": "https://aineva.it/bollettini/",
+      "photo": {
+        "file": "commons-81954015.webp",
+        "label": "Matterhorn, March 2019 (01)",
+        "artist": "Liridon",
+        "source": "https://commons.wikimedia.org/wiki/File:Matterhorn,_March_2019_(01).jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk98488493",
@@ -4507,7 +5027,15 @@
       "scenic": true,
       "exploreOnly": true,
       "medal": true,
-      "snow": "https://aineva.it/bollettini/"
+      "snow": "https://aineva.it/bollettini/",
+      "photo": {
+        "file": "commons-56233487.webp",
+        "label": "Breuil-Cervinia",
+        "artist": "Guntars Mednis",
+        "source": "https://commons.wikimedia.org/wiki/File:Breuil-Cervinia_-_panoramio_(5).jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
     },
     {
       "id": "wk141381221",
@@ -4534,7 +5062,15 @@
       "scenic": true,
       "exploreOnly": true,
       "medal": true,
-      "snow": "https://aineva.it/bollettini/"
+      "snow": "https://aineva.it/bollettini/",
+      "photo": {
+        "file": "commons-119478402.webp",
+        "label": "Burning Monviso - East face",
+        "artist": "Carmine Bonanni",
+        "source": "https://commons.wikimedia.org/wiki/File:Burning_Monviso_-_East_face.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk39022537",
@@ -4561,7 +5097,15 @@
       "scenic": true,
       "exploreOnly": true,
       "medal": true,
-      "snow": "https://aineva.it/bollettini/"
+      "snow": "https://aineva.it/bollettini/",
+      "photo": {
+        "file": "commons-180758374.webp",
+        "label": "Croda Rossa from 34 Alta Via delle Dolomiti 3 to Monte Specie, Pustertal, Trentino-Alto Adige, Italy, 2025 October - 2",
+        "artist": "Ximonic (Simo Räsänen)",
+        "source": "https://commons.wikimedia.org/wiki/File:Croda_Rossa_from_34_Alta_Via_delle_Dolomiti_3_to_Monte_Specie,_Pustertal,_Trentino-Alto_Adige,_Italy,_2025_October_-_2.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk269940919",
@@ -4588,7 +5132,15 @@
       "scenic": true,
       "exploreOnly": true,
       "medal": true,
-      "snow": "https://aineva.it/bollettini/"
+      "snow": "https://aineva.it/bollettini/",
+      "photo": {
+        "file": "commons-151352668.webp",
+        "label": "20050829040DR Braies (I) Pragser Wildsee, Lago di Braies",
+        "artist": "Jörg Blobelt",
+        "source": "https://commons.wikimedia.org/wiki/File:20050829040DR_Braies_(I)_Pragser_Wildsee,_Lago_di_Braies.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk178473317",
@@ -4615,7 +5167,15 @@
       "scenic": true,
       "exploreOnly": true,
       "medal": true,
-      "snow": "https://aineva.it/bollettini/"
+      "snow": "https://aineva.it/bollettini/",
+      "photo": {
+        "file": "commons-31931383.webp",
+        "label": "Piz Boe cresta strenta",
+        "artist": "Wolfgang Moroder",
+        "source": "https://commons.wikimedia.org/wiki/File:Piz_Boe_cresta_strenta.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
     },
     {
       "id": "wk80847166",
@@ -4642,7 +5202,15 @@
       "scenic": true,
       "exploreOnly": true,
       "medal": true,
-      "snow": "https://aineva.it/bollettini/"
+      "snow": "https://aineva.it/bollettini/",
+      "photo": {
+        "file": "commons-48736202.webp",
+        "label": "Marmolada, Italy",
+        "artist": "Marco Bonomo",
+        "source": "https://commons.wikimedia.org/wiki/File:Marmolada,_Italy.jpg",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      }
     },
     {
       "id": "wk222203912",
@@ -4669,7 +5237,15 @@
       "scenic": true,
       "exploreOnly": true,
       "medal": true,
-      "snow": "https://aineva.it/bollettini/"
+      "snow": "https://aineva.it/bollettini/",
+      "photo": {
+        "file": "commons-54303893.webp",
+        "label": "Sass Rigais",
+        "artist": "Francesco Zanardini",
+        "source": "https://commons.wikimedia.org/wiki/File:Sass_Rigais_-_panoramio_(1).jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
     },
     {
       "id": "wk42281882",
@@ -4696,7 +5272,15 @@
       "scenic": true,
       "exploreOnly": true,
       "medal": true,
-      "snow": "https://aineva.it/bollettini/"
+      "snow": "https://aineva.it/bollettini/",
+      "photo": {
+        "file": "commons-76889119.webp",
+        "label": "Cinque Torri Formin Croda da Lago Nuvolau",
+        "artist": "Wolfgang Moroder",
+        "source": "https://commons.wikimedia.org/wiki/File:Cinque_Torri_Formin_Croda_da_Lago_Nuvolau.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
     },
     {
       "id": "wk179284008",
@@ -4723,7 +5307,15 @@
       "scenic": true,
       "exploreOnly": true,
       "medal": true,
-      "snow": "https://aineva.it/bollettini/"
+      "snow": "https://aineva.it/bollettini/",
+      "photo": {
+        "file": "commons-20662539.webp",
+        "label": "Panoramica dal Monte Paterno",
+        "artist": "Llorenzi",
+        "source": "https://commons.wikimedia.org/wiki/File:Panoramica_dal_Monte_Paterno.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
     },
     {
       "id": "wk191568109",
@@ -4750,7 +5342,15 @@
       "scenic": true,
       "exploreOnly": true,
       "medal": true,
-      "snow": "https://aineva.it/bollettini/"
+      "snow": "https://aineva.it/bollettini/",
+      "photo": {
+        "file": "commons-145382089.webp",
+        "label": "Sassolungo Langkofel Val Gardena Südtirol Alto Adige Italia Italy (2017.09.21)",
+        "artist": "Geir Hval (www.MacWhale.eu)",
+        "source": "https://commons.wikimedia.org/wiki/File:Sassolungo_Langkofel_Val_Gardena_S%C3%BCdtirol_Alto_Adige_Italia_Italy_(2017.09.21).jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk225545088",
@@ -4777,7 +5377,15 @@
       "scenic": true,
       "exploreOnly": true,
       "medal": true,
-      "snow": "https://aineva.it/bollettini/"
+      "snow": "https://aineva.it/bollettini/",
+      "photo": {
+        "file": "commons-76896599.webp",
+        "label": "Croda Negra Falzarego Lagazuoi Forcella Averau",
+        "artist": "Wolfgang Moroder",
+        "source": "https://commons.wikimedia.org/wiki/File:Croda_Negra_Falzarego_Lagazuoi_Forcella_Averau.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
     },
     {
       "id": "wk145288616",
@@ -4804,7 +5412,15 @@
       "scenic": true,
       "exploreOnly": true,
       "medal": true,
-      "snow": "https://aineva.it/bollettini/"
+      "snow": "https://aineva.it/bollettini/",
+      "photo": {
+        "file": "commons-173970352.webp",
+        "label": "Cinque Torri 1",
+        "artist": "kallerna",
+        "source": "https://commons.wikimedia.org/wiki/File:Cinque_Torri_1.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk293292106",
@@ -4830,7 +5446,15 @@
       "description": "Circular a uno de los grandes miradores del Circo de Gredos, con vistas hacia la Laguna Grande y el Almanzor.",
       "scenic": true,
       "exploreOnly": true,
-      "medal": true
+      "medal": true,
+      "photo": {
+        "file": "commons-42111173.webp",
+        "label": "Morezón desde Navasomera",
+        "artist": "Triedros",
+        "source": "https://commons.wikimedia.org/wiki/File:Morez%C3%B3n_desde_Navasomera.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk222665869",
@@ -4856,7 +5480,15 @@
       "description": "Ida y vuelta por la garganta hasta las Cinco Lagunas de Gredos. Caminata larga de unos 25 km.",
       "scenic": true,
       "exploreOnly": true,
-      "medal": true
+      "medal": true,
+      "photo": {
+        "file": "commons-92590169.webp",
+        "label": "Gredos, Cinco Lagunas 1975 02",
+        "artist": "LBM1948",
+        "source": "https://commons.wikimedia.org/wiki/File:Gredos,_Cinco_Lagunas_1975_02.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk7243353",
@@ -4882,7 +5514,15 @@
       "description": "Aproximación al refugio de Urriellu y a la base del Picu Urriellu por el collado de Pandébano. Revisa las condiciones de acceso por carretera.",
       "scenic": true,
       "exploreOnly": true,
-      "medal": true
+      "medal": true,
+      "photo": {
+        "file": "commons-98965144.webp",
+        "label": "J22 915 Naranjo de Bulnes",
+        "artist": "Falk2",
+        "source": "https://commons.wikimedia.org/wiki/File:J22_915_Naranjo_de_Bulnes.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk7232055",
@@ -4908,7 +5548,15 @@
       "description": "Ascensión técnica desde el refugio de Cabrones hacia la cumbre de los Picos de Europa. El track empieza en el refugio y hay que planificar la aproximación por separado.",
       "scenic": true,
       "exploreOnly": true,
-      "medal": true
+      "medal": true,
+      "photo": {
+        "file": "commons-53121037.webp",
+        "label": "Panorámica Torrecerredo-titulos",
+        "artist": "Juan lacruz",
+        "source": "https://commons.wikimedia.org/wiki/File:Panor%C3%A1mica_Torrecerredo-titulos.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk5306140",
@@ -4934,7 +5582,15 @@
       "description": "Ascensión por el entorno de la Canalona a Peña Vieja. Consulta la reseña para organizar el regreso del track lineal.",
       "scenic": true,
       "exploreOnly": true,
-      "medal": true
+      "medal": true,
+      "photo": {
+        "file": "commons-114349013.webp",
+        "label": "Torre de Cerredo in the middle from Peña Vieja Summit",
+        "artist": "Martin Stiburek",
+        "source": "https://commons.wikimedia.org/wiki/File:Torre_de_Cerredo_in_the_middle_from_Pe%C3%B1a_Vieja_Summit.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk281681288",
@@ -4960,7 +5616,15 @@
       "description": "Ascensión larga desde Trevélez por la cuenca de Siete Lagunas. Más de 1.900 m de subida y terreno de alta montaña.",
       "scenic": true,
       "exploreOnly": true,
-      "medal": true
+      "medal": true,
+      "photo": {
+        "file": "commons-172063264.webp",
+        "label": "Waterfall draining the Laguna Hondera - Sierra Nevada - Spain",
+        "artist": "Bouke ten Cate",
+        "source": "https://commons.wikimedia.org/wiki/File:Waterfall_draining_the_Laguna_Hondera_-_Sierra_Nevada_-_Spain.jpg",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      }
     },
     {
       "id": "wk290698524",
@@ -4986,7 +5650,15 @@
       "description": "Ida y vuelta desde Hoya de la Mora hasta uno de los grandes tresmiles de Sierra Nevada.",
       "scenic": true,
       "exploreOnly": true,
-      "medal": true
+      "medal": true,
+      "photo": {
+        "file": "commons-34676034.webp",
+        "label": "Refugio Militar Capitan Cobo - Pico Veleta - Sierra Nevada - 2014-08-07",
+        "artist": "Slaunger",
+        "source": "https://commons.wikimedia.org/wiki/File:Refugio_Militar_Capitan_Cobo_-_Pico_Veleta_-_Sierra_Nevada_-_2014-08-07.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
     },
     {
       "id": "wk16734188",
@@ -5010,7 +5682,15 @@
       "gain": 250,
       "difficulty": "Fácil",
       "description": "Circular de bosque por el abedular y la chorrera.",
-      "scenic": true
+      "scenic": true,
+      "photo": {
+        "file": "commons-36797892.webp",
+        "label": "Chorrera de Mojonavalle (Abedular de Canencia)",
+        "artist": "Fernando Lisón Martín",
+        "source": "https://commons.wikimedia.org/wiki/File:Chorrera_de_Mojonavalle_(Abedular_de_Canencia).jpg",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      }
     },
     {
       "id": "wk177828231",
@@ -5034,7 +5714,15 @@
       "gain": 312,
       "difficulty": "Fácil",
       "description": "Circular hacia la Cabeza de la Braña desde el puerto.",
-      "scenic": true
+      "scenic": true,
+      "photo": {
+        "file": "commons-73040092.webp",
+        "label": "M-629 a su paso por el puerto de Canencia (22 de septiembre de 2018) 02",
+        "artist": "Discasto",
+        "source": "https://commons.wikimedia.org/wiki/File:M-629_a_su_paso_por_el_puerto_de_Canencia_(22_de_septiembre_de_2018)_02.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk229459209",
@@ -5058,7 +5746,15 @@
       "gain": 165,
       "difficulty": "Moderada",
       "description": "Circular desde el pueblo por los puentes Canto y Cadenas y el mirador.",
-      "scenic": true
+      "scenic": true,
+      "photo": {
+        "file": "commons-12195546.webp",
+        "label": "Canencia Puente Canto",
+        "artist": "Cruccone",
+        "source": "https://commons.wikimedia.org/wiki/File:Canencia_Puente_Canto.JPG",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+      }
     },
     {
       "id": "wk51486937",
@@ -5082,7 +5778,15 @@
       "gain": 312,
       "difficulty": "Fácil",
       "description": "Circular desde Canencia por los puentes y la chorrera de Rovellanos.",
-      "scenic": true
+      "scenic": true,
+      "photo": {
+        "file": "commons-6893957.webp",
+        "label": "Arroyo de Canencia",
+        "artist": "Dirección General de Turismo. Consejería de Economía e Innovación Tecnológica. Comunidad de Madrid.",
+        "source": "https://commons.wikimedia.org/wiki/File:Arroyo_de_Canencia.jpg",
+        "license": "CC BY 3.0 es",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/es/deed.en"
+      }
     },
     {
       "id": "wk150625948",
@@ -5106,7 +5810,15 @@
       "gain": 181,
       "difficulty": "Fácil",
       "description": "Itinerario circular. Consulta los puntos de paso en el track.",
-      "scenic": true
+      "scenic": true,
+      "photo": {
+        "file": "commons-74303182.webp",
+        "label": "La silla de Felipe II (14683898810)",
+        "artist": "jacilluch",
+        "source": "https://commons.wikimedia.org/wiki/File:La_silla_de_Felipe_II_(14683898810).jpg",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      }
     },
     {
       "id": "wk41421112",
@@ -5130,7 +5842,15 @@
       "gain": 774,
       "difficulty": "Moderada",
       "description": "Itinerario circular. Consulta los puntos de paso en el track.",
-      "scenic": true
+      "scenic": true,
+      "photo": {
+        "file": "commons-66130768.webp",
+        "label": "Monte Abantos desde el Escorial, Madrid, 2018 02",
+        "artist": "Benjamín Núñez González",
+        "source": "https://commons.wikimedia.org/wiki/File:Monte_Abantos_desde_el_Escorial,_Madrid,_2018_02.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk8516759",
@@ -5154,7 +5874,15 @@
       "gain": 580,
       "difficulty": "Moderada",
       "description": "Itinerario circular. Consulta los puntos de paso en el track.",
-      "scenic": true
+      "scenic": true,
+      "photo": {
+        "file": "commons-33957820.webp",
+        "label": "Pico de la Miel - 01",
+        "artist": "Carlos Delgado",
+        "source": "https://commons.wikimedia.org/wiki/File:Pico_de_la_Miel_-_01.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
     },
     {
       "id": "wk25766239",
@@ -5178,7 +5906,15 @@
       "gain": 647,
       "difficulty": "Moderada",
       "description": "Itinerario circular. Consulta los puntos de paso en el track.",
-      "scenic": true
+      "scenic": true,
+      "photo": {
+        "file": "commons-130714067.webp",
+        "label": "Cancho Gordo",
+        "artist": "Wasquewhat",
+        "source": "https://commons.wikimedia.org/wiki/File:Cancho_Gordo.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk190553286",
@@ -5202,7 +5938,15 @@
       "gain": 323,
       "difficulty": "Moderada",
       "description": "Travesía lineal por el río Ermito y El Cardoso. Organiza el regreso.",
-      "scenic": true
+      "scenic": true,
+      "photo": {
+        "file": "commons-70957895.webp",
+        "label": "Otoño en el Hayedo de Montejo (30777813011)",
+        "artist": "Pablo Cabezos from Mostoles, España",
+        "source": "https://commons.wikimedia.org/wiki/File:Oto%C3%B1o_en_el_Hayedo_de_Montejo_(30777813011).jpg",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      }
     },
     {
       "id": "wk18616910",
@@ -5226,7 +5970,15 @@
       "gain": 449,
       "difficulty": "Fácil",
       "description": "Circular por el puerto de El Cardoso y el río Jarama. El acceso al interior del Hayedo de Montejo, si quieres visitarlo, se gestiona aparte.",
-      "scenic": true
+      "scenic": true,
+      "photo": {
+        "file": "commons-74302727.webp",
+        "label": "Hiruela - Madrid (24194805291)",
+        "artist": "jacilluch",
+        "source": "https://commons.wikimedia.org/wiki/File:Hiruela_-_Madrid_(24194805291).jpg",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      }
     },
     {
       "id": "wk24680066",
@@ -5250,7 +6002,15 @@
       "gain": 881,
       "difficulty": "Difícil",
       "description": "Itinerario circular. Consulta los puntos de paso en el track.",
-      "scenic": true
+      "scenic": true,
+      "photo": {
+        "file": "commons-28973610.webp",
+        "label": "Santa María de la Alameda, Madrid",
+        "artist": "Asqueladd",
+        "source": "https://commons.wikimedia.org/wiki/File:Santa_Mar%C3%ADa_de_la_Alameda,_Madrid.JPG",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
     },
     {
       "id": "wk8576415",
@@ -5274,7 +6034,15 @@
       "gain": 462,
       "difficulty": "Fácil",
       "description": "Itinerario circular. Consulta los puntos de paso en el track.",
-      "scenic": true
+      "scenic": true,
+      "photo": {
+        "file": "commons-35906775.webp",
+        "label": "Machotas desde Abantos",
+        "artist": "Rodelar",
+        "source": "https://commons.wikimedia.org/wiki/File:Machotas_desde_Abantos.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk26206200",
@@ -5298,7 +6066,15 @@
       "gain": 204,
       "difficulty": "Fácil",
       "description": "Itinerario circular. Consulta los puntos de paso en el track.",
-      "scenic": true
+      "scenic": true,
+      "photo": {
+        "file": "commons-121635829.webp",
+        "label": "Boca del Asno - Segovia - Spain 2",
+        "artist": "Javier Perez Montes",
+        "source": "https://commons.wikimedia.org/wiki/File:Boca_del_Asno_-_Segovia_-_Spain_2.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk241881321",
@@ -5322,7 +6098,15 @@
       "gain": 240,
       "difficulty": "Moderada",
       "description": "Itinerario circular. Consulta los puntos de paso en el track.",
-      "scenic": true
+      "scenic": true,
+      "photo": {
+        "file": "commons-2512913.webp",
+        "label": "Valle Valsaín 5",
+        "artist": "Txo",
+        "source": "https://commons.wikimedia.org/wiki/File:Valle_Valsa%C3%ADn_5.JPG",
+        "license": "Public domain",
+        "licenseUrl": ""
+      }
     },
     {
       "id": "wk12494432",
@@ -5346,7 +6130,15 @@
       "gain": 867,
       "difficulty": "Moderada",
       "description": "Itinerario de ida y vuelta. Consulta los puntos de paso en el track.",
-      "scenic": true
+      "scenic": true,
+      "photo": {
+        "file": "commons-117858745.webp",
+        "label": "Galayos 1978 02",
+        "artist": "LBM1948",
+        "source": "https://commons.wikimedia.org/wiki/File:Galayos_1978_02.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk11413598",
@@ -5370,7 +6162,15 @@
       "gain": 1144,
       "difficulty": "Difícil",
       "description": "Itinerario circular. Consulta los puntos de paso en el track.",
-      "scenic": true
+      "scenic": true,
+      "photo": {
+        "file": "commons-162635216.webp",
+        "label": "Bohoyo 0",
+        "artist": "Xemenendura",
+        "source": "https://commons.wikimedia.org/wiki/File:Bohoyo_0.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk17540904",
@@ -5394,7 +6194,15 @@
       "gain": 770,
       "difficulty": "Moderada",
       "description": "Itinerario de ida y vuelta. Consulta los puntos de paso en el track.",
-      "scenic": true
+      "scenic": true,
+      "photo": {
+        "file": "commons-80102447.webp",
+        "label": "Laguna de la Nava (Gredos)",
+        "artist": "Pabloceles",
+        "source": "https://commons.wikimedia.org/wiki/File:Laguna_de_la_Nava_(Gredos).jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk19608901",
@@ -5418,7 +6226,15 @@
       "gain": 262,
       "difficulty": "Fácil",
       "description": "Itinerario circular. Consulta los puntos de paso en el track.",
-      "scenic": true
+      "scenic": true,
+      "photo": {
+        "file": "commons-118230346.webp",
+        "label": "Brasão do município de Irati (SC)",
+        "artist": "Prefeitura Municipal de Irati (SC)",
+        "source": "https://commons.wikimedia.org/wiki/File:Bras%C3%A3o_do_munic%C3%ADpio_de_Irati_(SC).png",
+        "license": "Public domain",
+        "licenseUrl": ""
+      }
     },
     {
       "id": "wk40554917",
@@ -5442,7 +6258,15 @@
       "gain": 307,
       "difficulty": "Fácil",
       "description": "Itinerario circular. Consulta los puntos de paso en el track.",
-      "scenic": true
+      "scenic": true,
+      "photo": {
+        "file": "commons-40167543.webp",
+        "label": "Cascada Cubo",
+        "artist": "Mikipons",
+        "source": "https://commons.wikimedia.org/wiki/File:Cascada_Cubo.jpg",
+        "license": "CC BY-SA 3.0 es",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en"
+      }
     },
     {
       "id": "wk281156643",
@@ -5466,7 +6290,15 @@
       "gain": 520,
       "difficulty": "Moderada",
       "description": "Itinerario de ida y vuelta. Consulta los puntos de paso en el track.",
-      "scenic": true
+      "scenic": true,
+      "photo": {
+        "file": "commons-10223313.webp",
+        "label": "CG-5 Km1 Arinsal",
+        "artist": "Occitandu34",
+        "source": "https://commons.wikimedia.org/wiki/File:CG-5_Km1_Arinsal.JPG",
+        "license": "Public domain",
+        "licenseUrl": ""
+      }
     },
     {
       "id": "wk221510969",
@@ -5490,7 +6322,15 @@
       "gain": 252,
       "difficulty": "Fácil",
       "description": "Itinerario circular. Consulta los puntos de paso en el track.",
-      "scenic": true
+      "scenic": true,
+      "photo": {
+        "file": "commons-58094396.webp",
+        "label": "Braña de Mumian,Somiedo, Asturias",
+        "artist": "McBodes",
+        "source": "https://commons.wikimedia.org/wiki/File:Bra%C3%B1a_de_Mumian,Somiedo,_Asturias_-_panoramio.jpg",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+      }
     },
     {
       "id": "wk108290120",
@@ -5514,7 +6354,15 @@
       "gain": 353,
       "difficulty": "Fácil",
       "description": "Itinerario de ida y vuelta. Consulta los puntos de paso en el track.",
-      "scenic": true
+      "scenic": true,
+      "photo": {
+        "file": "commons-83404294.webp",
+        "label": "Valle de Lago (Somiedo, Asturias)",
+        "artist": "Carmenmoran",
+        "source": "https://commons.wikimedia.org/wiki/File:Valle_de_Lago_(Somiedo,_Asturias).jpg",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      }
     },
     {
       "id": "wk232131939",
@@ -5538,7 +6386,15 @@
       "gain": 548,
       "difficulty": "Difícil",
       "description": "Itinerario circular. Consulta los puntos de paso en el track.",
-      "scenic": true
+      "scenic": true,
+      "photo": {
+        "file": "commons-166981346.webp",
+        "label": "Pico Gilbo summit panorama",
+        "artist": "Fedjmike",
+        "source": "https://commons.wikimedia.org/wiki/File:Pico_Gilbo_summit_panorama.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk268726841",
@@ -5562,7 +6418,15 @@
       "gain": 810,
       "difficulty": "Moderada",
       "description": "Itinerario de ida y vuelta. Consulta los puntos de paso en el track.",
-      "scenic": true
+      "scenic": true,
+      "photo": {
+        "file": "commons-38387295.webp",
+        "label": "Liegos.León. (6311909682)",
+        "artist": "Miguel Ángel García. from Ólvega., España",
+        "source": "https://commons.wikimedia.org/wiki/File:Liegos.Le%C3%B3n._(6311909682).jpg",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      }
     },
     {
       "id": "wk58429155",
@@ -5586,7 +6450,15 @@
       "gain": 380,
       "difficulty": "Fácil",
       "description": "Itinerario circular. Consulta los puntos de paso en el track.",
-      "scenic": true
+      "scenic": true,
+      "photo": {
+        "file": "commons-72802925.webp",
+        "label": "Cervera de Pisuerga - 021 (41066436862)",
+        "artist": "Luis Rogelio HM",
+        "source": "https://commons.wikimedia.org/wiki/File:Cervera_de_Pisuerga_-_021_(41066436862).jpg",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      }
     },
     {
       "id": "wk243576151",
@@ -5610,7 +6482,15 @@
       "gain": 517,
       "difficulty": "Moderada",
       "description": "Itinerario circular. Consulta los puntos de paso en el track.",
-      "scenic": true
+      "scenic": true,
+      "photo": {
+        "file": "commons-89240765.webp",
+        "label": "The village of Pampaneira viewed from Plaza Vieja in Capileira (DSCF5824)",
+        "artist": "Trougnouf (Benoit Brummer)",
+        "source": "https://commons.wikimedia.org/wiki/File:The_village_of_Pampaneira_viewed_from_Plaza_Vieja_in_Capileira_(DSCF5824).jpg",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      }
     },
     {
       "id": "wk186648340",
@@ -5634,7 +6514,15 @@
       "gain": 1037,
       "difficulty": "Difícil",
       "description": "Itinerario circular. Consulta los puntos de paso en el track.",
-      "scenic": true
+      "scenic": true,
+      "photo": {
+        "file": "commons-101756796.webp",
+        "label": "Rainbows over Carril de la Cebadilla and Rio Poqueira (DSCF5803)",
+        "artist": "Trougnouf (Benoit Brummer)",
+        "source": "https://commons.wikimedia.org/wiki/File:Rainbows_over_Carril_de_la_Cebadilla_and_Rio_Poqueira_(DSCF5803).jpg",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      }
     },
     {
       "id": "wk246841667",
@@ -5658,7 +6546,15 @@
       "gain": 445,
       "difficulty": "Moderada",
       "description": "Itinerario circular. Consulta los puntos de paso en el track.",
-      "scenic": true
+      "scenic": true,
+      "photo": {
+        "file": "commons-104355064.webp",
+        "label": "Parque Natural de la Sierra de Huétor, en Granada (España)",
+        "artist": "Sonia Mesa Ortega",
+        "source": "https://commons.wikimedia.org/wiki/File:Parque_Natural_de_la_Sierra_de_Hu%C3%A9tor,_en_Granada_(Espa%C3%B1a).jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk35248230",
@@ -5682,7 +6578,15 @@
       "gain": 320,
       "difficulty": "Fácil",
       "description": "Itinerario circular. Consulta los puntos de paso en el track.",
-      "scenic": true
+      "scenic": true,
+      "photo": {
+        "file": "commons-105056816.webp",
+        "label": "Arboretum de la Alfaguara (Sierra de Huétor, Granada)",
+        "artist": "José Antonio Huertas",
+        "source": "https://commons.wikimedia.org/wiki/File:Arboretum_de_la_Alfaguara_(Sierra_de_Hu%C3%A9tor,_Granada).jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk21813357",
@@ -5706,7 +6610,15 @@
       "gain": 683,
       "difficulty": "Moderada",
       "description": "Itinerario de ida y vuelta. Consulta los puntos de paso en el track.",
-      "scenic": true
+      "scenic": true,
+      "photo": {
+        "file": "commons-112035993.webp",
+        "label": "Frigiliana v létě",
+        "artist": "Jaroslav Polacek",
+        "source": "https://commons.wikimedia.org/wiki/File:Frigiliana_v_l%C3%A9t%C4%9B.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk251851767",
@@ -5730,7 +6642,15 @@
       "gain": 473,
       "difficulty": "Moderada",
       "description": "Itinerario circular. Consulta los puntos de paso en el track.",
-      "scenic": true
+      "scenic": true,
+      "photo": {
+        "file": "commons-69118170.webp",
+        "label": "Río Higuerón",
+        "artist": "Millars",
+        "source": "https://commons.wikimedia.org/wiki/File:R%C3%ADo_Higuer%C3%B3n.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk234518832",
@@ -5754,7 +6674,15 @@
       "gain": 841,
       "difficulty": "Moderada",
       "description": "Itinerario de ida y vuelta. Consulta los puntos de paso en el track.",
-      "scenic": true
+      "scenic": true,
+      "photo": {
+        "file": "commons-42675026.webp",
+        "label": "Pico Ocejón (desde la cara de Valverde)",
+        "artist": "José Ibañez from Madrid, España",
+        "source": "https://commons.wikimedia.org/wiki/File:Pico_Ocej%C3%B3n_(desde_la_cara_de_Valverde).jpg",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      }
     },
     {
       "id": "wk218304473",
@@ -5778,7 +6706,15 @@
       "gain": 36,
       "difficulty": "Fácil",
       "description": "Itinerario circular. Consulta los puntos de paso en el track.",
-      "scenic": true
+      "scenic": true,
+      "photo": {
+        "file": "commons-48534944.webp",
+        "label": "Ciudad Encantada - Martillo",
+        "artist": "Rafa Esteve",
+        "source": "https://commons.wikimedia.org/wiki/File:Ciudad_Encantada_-_Martillo.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk9055845",
@@ -5802,7 +6738,15 @@
       "gain": 138,
       "difficulty": "Moderada",
       "description": "Itinerario circular. Consulta los puntos de paso en el track.",
-      "scenic": true
+      "scenic": true,
+      "photo": {
+        "file": "commons-188463418.webp",
+        "label": "Uña (Cuenca) (70319)",
+        "artist": "Ibai1984",
+        "source": "https://commons.wikimedia.org/wiki/File:U%C3%B1a_(Cuenca)_(70319).jpg",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      }
     },
     {
       "id": "wk60383456",
@@ -5826,7 +6770,15 @@
       "gain": 764,
       "difficulty": "Moderada",
       "description": "Itinerario circular. Consulta los puntos de paso en el track.",
-      "scenic": true
+      "scenic": true,
+      "photo": {
+        "file": "commons-110647604.webp",
+        "label": "201004-10269 - Senda del Camino de la Nevera de Castro a Alfondeguilla por el barranco del Horcajo-L'Horteta",
+        "artist": "Jrpuig",
+        "source": "https://commons.wikimedia.org/wiki/File:201004-10269_-_Senda_del_Camino_de_la_Nevera_de_Castro_a_Alfondeguilla_por_el_barranco_del_Horcajo-L%27Horteta.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk182629233",
@@ -5850,7 +6802,15 @@
       "gain": 345,
       "difficulty": "Moderada",
       "description": "Itinerario circular. Consulta los puntos de paso en el track.",
-      "scenic": true
+      "scenic": true,
+      "photo": {
+        "file": "commons-62755082.webp",
+        "label": "Peralejos de las Truchas, Guadalajara, España, 2017-05-22, DD 49",
+        "artist": "Diego Delso",
+        "source": "https://commons.wikimedia.org/wiki/File:Peralejos_de_las_Truchas,_Guadalajara,_Espa%C3%B1a,_2017-05-22,_DD_49.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk193604031",
@@ -5875,7 +6835,15 @@
       "difficulty": "Fácil",
       "description": "Itinerario de ida y vuelta. Consulta los puntos de paso en el track.",
       "scenic": true,
-      "snow": "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche"
+      "snow": "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche",
+      "photo": {
+        "file": "commons-68767946.webp",
+        "label": "Refuge de Péclet Polset (2474 m) (3)",
+        "artist": "Ibex73",
+        "source": "https://commons.wikimedia.org/wiki/File:Refuge_de_P%C3%A9clet_Polset_(2474_m)_(3).jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk222069990",
@@ -5900,7 +6868,15 @@
       "difficulty": "Difícil",
       "description": "Itinerario lineal. Planifica el regreso. Consulta los puntos de paso en el track.",
       "scenic": true,
-      "snow": "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche"
+      "snow": "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche",
+      "photo": {
+        "file": "commons-122083624.webp",
+        "label": "Ruisseau de la Vanoise direction Col de la Vanoise (août 2022)",
+        "artist": "Florian Pépellin",
+        "source": "https://commons.wikimedia.org/wiki/File:Ruisseau_de_la_Vanoise_direction_Col_de_la_Vanoise_(ao%C3%BBt_2022).JPG",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk53837471",
@@ -5925,7 +6901,15 @@
       "difficulty": "Difícil",
       "description": "Itinerario de ida y vuelta. Consulta los puntos de paso en el track.",
       "scenic": true,
-      "snow": "https://aineva.it/bollettini/"
+      "snow": "https://aineva.it/bollettini/",
+      "photo": {
+        "file": "commons-84737870.webp",
+        "label": "Lago Fiorenza Crissolo 1",
+        "artist": "Toma15996",
+        "source": "https://commons.wikimedia.org/wiki/File:Lago_Fiorenza_Crissolo_1.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk289214919",
@@ -5950,7 +6934,15 @@
       "difficulty": "Muy difícil",
       "description": "Itinerario circular. Consulta los puntos de paso en el track.",
       "scenic": true,
-      "snow": "https://aineva.it/bollettini/"
+      "snow": "https://aineva.it/bollettini/",
+      "photo": {
+        "file": "commons-70356970.webp",
+        "label": "Tripudio di tarassaco a Pian della Regina",
+        "artist": "Elena cischino",
+        "source": "https://commons.wikimedia.org/wiki/File:Tripudio_di_tarassaco_a_Pian_della_Regina.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk140102859",
@@ -5975,7 +6967,15 @@
       "difficulty": "Moderada",
       "description": "Itinerario lineal. Planifica el regreso. Consulta los puntos de paso en el track.",
       "scenic": true,
-      "snow": "https://aineva.it/bollettini/"
+      "snow": "https://aineva.it/bollettini/",
+      "photo": {
+        "file": "commons-63331738.webp",
+        "label": "Cappella di San Maurizio - Passo Gardena - 02",
+        "artist": "H. Zell",
+        "source": "https://commons.wikimedia.org/wiki/File:Cappella_di_San_Maurizio_-_Passo_Gardena_-_02.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
     },
     {
       "id": "wk76224563",
@@ -6000,7 +7000,15 @@
       "difficulty": "Fácil",
       "description": "Itinerario de ida y vuelta. Consulta los puntos de paso en el track.",
       "scenic": true,
-      "snow": "https://aineva.it/bollettini/"
+      "snow": "https://aineva.it/bollettini/",
+      "photo": {
+        "file": "commons-76780684.webp",
+        "label": "Piza Scotoni Piza Fanes de Medo Val Badia",
+        "artist": "Wolfgang Moroder",
+        "source": "https://commons.wikimedia.org/wiki/File:Piza_Scotoni_Piza_Fanes_de_Medo_Val_Badia.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
     },
     {
       "id": "wk244348664",
@@ -6025,7 +7033,15 @@
       "difficulty": "Difícil",
       "description": "Itinerario circular. Consulta los puntos de paso en el track.",
       "scenic": true,
-      "snow": "https://aineva.it/bollettini/"
+      "snow": "https://aineva.it/bollettini/",
+      "photo": {
+        "file": "commons-51678921.webp",
+        "label": "Fedaia Lake - Canazei, Trento, Italy - August13, 2013 03",
+        "artist": "Giorgio Galeotti",
+        "source": "https://commons.wikimedia.org/wiki/File:Fedaia_Lake_-_Canazei,_Trento,_Italy_-_August13,_2013_03.jpg",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      }
     },
     {
       "id": "wk111409271",
@@ -6050,7 +7066,15 @@
       "difficulty": "Moderada",
       "description": "Itinerario de ida y vuelta. Consulta los puntos de paso en el track.",
       "scenic": true,
-      "snow": "https://aineva.it/bollettini/"
+      "snow": "https://aineva.it/bollettini/",
+      "photo": {
+        "file": "commons-53992514.webp",
+        "label": "Rifugio Contrin",
+        "artist": "Maurizio Ceol",
+        "source": "https://commons.wikimedia.org/wiki/File:Rifugio_Contrin_-_panoramio.jpg",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+      }
     },
     {
       "id": "wk248555902",
@@ -6073,7 +7097,15 @@
       "km": 2.57,
       "gain": 99,
       "difficulty": "Fácil",
-      "description": "Itinerario circular. Consulta los puntos de paso en el track."
+      "description": "Itinerario circular. Consulta los puntos de paso en el track.",
+      "photo": {
+        "file": "commons-116021978.webp",
+        "label": "Escorial, Silla Felipe II, 2012 (08)",
+        "artist": "Draceane",
+        "source": "https://commons.wikimedia.org/wiki/File:Escorial,_Silla_Felipe_II,_2012_(08).jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk229847363",
@@ -6096,7 +7128,15 @@
       "km": 5.75,
       "gain": 140,
       "difficulty": "Fácil",
-      "description": "Itinerario circular. Consulta los puntos de paso en el track."
+      "description": "Itinerario circular. Consulta los puntos de paso en el track.",
+      "photo": {
+        "file": "commons-167992267.webp",
+        "label": "Estación de Camorritos en obras",
+        "artist": "Arturo Francisco Barbero",
+        "source": "https://commons.wikimedia.org/wiki/File:Estaci%C3%B3n_de_Camorritos_en_obras.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk3916167",
@@ -6119,7 +7159,15 @@
       "km": 3.49,
       "gain": 210,
       "difficulty": "Fácil",
-      "description": "Consulta el trazado publicado y la información del parque antes de salir."
+      "description": "Consulta el trazado publicado y la información del parque antes de salir.",
+      "photo": {
+        "file": "commons-144687660.webp",
+        "label": "Laguna Grande de Peñalara 01",
+        "artist": "Rodelar",
+        "source": "https://commons.wikimedia.org/wiki/File:Laguna_Grande_de_Pe%C3%B1alara_01.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk4761363",
@@ -6142,7 +7190,15 @@
       "km": 6.75,
       "gain": 279,
       "difficulty": "Fácil",
-      "description": "Itinerario circular. Consulta los puntos de paso en el track."
+      "description": "Itinerario circular. Consulta los puntos de paso en el track.",
+      "photo": {
+        "file": "commons-144687661.webp",
+        "label": "Laguna Chica de Peñalara",
+        "artist": "Rodelar",
+        "source": "https://commons.wikimedia.org/wiki/File:Laguna_Chica_de_Pe%C3%B1alara.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk13398450",
@@ -6165,7 +7221,15 @@
       "km": 7.41,
       "gain": 309,
       "difficulty": "Fácil",
-      "description": "Itinerario circular. Consulta los puntos de paso en el track."
+      "description": "Itinerario circular. Consulta los puntos de paso en el track.",
+      "photo": {
+        "file": "commons-144688086.webp",
+        "label": "Refugio Zabala 01",
+        "artist": "Rodelar",
+        "source": "https://commons.wikimedia.org/wiki/File:Refugio_Zabala_01.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk268295477",
@@ -6188,7 +7252,15 @@
       "km": 4.17,
       "gain": 75,
       "difficulty": "Fácil",
-      "description": "Itinerario de ida y vuelta. Consulta los puntos de paso en el track."
+      "description": "Itinerario de ida y vuelta. Consulta los puntos de paso en el track.",
+      "photo": {
+        "file": "commons-38346462.webp",
+        "label": "El Yelmo, La Pedriza",
+        "artist": "Nicolas Vigier from Paris, France",
+        "source": "https://commons.wikimedia.org/wiki/File:El_Yelmo,_La_Pedriza.jpg",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      }
     },
     {
       "id": "wk5010729",
@@ -6211,7 +7283,15 @@
       "km": 6.73,
       "gain": 305,
       "difficulty": "Fácil",
-      "description": "Itinerario circular. Consulta los puntos de paso en el track."
+      "description": "Itinerario circular. Consulta los puntos de paso en el track.",
+      "photo": {
+        "file": "commons-59437271.webp",
+        "label": "Curso alto del Manzanares Charca Verde en la Pedriza",
+        "artist": "SGGREDIAGA",
+        "source": "https://commons.wikimedia.org/wiki/File:Curso_alto_del_Manzanares_Charca_Verde_en_la_Pedriza.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk13557871",
@@ -6234,7 +7314,15 @@
       "km": 8.2,
       "gain": 461,
       "difficulty": "Moderada",
-      "description": "Itinerario circular. Consulta los puntos de paso en el track."
+      "description": "Itinerario circular. Consulta los puntos de paso en el track.",
+      "photo": {
+        "file": "commons-40442261.webp",
+        "label": "Embalse de Santillana y La Pedriza - 01",
+        "artist": "Carlos Delgado",
+        "source": "https://commons.wikimedia.org/wiki/File:Embalse_de_Santillana_y_La_Pedriza_-_01.jpg",
+        "license": "CC BY-SA 3.0 es",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en"
+      }
     },
     {
       "id": "wk269289250",
@@ -6257,7 +7345,15 @@
       "km": 4.72,
       "gain": 31,
       "difficulty": "Fácil",
-      "description": "Itinerario circular. Consulta los puntos de paso en el track."
+      "description": "Itinerario circular. Consulta los puntos de paso en el track.",
+      "photo": {
+        "file": "commons-47319902.webp",
+        "label": "Puente del Perdón. Rascafría-M (4)",
+        "artist": "LOBO QUIRCE",
+        "source": "https://commons.wikimedia.org/wiki/File:Puente_del_Perd%C3%B3n._Rascafr%C3%ADa-M_(4).JPG",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk86593145",
@@ -6280,7 +7376,15 @@
       "km": 5.76,
       "gain": 28,
       "difficulty": "Fácil",
-      "description": "Itinerario circular. Consulta los puntos de paso en el track."
+      "description": "Itinerario circular. Consulta los puntos de paso en el track.",
+      "photo": {
+        "file": "commons-116625781.webp",
+        "label": "Altes Rohr bei Rascafría II",
+        "artist": "GerritR",
+        "source": "https://commons.wikimedia.org/wiki/File:Altes_Rohr_bei_Rascafr%C3%ADa_II.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk191655575",
@@ -6303,7 +7407,15 @@
       "km": 8.97,
       "gain": 48,
       "difficulty": "Fácil",
-      "description": "Itinerario circular. Consulta los puntos de paso en el track."
+      "description": "Itinerario circular. Consulta los puntos de paso en el track.",
+      "photo": {
+        "file": "commons-42849081.webp",
+        "label": "Monasterio de Santa María de El Paular - 01",
+        "artist": "Carlos Delgado",
+        "source": "https://commons.wikimedia.org/wiki/File:Monasterio_de_Santa_Mar%C3%ADa_de_El_Paular_-_01.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk198981758",
@@ -6326,7 +7438,15 @@
       "km": 4.53,
       "gain": 156,
       "difficulty": "Fácil",
-      "description": "Itinerario circular. Consulta los puntos de paso en el track."
+      "description": "Itinerario circular. Consulta los puntos de paso en el track.",
+      "photo": {
+        "file": "commons-21934450.webp",
+        "label": "La Cabrera. Convento de San Antonio",
+        "artist": "Paconi",
+        "source": "https://commons.wikimedia.org/wiki/File:La_Cabrera._Convento_de_San_Antonio.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
     },
     {
       "id": "wk229569844",
@@ -6349,7 +7469,15 @@
       "km": 8.46,
       "gain": 146,
       "difficulty": "Moderada",
-      "description": "Itinerario circular. Consulta los puntos de paso en el track."
+      "description": "Itinerario circular. Consulta los puntos de paso en el track.",
+      "photo": {
+        "file": "commons-10390653.webp",
+        "label": "Vista de Valdemanco",
+        "artist": "Dirección General de Turismo. Consejería de Economía e Innovación Tecnológica. Comunidad de Madrid",
+        "source": "https://commons.wikimedia.org/wiki/File:Vista_de_Valdemanco.jpg",
+        "license": "CC BY 3.0 es",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/es/deed.en"
+      }
     },
     {
       "id": "wk154172823",
@@ -6372,7 +7500,15 @@
       "km": 8.73,
       "gain": 294,
       "difficulty": "Fácil",
-      "description": "Itinerario circular. Consulta los puntos de paso en el track."
+      "description": "Itinerario circular. Consulta los puntos de paso en el track.",
+      "photo": {
+        "file": "commons-59843992.webp",
+        "label": "La Cabrera (Madrid).",
+        "artist": "velomartinez",
+        "source": "https://commons.wikimedia.org/wiki/File:La_Cabrera_(Madrid)._-_panoramio.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
     },
     {
       "id": "wk289138470",
@@ -6395,7 +7531,15 @@
       "km": 3.08,
       "gain": 117,
       "difficulty": "Fácil",
-      "description": "Itinerario circular. Consulta los puntos de paso en el track."
+      "description": "Itinerario circular. Consulta los puntos de paso en el track.",
+      "photo": {
+        "file": "commons-204232352.webp",
+        "label": "Panorámica de La Hiruela (Madrid)",
+        "artist": "Anitxu",
+        "source": "https://commons.wikimedia.org/wiki/File:Panor%C3%A1mica_de_La_Hiruela_(Madrid).jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk194097134",
@@ -6418,7 +7562,15 @@
       "km": 5.85,
       "gain": 100,
       "difficulty": "Fácil",
-      "description": "Itinerario circular. Consulta los puntos de paso en el track."
+      "description": "Itinerario circular. Consulta los puntos de paso en el track.",
+      "photo": {
+        "file": "commons-49112307.webp",
+        "label": "Hayedo de Montejo comienzos de otoño",
+        "artist": "Dapatxi",
+        "source": "https://commons.wikimedia.org/wiki/File:Hayedo_de_Montejo_comienzos_de_oto%C3%B1o.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk97589364",
@@ -6441,7 +7593,15 @@
       "km": 9.4,
       "gain": 244,
       "difficulty": "Moderada",
-      "description": "Itinerario circular. Consulta los puntos de paso en el track."
+      "description": "Itinerario circular. Consulta los puntos de paso en el track.",
+      "photo": {
+        "file": "commons-59591333.webp",
+        "label": "La Hiruela, Madrid, España, 2017 09",
+        "artist": "Benjamín Núñez González",
+        "source": "https://commons.wikimedia.org/wiki/File:La_Hiruela,_Madrid,_Espa%C3%B1a,_2017_09.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk91834098",
@@ -6464,7 +7624,15 @@
       "km": 2.32,
       "gain": 88,
       "difficulty": "Fácil",
-      "description": "Itinerario circular. Consulta los puntos de paso en el track."
+      "description": "Itinerario circular. Consulta los puntos de paso en el track.",
+      "photo": {
+        "file": "commons-6875576.webp",
+        "label": "Iglesia en Zarzalejo",
+        "artist": "Dirección General de Turismo. Consejería de Economía e Innovación Tecnológica. Comunidad de Madrid.",
+        "source": "https://commons.wikimedia.org/wiki/File:Iglesia_en_Zarzalejo.jpg",
+        "license": "CC BY 3.0 es",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/es/deed.en"
+      }
     },
     {
       "id": "wk15603204",
@@ -6487,7 +7655,15 @@
       "km": 5.42,
       "gain": 82,
       "difficulty": "Fácil",
-      "description": "Itinerario circular. Consulta los puntos de paso en el track."
+      "description": "Itinerario circular. Consulta los puntos de paso en el track.",
+      "photo": {
+        "file": "commons-7435029.webp",
+        "label": "Iglesia en Fresnedillas de la Oliva",
+        "artist": "Dirección General de Turismo. Consejería de Economía e Innovación Tecnológica. Comunidad de Madrid",
+        "source": "https://commons.wikimedia.org/wiki/File:Iglesia_en_Fresnedillas_de_la_Oliva.jpg",
+        "license": "CC BY 3.0 es",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/es/deed.en"
+      }
     },
     {
       "id": "wk34591949",
@@ -6510,7 +7686,15 @@
       "km": 6.2,
       "gain": 70,
       "difficulty": "Fácil",
-      "description": "Itinerario circular. Consulta los puntos de paso en el track."
+      "description": "Itinerario circular. Consulta los puntos de paso en el track.",
+      "photo": {
+        "file": "commons-173455428.webp",
+        "label": "Pesquerías Reales",
+        "artist": "Arturo Francisco Barbero",
+        "source": "https://commons.wikimedia.org/wiki/File:Pesquer%C3%ADas_Reales.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk94888103",
@@ -6533,7 +7717,15 @@
       "km": 8.96,
       "gain": 84,
       "difficulty": "Fácil",
-      "description": "Itinerario circular. Consulta los puntos de paso en el track."
+      "description": "Itinerario circular. Consulta los puntos de paso en el track.",
+      "photo": {
+        "file": "commons-51293590.webp",
+        "label": "Embalse del Pontón Alto, Segovia (8598358291)",
+        "artist": "Armandoreques from Barcelona, España",
+        "source": "https://commons.wikimedia.org/wiki/File:Embalse_del_Pont%C3%B3n_Alto,_Segovia_(8598358291).jpg",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      }
     },
     {
       "id": "wk14276413",
@@ -6556,7 +7748,15 @@
       "km": 7.8,
       "gain": 170,
       "difficulty": "Fácil",
-      "description": "Itinerario de ida y vuelta. Consulta los puntos de paso en el track."
+      "description": "Itinerario de ida y vuelta. Consulta los puntos de paso en el track.",
+      "photo": {
+        "file": "commons-136272718.webp",
+        "label": "Garganta de Valdeascas..",
+        "artist": "Xemenendura",
+        "source": "https://commons.wikimedia.org/wiki/File:Garganta_de_Valdeascas...jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk175570136",
@@ -6579,7 +7779,15 @@
       "km": 6.96,
       "gain": 62,
       "difficulty": "Fácil",
-      "description": "Itinerario circular. Consulta los puntos de paso en el track."
+      "description": "Itinerario circular. Consulta los puntos de paso en el track.",
+      "photo": {
+        "file": "commons-40158067.webp",
+        "label": "Riocuevas, Arenas de San Pedro.",
+        "artist": "Webposible",
+        "source": "https://commons.wikimedia.org/wiki/File:Riocuevas,_Arenas_de_San_Pedro..jpg",
+        "license": "CC BY-SA 3.0 es",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en"
+      }
     },
     {
       "id": "wk42642339",
@@ -6602,7 +7810,15 @@
       "km": 7.48,
       "gain": 267,
       "difficulty": "Fácil",
-      "description": "Itinerario circular. Consulta los puntos de paso en el track."
+      "description": "Itinerario circular. Consulta los puntos de paso en el track.",
+      "photo": {
+        "file": "commons-108825872.webp",
+        "label": "Puente Romano, Arenas de San Pedro",
+        "artist": "Jl FilpoC",
+        "source": "https://commons.wikimedia.org/wiki/File:Puente_Romano,_Arenas_de_San_Pedro.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk175415913",
@@ -6625,7 +7841,15 @@
       "km": 4.43,
       "gain": 158,
       "difficulty": "Fácil",
-      "description": "Itinerario circular. Consulta los puntos de paso en el track."
+      "description": "Itinerario circular. Consulta los puntos de paso en el track.",
+      "photo": {
+        "file": "commons-72282159.webp",
+        "label": "Nava del Barco",
+        "artist": "Xemenendura",
+        "source": "https://commons.wikimedia.org/wiki/File:Nava_del_Barco.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
     },
     {
       "id": "wk91719328",
@@ -6648,7 +7872,15 @@
       "km": 5.34,
       "gain": 50,
       "difficulty": "Fácil",
-      "description": "Itinerario lineal. Planifica el regreso. Consulta los puntos de paso en el track."
+      "description": "Itinerario lineal. Planifica el regreso. Consulta los puntos de paso en el track.",
+      "photo": {
+        "file": "commons-2956971.webp",
+        "label": "Vista barco de avila",
+        "artist": "Jgomezcarroza",
+        "source": "https://commons.wikimedia.org/wiki/File:Vista_barco_de_avila.jpg",
+        "license": "Public domain",
+        "licenseUrl": ""
+      }
     },
     {
       "id": "wk33619034",
@@ -6671,7 +7903,15 @@
       "km": 8.77,
       "gain": 263,
       "difficulty": "Fácil",
-      "description": "Itinerario de ida y vuelta. Consulta los puntos de paso en el track."
+      "description": "Itinerario de ida y vuelta. Consulta los puntos de paso en el track.",
+      "photo": {
+        "file": "commons-73626041.webp",
+        "label": "Nava del Barco 32",
+        "artist": "Xemenendura",
+        "source": "https://commons.wikimedia.org/wiki/File:Nava_del_Barco_32.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk65618906",
@@ -6694,7 +7934,15 @@
       "km": 3.36,
       "gain": 70,
       "difficulty": "Fácil",
-      "description": "Itinerario circular. Consulta los puntos de paso en el track."
+      "description": "Itinerario circular. Consulta los puntos de paso en el track.",
+      "photo": {
+        "file": "commons-129141186.webp",
+        "label": "Irati filma Azkarate Urkijo Sagardoy",
+        "artist": "Berria",
+        "source": "https://commons.wikimedia.org/wiki/File:Irati_filma_Azkarate_Urkijo_Sagardoy.png",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk223375090",
@@ -6717,7 +7965,15 @@
       "km": 2.94,
       "gain": 134,
       "difficulty": "Fácil",
-      "description": "Consulta el horario y las condiciones de apertura de las pasarelas."
+      "description": "Consulta el horario y las condiciones de apertura de las pasarelas.",
+      "photo": {
+        "file": "commons-155544916.webp",
+        "label": "Views of Panticosa",
+        "artist": "Kent Wang",
+        "source": "https://commons.wikimedia.org/wiki/File:Views_of_Panticosa.jpg",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      }
     },
     {
       "id": "wk185636222",
@@ -6740,7 +7996,15 @@
       "km": 8.19,
       "gain": 393,
       "difficulty": "Fácil",
-      "description": "Ida y vuelta al lago desde el aparcamiento de Prat de Pierró."
+      "description": "Ida y vuelta al lago desde el aparcamiento de Prat de Pierró.",
+      "photo": {
+        "file": "commons-93382440.webp",
+        "label": "Estany de Ratera, Aigüestortes i Estany de Sant Maurici National Park",
+        "artist": "Pimlico27",
+        "source": "https://commons.wikimedia.org/wiki/File:Estany_de_Ratera,_Aig%C3%BCestortes_i_Estany_de_Sant_Maurici_National_Park.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk19029451",
@@ -6763,7 +8027,15 @@
       "km": 10.55,
       "gain": 396,
       "difficulty": "Fácil",
-      "description": "Itinerario por tres pueblos del valle. Consulta en la ficha el punto de inicio y el regreso."
+      "description": "Itinerario por tres pueblos del valle. Consulta en la ficha el punto de inicio y el regreso.",
+      "photo": {
+        "file": "commons-7521438.webp",
+        "label": "Vall de Boí. Durro 2",
+        "artist": "Gustau Erill i Pinyot",
+        "source": "https://commons.wikimedia.org/wiki/File:Vall_de_Bo%C3%AD._Durro_2.JPG",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
     },
     {
       "id": "wk18618513",
@@ -6786,7 +8058,15 @@
       "km": 7.25,
       "gain": 269,
       "difficulty": "Fácil",
-      "description": "El track empieza en el refugio Ernest Mallafré. Planifica el acceso por separado."
+      "description": "El track empieza en el refugio Ernest Mallafré. Planifica el acceso por separado.",
+      "photo": {
+        "file": "commons-88902996.webp",
+        "label": "Estany de les Obagues de Ratera, a la Vall de Ratera",
+        "artist": "Contraix",
+        "source": "https://commons.wikimedia.org/wiki/File:Estany_de_les_Obagues_de_Ratera,_a_la_Vall_de_Ratera.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk40963033",
@@ -6810,7 +8090,15 @@
       "gain": 388,
       "difficulty": "Fácil",
       "description": "Itinerario de ida y vuelta. Consulta los puntos de paso en el track.",
-      "snow": "https://meteofrance.com/meteo-montagne/pyrenees"
+      "snow": "https://meteofrance.com/meteo-montagne/pyrenees",
+      "photo": {
+        "file": "commons-94113550.webp",
+        "label": "Grande Cascade de Gavarnie",
+        "artist": "Carlespina",
+        "source": "https://commons.wikimedia.org/wiki/File:Grande_Cascade_de_Gavarnie.jpg",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      }
     },
     {
       "id": "wk168161799",
@@ -6834,7 +8122,15 @@
       "gain": 338,
       "difficulty": "Fácil",
       "description": "Itinerario circular. Consulta los puntos de paso en el track.",
-      "snow": "https://meteofrance.com/meteo-montagne/pyrenees"
+      "snow": "https://meteofrance.com/meteo-montagne/pyrenees",
+      "photo": {
+        "file": "commons-121792666.webp",
+        "label": "Gavarnie 65- beginning climb Plateau de Bellevue- JVGBR (1)",
+        "artist": "Anthospace",
+        "source": "https://commons.wikimedia.org/wiki/File:Gavarnie_65-_beginning_climb_Plateau_de_Bellevue-_JVGBR_(1).jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk151469547",
@@ -6858,7 +8154,15 @@
       "gain": 444,
       "difficulty": "Fácil",
       "description": "Itinerario circular. Consulta los puntos de paso en el track.",
-      "snow": "https://meteofrance.com/meteo-montagne/pyrenees"
+      "snow": "https://meteofrance.com/meteo-montagne/pyrenees",
+      "photo": {
+        "file": "commons-16484977.webp",
+        "label": "65 - Luz saint Sauveur Château Sainte Marie",
+        "artist": "Thierry de Villepin",
+        "source": "https://commons.wikimedia.org/wiki/File:65_-_Luz_saint_Sauveur_Ch%C3%A2teau_Sainte_Marie.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
     },
     {
       "id": "wk184418397",
@@ -6881,7 +8185,15 @@
       "km": 7.62,
       "gain": 269,
       "difficulty": "Moderada",
-      "description": "Itinerario circular. Consulta los puntos de paso en el track."
+      "description": "Itinerario circular. Consulta los puntos de paso en el track.",
+      "photo": {
+        "file": "commons-28156845.webp",
+        "label": "Ordino. Andorra 24",
+        "artist": "Luis Miguel Bugallo Sánchez (Lmbuga)",
+        "source": "https://commons.wikimedia.org/wiki/File:Ordino._Andorra_24.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
     },
     {
       "id": "wk82277304",
@@ -6904,7 +8216,15 @@
       "km": 3.43,
       "gain": 116,
       "difficulty": "Fácil",
-      "description": "Itinerario circular. Consulta los puntos de paso en el track."
+      "description": "Itinerario circular. Consulta los puntos de paso en el track.",
+      "photo": {
+        "file": "commons-46668035.webp",
+        "label": "Lago Ercina 2015",
+        "artist": "Himarerme",
+        "source": "https://commons.wikimedia.org/wiki/File:Lago_Ercina_2015.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk19977648",
@@ -6927,7 +8247,15 @@
       "km": 7,
       "gain": 204,
       "difficulty": "Fácil",
-      "description": "Itinerario circular. Consulta los puntos de paso en el track."
+      "description": "Itinerario circular. Consulta los puntos de paso en el track.",
+      "photo": {
+        "file": "commons-16221018.webp",
+        "label": "Enol",
+        "artist": "Rodelar",
+        "source": "https://commons.wikimedia.org/wiki/File:Enol.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
     },
     {
       "id": "wk46887898",
@@ -6950,7 +8278,15 @@
       "km": 6.74,
       "gain": 284,
       "difficulty": "Fácil",
-      "description": "Itinerario de ida y vuelta. Consulta los puntos de paso en el track."
+      "description": "Itinerario de ida y vuelta. Consulta los puntos de paso en el track.",
+      "photo": {
+        "file": "commons-79331748.webp",
+        "label": "Braña de Sousas. Detalle",
+        "artist": "Juanbitas",
+        "source": "https://commons.wikimedia.org/wiki/File:Bra%C3%B1a_de_Sousas._Detalle.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk112048115",
@@ -6973,7 +8309,15 @@
       "km": 3.42,
       "gain": 90,
       "difficulty": "Fácil",
-      "description": "Itinerario lineal. Planifica el regreso. Consulta los puntos de paso en el track."
+      "description": "Itinerario lineal. Planifica el regreso. Consulta los puntos de paso en el track.",
+      "photo": {
+        "file": "commons-151328510.webp",
+        "label": "Riaño 13",
+        "artist": "Simon Burchell",
+        "source": "https://commons.wikimedia.org/wiki/File:Ria%C3%B1o_13.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk82657198",
@@ -6996,7 +8340,15 @@
       "km": 6.25,
       "gain": 259,
       "difficulty": "Fácil",
-      "description": "Itinerario circular. Consulta los puntos de paso en el track."
+      "description": "Itinerario circular. Consulta los puntos de paso en el track.",
+      "photo": {
+        "file": "commons-94562500.webp",
+        "label": "Iglesia de Carande",
+        "artist": "Todonegro",
+        "source": "https://commons.wikimedia.org/wiki/File:Iglesia_de_Carande.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk220572732",
@@ -7019,7 +8371,15 @@
       "km": 7.19,
       "gain": 258,
       "difficulty": "Fácil",
-      "description": "Itinerario circular. Consulta los puntos de paso en el track."
+      "description": "Itinerario circular. Consulta los puntos de paso en el track.",
+      "photo": {
+        "file": "commons-4661846.webp",
+        "label": "Lario-Leon",
+        "artist": "Grillandaras",
+        "source": "https://commons.wikimedia.org/wiki/File:Lario-Leon.JPG",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+      }
     },
     {
       "id": "wk149070151",
@@ -7042,7 +8402,15 @@
       "km": 4.61,
       "gain": 155,
       "difficulty": "Fácil",
-      "description": "Itinerario circular. Consulta los puntos de paso en el track."
+      "description": "Itinerario circular. Consulta los puntos de paso en el track.",
+      "photo": {
+        "file": "commons-61615714.webp",
+        "label": "Roblón de Estalaya-Cervera-Palencia 09",
+        "artist": "Adolfobrigido",
+        "source": "https://commons.wikimedia.org/wiki/File:Robl%C3%B3n_de_Estalaya-Cervera-Palencia_09.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk18730611",
@@ -7065,7 +8433,15 @@
       "km": 4.55,
       "gain": 243,
       "difficulty": "Fácil",
-      "description": "Itinerario de ida y vuelta. Consulta los puntos de paso en el track."
+      "description": "Itinerario de ida y vuelta. Consulta los puntos de paso en el track.",
+      "photo": {
+        "file": "commons-21097335.webp",
+        "label": "Rio Genil depuis le barrage Güejar Sierra",
+        "artist": "Jebulon",
+        "source": "https://commons.wikimedia.org/wiki/File:Rio_Genil_depuis_le_barrage_G%C3%BCejar_Sierra.jpg",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      }
     },
     {
       "id": "wk79715351",
@@ -7088,7 +8464,15 @@
       "km": 6.33,
       "gain": 323,
       "difficulty": "Fácil",
-      "description": "Itinerario de ida y vuelta. Consulta los puntos de paso en el track."
+      "description": "Itinerario de ida y vuelta. Consulta los puntos de paso en el track.",
+      "photo": {
+        "file": "commons-127001581.webp",
+        "label": "Güejar Sierra, Spanje bij stuwmeer",
+        "artist": "JakobHosp",
+        "source": "https://commons.wikimedia.org/wiki/File:G%C3%BCejar_Sierra,_Spanje_bij_stuwmeer.jpeg",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      }
     },
     {
       "id": "wk92174297",
@@ -7111,7 +8495,15 @@
       "km": 7.23,
       "gain": 319,
       "difficulty": "Moderada",
-      "description": "Itinerario circular. Consulta los puntos de paso en el track."
+      "description": "Itinerario circular. Consulta los puntos de paso en el track.",
+      "photo": {
+        "file": "commons-104642392.webp",
+        "label": "Monachil (Granada)",
+        "artist": "Wilson74",
+        "source": "https://commons.wikimedia.org/wiki/File:Monachil_(Granada).jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk243495446",
@@ -7134,7 +8526,15 @@
       "km": 2.89,
       "gain": 70,
       "difficulty": "Fácil",
-      "description": "Itinerario de ida y vuelta. Consulta los puntos de paso en el track."
+      "description": "Itinerario de ida y vuelta. Consulta los puntos de paso en el track.",
+      "photo": {
+        "file": "commons-104713059.webp",
+        "label": "Soportújar, en Granada (España)",
+        "artist": "Veinticuatro de Jahén",
+        "source": "https://commons.wikimedia.org/wiki/File:Soport%C3%BAjar,_en_Granada_(Espa%C3%B1a).jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk243376866",
@@ -7157,7 +8557,15 @@
       "km": 5.3,
       "gain": 224,
       "difficulty": "Fácil",
-      "description": "Itinerario de ida y vuelta. Consulta los puntos de paso en el track."
+      "description": "Itinerario de ida y vuelta. Consulta los puntos de paso en el track.",
+      "photo": {
+        "file": "commons-37396799.webp",
+        "label": "Barranco del Poqueira. Capileira",
+        "artist": "José Luis Filpo Cabana",
+        "source": "https://commons.wikimedia.org/wiki/File:Barranco_del_Poqueira._Capileira.jpg",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+      }
     },
     {
       "id": "wk253635741",
@@ -7180,7 +8588,15 @@
       "km": 8.57,
       "gain": 364,
       "difficulty": "Fácil",
-      "description": "Itinerario circular. Consulta los puntos de paso en el track."
+      "description": "Itinerario circular. Consulta los puntos de paso en el track.",
+      "photo": {
+        "file": "commons-105056812.webp",
+        "label": "Parque Natural de la Alfaguara Sierra de Huétor Granada",
+        "artist": "José Antonio Huertas",
+        "source": "https://commons.wikimedia.org/wiki/File:Parque_Natural_de_la_Alfaguara_Sierra_de_Hu%C3%A9tor_Granada.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk270526318",
@@ -7203,7 +8619,15 @@
       "km": 7.09,
       "gain": 204,
       "difficulty": "Moderada",
-      "description": "Itinerario circular. Consulta los puntos de paso en el track."
+      "description": "Itinerario circular. Consulta los puntos de paso en el track.",
+      "photo": {
+        "file": "commons-148545632.webp",
+        "label": "Frigiliana 20230910",
+        "artist": "Jorge Saturno",
+        "source": "https://commons.wikimedia.org/wiki/File:Frigiliana_20230910.jpg",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      }
     },
     {
       "id": "wk117393756",
@@ -7226,7 +8650,15 @@
       "km": 4.4,
       "gain": 147,
       "difficulty": "Fácil",
-      "description": "Itinerario de ida y vuelta. Consulta los puntos de paso en el track."
+      "description": "Itinerario de ida y vuelta. Consulta los puntos de paso en el track.",
+      "photo": {
+        "file": "commons-46528634.webp",
+        "label": "Valverde-Chorreras de Despeñalagua 02",
+        "artist": "Oilisab",
+        "source": "https://commons.wikimedia.org/wiki/File:Valverde-Chorreras_de_Despe%C3%B1alagua_02.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk194080339",
@@ -7249,7 +8681,15 @@
       "km": 8.94,
       "gain": 309,
       "difficulty": "Moderada",
-      "description": "Comprueba si se exige reserva de aparcamiento en Tejera Negra."
+      "description": "Comprueba si se exige reserva de aparcamiento en Tejera Negra.",
+      "photo": {
+        "file": "commons-27085195.webp",
+        "label": "Hayedo de Tejera Negra 01",
+        "artist": "Luiyo from Madrid, Spain",
+        "source": "https://commons.wikimedia.org/wiki/File:Hayedo_de_Tejera_Negra_01.jpg",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      }
     },
     {
       "id": "wk169650619",
@@ -7272,7 +8712,15 @@
       "km": 5.82,
       "gain": 159,
       "difficulty": "Fácil",
-      "description": "Itinerario circular. Consulta los puntos de paso en el track."
+      "description": "Itinerario circular. Consulta los puntos de paso en el track.",
+      "photo": {
+        "file": "commons-130637372.webp",
+        "label": "Salto de Poveda 2601",
+        "artist": "Balles2601",
+        "source": "https://commons.wikimedia.org/wiki/File:Salto_de_Poveda_2601.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk205589556",
@@ -7295,7 +8743,15 @@
       "km": 5.84,
       "gain": 126,
       "difficulty": "Fácil",
-      "description": "Itinerario de ida y vuelta. Consulta los puntos de paso en el track."
+      "description": "Itinerario de ida y vuelta. Consulta los puntos de paso en el track.",
+      "photo": {
+        "file": "commons-59423289.webp",
+        "label": "Hundido de Armallones y Río Tajo",
+        "artist": "Pequeño Santi",
+        "source": "https://commons.wikimedia.org/wiki/File:Hundido_de_Armallones_y_R%C3%ADo_Tajo.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk114733025",
@@ -7319,7 +8775,15 @@
       "gain": 294,
       "difficulty": "Fácil",
       "description": "Itinerario de ida y vuelta. Consulta los puntos de paso en el track.",
-      "snow": "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche"
+      "snow": "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche",
+      "photo": {
+        "file": "commons-57798988.webp",
+        "label": "Hiking Trail at base of Cascade du Dard, near Chamonix, France",
+        "artist": "CCXKnight",
+        "source": "https://commons.wikimedia.org/wiki/File:Hiking_Trail_at_base_of_Cascade_du_Dard,_near_Chamonix,_France_-_panoramio.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
     },
     {
       "id": "wk3195294",
@@ -7343,7 +8807,15 @@
       "gain": 371,
       "difficulty": "Fácil",
       "description": "El track empieza en Plan de l’Aiguille. Comprueba el acceso por teleférico.",
-      "snow": "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche"
+      "snow": "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche",
+      "photo": {
+        "file": "commons-104748173.webp",
+        "label": "Lac Bleu @ Hike to Montenvers @ Grand Balcon Nord @ Chamonix (48347087061)",
+        "artist": "Guilhem Vellut from Annecy, France",
+        "source": "https://commons.wikimedia.org/wiki/File:Lac_Bleu_@_Hike_to_Montenvers_@_Grand_Balcon_Nord_@_Chamonix_(48347087061).jpg",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      }
     },
     {
       "id": "wk278170137",
@@ -7367,7 +8839,15 @@
       "gain": 482,
       "difficulty": "Moderada",
       "description": "Comprueba en el track el punto de inicio exacto y el acceso en altura.",
-      "snow": "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche"
+      "snow": "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche",
+      "photo": {
+        "file": "commons-50781058.webp",
+        "label": "Linaigrette au lac des Vaches (Vanoise)",
+        "artist": "Florian Pépellin",
+        "source": "https://commons.wikimedia.org/wiki/File:Linaigrette_au_lac_des_Vaches_(Vanoise).JPG",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk227618540",
@@ -7391,7 +8871,15 @@
       "gain": 398,
       "difficulty": "Moderada",
       "description": "Itinerario circular. Consulta los puntos de paso en el track.",
-      "snow": "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche"
+      "snow": "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche",
+      "photo": {
+        "file": "commons-102740828.webp",
+        "label": "Cascade de la Fraîche, Pralognan-la-Vanoise, 2020 (3)",
+        "artist": "Ibex73",
+        "source": "https://commons.wikimedia.org/wiki/File:Cascade_de_la_Fra%C3%AEche,_Pralognan-la-Vanoise,_2020_(3).jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk278006783",
@@ -7415,7 +8903,15 @@
       "gain": 10,
       "difficulty": "Fácil",
       "description": "Tramo lineal por el valle. Organiza el regreso.",
-      "snow": "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche"
+      "snow": "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche",
+      "photo": {
+        "file": "commons-36135194.webp",
+        "label": "Vernosc zone des Prioux 2",
+        "artist": "François Bassaget",
+        "source": "https://commons.wikimedia.org/wiki/File:Vernosc_zone_des_Prioux_2.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk4991640",
@@ -7439,7 +8935,15 @@
       "gain": 83,
       "difficulty": "Fácil",
       "description": "Itinerario circular. Consulta los puntos de paso en el track.",
-      "snow": "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche"
+      "snow": "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche",
+      "photo": {
+        "file": "commons-126428231.webp",
+        "label": "Sixt-Fer-à-Cheval IMG 5703",
+        "artist": "Hyppolyte de Saint-Rambert",
+        "source": "https://commons.wikimedia.org/wiki/File:Sixt-Fer-%C3%A0-Cheval_IMG_5703.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk275098679",
@@ -7463,7 +8967,15 @@
       "gain": 181,
       "difficulty": "Fácil",
       "description": "Itinerario circular. Consulta los puntos de paso en el track.",
-      "snow": "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche"
+      "snow": "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche",
+      "photo": {
+        "file": "commons-4481448.webp",
+        "label": "Cirque du Fer à Cheval",
+        "artist": "Toïlev",
+        "source": "https://commons.wikimedia.org/wiki/File:Cirque_du_Fer_%C3%A0_Cheval.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
     },
     {
       "id": "wk116493293",
@@ -7487,7 +8999,15 @@
       "gain": 93,
       "difficulty": "Fácil",
       "description": "Itinerario circular. Consulta los puntos de paso en el track.",
-      "snow": "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche"
+      "snow": "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche",
+      "photo": {
+        "file": "commons-147370290.webp",
+        "label": "Lac du Pontet (05)",
+        "artist": "Christophe Boittet",
+        "source": "https://commons.wikimedia.org/wiki/File:Lac_du_Pontet_(05).jpg",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      }
     },
     {
       "id": "wk25933899",
@@ -7511,7 +9031,15 @@
       "gain": 367,
       "difficulty": "Fácil",
       "description": "Itinerario de ida y vuelta. Consulta los puntos de paso en el track.",
-      "snow": "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche"
+      "snow": "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche",
+      "photo": {
+        "file": "commons-11724107.webp",
+        "label": "Glacier Noir 1",
+        "artist": "Günter Seggebäing, Coesfeld, Germany",
+        "source": "https://commons.wikimedia.org/wiki/File:Glacier_Noir_1.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
     },
     {
       "id": "wk218340974",
@@ -7535,7 +9063,15 @@
       "gain": 284,
       "difficulty": "Moderada",
       "description": "Circular entre Courmayeur y Verrand.",
-      "snow": "https://aineva.it/bollettini/"
+      "snow": "https://aineva.it/bollettini/",
+      "photo": {
+        "file": "commons-58569633.webp",
+        "label": "Verrand",
+        "artist": "Emanuela Meme Giudic…",
+        "source": "https://commons.wikimedia.org/wiki/File:Verrand_-_panoramio_(7).jpg",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+      }
     },
     {
       "id": "wk227093635",
@@ -7559,7 +9095,15 @@
       "gain": 349,
       "difficulty": "Fácil",
       "description": "Itinerario de ida y vuelta. Consulta los puntos de paso en el track.",
-      "snow": "https://aineva.it/bollettini/"
+      "snow": "https://aineva.it/bollettini/",
+      "photo": {
+        "file": "commons-24410175.webp",
+        "label": "Panoramic view of Lac du Miage",
+        "artist": "Panorama maked by Wilfredo Rodríguez ( Wilfredor ) from images of Dominicus Johannes Bergsma",
+        "source": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Lac_du_Miage.jpg",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      }
     },
     {
       "id": "wk48587801",
@@ -7583,7 +9127,15 @@
       "gain": 115,
       "difficulty": "Fácil",
       "description": "Tramo lineal desde Plan Maison. Comprueba el acceso por remonte.",
-      "snow": "https://aineva.it/bollettini/"
+      "snow": "https://aineva.it/bollettini/",
+      "photo": {
+        "file": "commons-122541845.webp",
+        "label": "Lago Goillet 2022",
+        "artist": "Tiia Monto",
+        "source": "https://commons.wikimedia.org/wiki/File:Lago_Goillet_2022.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk83368829",
@@ -7607,7 +9159,15 @@
       "gain": 16,
       "difficulty": "Fácil",
       "description": "El track empieza en el refugio y solo registra el descenso.",
-      "snow": "https://aineva.it/bollettini/"
+      "snow": "https://aineva.it/bollettini/",
+      "photo": {
+        "file": "commons-88072762.webp",
+        "label": "Place de la Grotte - Saint-Jacques-des-Allemands (Ayas)",
+        "artist": "Capricornis crispus",
+        "source": "https://commons.wikimedia.org/wiki/File:Place_de_la_Grotte_-_Saint-Jacques-des-Allemands_(Ayas).jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk182575270",
@@ -7631,7 +9191,15 @@
       "gain": 452,
       "difficulty": "Moderada",
       "description": "Itinerario lineal. Planifica el regreso. Consulta los puntos de paso en el track.",
-      "snow": "https://aineva.it/bollettini/"
+      "snow": "https://aineva.it/bollettini/",
+      "photo": {
+        "file": "commons-84737878.webp",
+        "label": "Lago Fiorenza Crissolo 3",
+        "artist": "Toma15996",
+        "source": "https://commons.wikimedia.org/wiki/File:Lago_Fiorenza_Crissolo_3.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk38232444",
@@ -7655,7 +9223,15 @@
       "gain": 451,
       "difficulty": "Fácil",
       "description": "Itinerario circular. Consulta los puntos de paso en el track.",
-      "snow": "https://aineva.it/bollettini/"
+      "snow": "https://aineva.it/bollettini/",
+      "photo": {
+        "file": "commons-90862322.webp",
+        "label": "Pian del Re - Panorama",
+        "artist": "Gemma Burgazzi",
+        "source": "https://commons.wikimedia.org/wiki/File:Pian_del_Re_-_Panorama.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk277811412",
@@ -7679,7 +9255,15 @@
       "gain": 420,
       "difficulty": "Fácil",
       "description": "Itinerario circular. Consulta los puntos de paso en el track.",
-      "snow": "https://aineva.it/bollettini/"
+      "snow": "https://aineva.it/bollettini/",
+      "photo": {
+        "file": "commons-109209207.webp",
+        "label": "Sorgenti del Po",
+        "artist": "Gianluigi Buttarelli",
+        "source": "https://commons.wikimedia.org/wiki/File:Sorgenti_del_Po.jpg",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      }
     },
     {
       "id": "wk112598191",
@@ -7703,7 +9287,15 @@
       "gain": 108,
       "difficulty": "Fácil",
       "description": "Itinerario lineal. Planifica el regreso. Consulta los puntos de paso en el track.",
-      "snow": "https://aineva.it/bollettini/"
+      "snow": "https://aineva.it/bollettini/",
+      "photo": {
+        "file": "commons-121063036.webp",
+        "label": "Monte Antelao, 3264 m und San Vito di Cadore",
+        "artist": "2015 Michael 2015",
+        "source": "https://commons.wikimedia.org/wiki/File:Monte_Antelao,_3264_m_und_San_Vito_di_Cadore.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk266467772",
@@ -7727,7 +9319,15 @@
       "gain": 45,
       "difficulty": "Fácil",
       "description": "Itinerario de ida y vuelta. Consulta los puntos de paso en el track.",
-      "snow": "https://aineva.it/bollettini/"
+      "snow": "https://aineva.it/bollettini/",
+      "photo": {
+        "file": "commons-20150167.webp",
+        "label": "Urtijëi dal pas de Pinëi",
+        "artist": "Wolfgang Moroder",
+        "source": "https://commons.wikimedia.org/wiki/File:Urtij%C3%ABi_dal_pas_de_Pin%C3%ABi.JPG",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
     },
     {
       "id": "wk146728823",
@@ -7751,7 +9351,15 @@
       "gain": 396,
       "difficulty": "Fácil",
       "description": "El track empieza en altura. Consulta el acceso por remonte.",
-      "snow": "https://aineva.it/bollettini/"
+      "snow": "https://aineva.it/bollettini/",
+      "photo": {
+        "file": "commons-25842378.webp",
+        "label": "Furnadoia de Seceda y Resciesa",
+        "artist": "Wolfgang Moroder",
+        "source": "https://commons.wikimedia.org/wiki/File:Furnadoia_de_Seceda_y_Resciesa.JPG",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
     },
     {
       "id": "wk220840079",
@@ -7775,7 +9383,15 @@
       "gain": 396,
       "difficulty": "Moderada",
       "description": "El track empieza en altura. Consulta el acceso por remonte.",
-      "snow": "https://aineva.it/bollettini/"
+      "snow": "https://aineva.it/bollettini/",
+      "photo": {
+        "file": "commons-7897959.webp",
+        "label": "Seceda Gherdeina",
+        "artist": "Wolfgang Moroder",
+        "source": "https://commons.wikimedia.org/wiki/File:Seceda_Gherdeina.JPG",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
     },
     {
       "id": "wk32326606",
@@ -7799,7 +9415,15 @@
       "gain": 356,
       "difficulty": "Moderada",
       "description": "El track empieza en altura. Consulta el acceso por remonte.",
-      "snow": "https://aineva.it/bollettini/"
+      "snow": "https://aineva.it/bollettini/",
+      "photo": {
+        "file": "commons-73252540.webp",
+        "label": "Rifugio Franz Kostner Al Vallon,Dolomiti",
+        "artist": "Alex21mat",
+        "source": "https://commons.wikimedia.org/wiki/File:Rifugio_Franz_Kostner_Al_Vallon,Dolomiti.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk221315237",
@@ -7823,7 +9447,15 @@
       "gain": 70,
       "difficulty": "Fácil",
       "description": "Itinerario lineal. Planifica el regreso. Consulta los puntos de paso en el track.",
-      "snow": "https://aineva.it/bollettini/"
+      "snow": "https://aineva.it/bollettini/",
+      "photo": {
+        "file": "commons-79923570.webp",
+        "label": "Lago Boè - sign",
+        "artist": "Tiia Monto",
+        "source": "https://commons.wikimedia.org/wiki/File:Lago_Bo%C3%A8_-_sign.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
     },
     {
       "id": "wk18657070",
@@ -7847,7 +9479,15 @@
       "gain": 373,
       "difficulty": "Fácil",
       "description": "Itinerario circular. Consulta los puntos de paso en el track.",
-      "snow": "https://aineva.it/bollettini/"
+      "snow": "https://aineva.it/bollettini/",
+      "photo": {
+        "file": "commons-63447855.webp",
+        "label": "Colfosco - Sass da Ciampac",
+        "artist": "H. Zell",
+        "source": "https://commons.wikimedia.org/wiki/File:Colfosco_-_Sass_da_Ciampac.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
     },
     {
       "id": "wk287597003",
@@ -7871,7 +9511,15 @@
       "gain": 387,
       "difficulty": "Moderada",
       "description": "Itinerario circular. Consulta los puntos de paso en el track.",
-      "snow": "https://aineva.it/bollettini/"
+      "snow": "https://aineva.it/bollettini/",
+      "photo": {
+        "file": "commons-178388541.webp",
+        "label": "Cristallo group from Monte Specie highlands, Trentino-Alto Adige, Italy, 2025 October",
+        "artist": "Ximonic (Simo Räsänen)",
+        "source": "https://commons.wikimedia.org/wiki/File:Cristallo_group_from_Monte_Specie_highlands,_Trentino-Alto_Adige,_Italy,_2025_October.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk186340636",
@@ -7895,7 +9543,15 @@
       "gain": 217,
       "difficulty": "Fácil",
       "description": "Itinerario circular. Consulta los puntos de paso en el track.",
-      "snow": "https://aineva.it/bollettini/"
+      "snow": "https://aineva.it/bollettini/",
+      "photo": {
+        "file": "commons-177412309.webp",
+        "label": "Lago di Braies South Tyrol 3",
+        "artist": "kallerna",
+        "source": "https://commons.wikimedia.org/wiki/File:Lago_di_Braies_South_Tyrol_3.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk1023165",
@@ -7919,7 +9575,15 @@
       "gain": 38,
       "difficulty": "Fácil",
       "description": "Paseo circular por el valle de Fassa, entre Canazei y Campitello.",
-      "snow": "https://aineva.it/bollettini/"
+      "snow": "https://aineva.it/bollettini/",
+      "photo": {
+        "file": "commons-17081785.webp",
+        "label": "Canazei NW",
+        "artist": "Svíčková",
+        "source": "https://commons.wikimedia.org/wiki/File:Canazei_NW.JPG",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
     },
     {
       "id": "wk174711750",
@@ -7943,7 +9607,15 @@
       "gain": 416,
       "difficulty": "Fácil",
       "description": "Itinerario circular. Consulta los puntos de paso en el track.",
-      "snow": "https://aineva.it/bollettini/"
+      "snow": "https://aineva.it/bollettini/",
+      "photo": {
+        "file": "commons-80380202.webp",
+        "label": "Marmolada and Rifugio Viel Dal Pan",
+        "artist": "Pimlico27",
+        "source": "https://commons.wikimedia.org/wiki/File:Marmolada_and_Rifugio_Viel_Dal_Pan.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk178675097",
@@ -7967,7 +9639,15 @@
       "gain": 332,
       "difficulty": "Fácil",
       "description": "Tramo lineal entre Passo Pordoi y Fedaia. Organiza el regreso.",
-      "snow": "https://aineva.it/bollettini/"
+      "snow": "https://aineva.it/bollettini/",
+      "photo": {
+        "file": "commons-74429407.webp",
+        "label": "Lago Fedaia 3",
+        "artist": "Adert",
+        "source": "https://commons.wikimedia.org/wiki/File:Lago_Fedaia_3.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk160259532",
@@ -7991,7 +9671,15 @@
       "gain": 105,
       "difficulty": "Fácil",
       "description": "Itinerario circular. Consulta el recorrido en la ficha.",
-      "scenic": false
+      "scenic": false,
+      "photo": {
+        "file": "commons-71515624.webp",
+        "label": "Monasterio de El Escorial en Madrid",
+        "artist": "Zvonimir Stamenov",
+        "source": "https://commons.wikimedia.org/wiki/File:Monasterio_de_El_Escorial_en_Madrid.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk291892040",
@@ -8015,7 +9703,15 @@
       "gain": 176,
       "difficulty": "Fácil",
       "description": "Itinerario circular. Consulta el recorrido en la ficha.",
-      "scenic": false
+      "scenic": false,
+      "photo": {
+        "file": "commons-68784749.webp",
+        "label": "Fuente del III Retén (1 de noviembre de 2017, Dehesas de Cercedilla) 01",
+        "artist": "Discasto",
+        "source": "https://commons.wikimedia.org/wiki/File:Fuente_del_III_Ret%C3%A9n_(1_de_noviembre_de_2017,_Dehesas_de_Cercedilla)_01.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk275086897",
@@ -8039,7 +9735,15 @@
       "gain": 201,
       "difficulty": "Fácil",
       "description": "Itinerario lineal. Planifica el regreso. Consulta el recorrido en la ficha.",
-      "scenic": false
+      "scenic": false,
+      "photo": {
+        "file": "commons-137629825.webp",
+        "label": "Casa Consistorial de Cercedilla",
+        "artist": "Arturo Francisco Barbero",
+        "source": "https://commons.wikimedia.org/wiki/File:Casa_Consistorial_de_Cercedilla.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk157112918",
@@ -8063,7 +9767,15 @@
       "gain": 118,
       "difficulty": "Fácil",
       "description": "Itinerario lineal. Planifica el regreso. Consulta el recorrido en la ficha.",
-      "scenic": false
+      "scenic": false,
+      "photo": {
+        "file": "commons-38346462.webp",
+        "label": "El Yelmo, La Pedriza",
+        "artist": "Nicolas Vigier from Paris, France",
+        "source": "https://commons.wikimedia.org/wiki/File:El_Yelmo,_La_Pedriza.jpg",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      }
     },
     {
       "id": "wk208370509",
@@ -8087,7 +9799,15 @@
       "gain": 82,
       "difficulty": "Fácil",
       "description": "Itinerario circular. Consulta el recorrido en la ficha.",
-      "scenic": false
+      "scenic": false,
+      "photo": {
+        "file": "commons-40113988.webp",
+        "label": "La Cabrera de Madrid",
+        "artist": "DavidDaguerro",
+        "source": "https://commons.wikimedia.org/wiki/File:La_Cabrera_de_Madrid.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk125357540",
@@ -8111,7 +9831,15 @@
       "gain": 258,
       "difficulty": "Fácil",
       "description": "Itinerario circular. Consulta el recorrido en la ficha.",
-      "scenic": false
+      "scenic": false,
+      "photo": {
+        "file": "commons-15103706.webp",
+        "label": "Horcajuelo de la Sierra",
+        "artist": "Cruccone",
+        "source": "https://commons.wikimedia.org/wiki/File:Horcajuelo_de_la_Sierra.JPG",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+      }
     },
     {
       "id": "wk14716845",
@@ -8135,7 +9863,15 @@
       "gain": 250,
       "difficulty": "Fácil",
       "description": "Itinerario circular. Consulta el recorrido en la ficha.",
-      "scenic": true
+      "scenic": true,
+      "photo": {
+        "file": "commons-122645509.webp",
+        "label": "La Pradera de Navalhorno",
+        "artist": "Arturo Francisco Barbero",
+        "source": "https://commons.wikimedia.org/wiki/File:La_Pradera_de_Navalhorno.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk224056905",
@@ -8159,7 +9895,15 @@
       "gain": 76,
       "difficulty": "Fácil",
       "description": "Itinerario de ida y vuelta. Consulta el recorrido en la ficha.",
-      "scenic": true
+      "scenic": true,
+      "photo": {
+        "file": "commons-58079981.webp",
+        "label": "Meritxell Batet - February 2017",
+        "artist": "OSCE Parliamentary Assembly from Copenhagen, Denmark",
+        "source": "https://commons.wikimedia.org/wiki/File:Meritxell_Batet_-_February_2017.jpg",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      }
     },
     {
       "id": "wk224796981",
@@ -8183,7 +9927,15 @@
       "gain": 142,
       "difficulty": "Fácil",
       "description": "Itinerario circular. Consulta el recorrido en la ficha.",
-      "scenic": true
+      "scenic": true,
+      "photo": {
+        "file": "commons-28453946.webp",
+        "label": "Escaldes-Engordany. Andorra 113",
+        "artist": "Luis Miguel Bugallo Sánchez (Lmbuga)",
+        "source": "https://commons.wikimedia.org/wiki/File:Escaldes-Engordany._Andorra_113.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
     },
     {
       "id": "wk220272535",
@@ -8207,7 +9959,15 @@
       "gain": 108,
       "difficulty": "Fácil",
       "description": "El paseo empieza en Bulnes. Calcula la aproximación hasta el pueblo por separado.",
-      "scenic": false
+      "scenic": false,
+      "photo": {
+        "file": "commons-98965393.webp",
+        "label": "J22 898 Bulnes-Castillo",
+        "artist": "Falk2",
+        "source": "https://commons.wikimedia.org/wiki/File:J22_898_Bulnes-Castillo.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk242753635",
@@ -8231,7 +9991,15 @@
       "gain": 36,
       "difficulty": "Fácil",
       "description": "Itinerario de ida y vuelta. Consulta el recorrido en la ficha.",
-      "scenic": false
+      "scenic": false,
+      "photo": {
+        "file": "commons-36731321.webp",
+        "label": "Fuentona de Ruente 1",
+        "artist": "David Casado",
+        "source": "https://commons.wikimedia.org/wiki/File:Fuentona_de_Ruente_1.jpg",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      }
     },
     {
       "id": "wk77841041",
@@ -8255,7 +10023,15 @@
       "gain": 19,
       "difficulty": "Fácil",
       "description": "Itinerario de ida y vuelta. Consulta el recorrido en la ficha.",
-      "scenic": false
+      "scenic": false,
+      "photo": {
+        "file": "commons-149479091.webp",
+        "label": "Cabezon de la Sal 02",
+        "artist": "Luis Fermín TURIEL PEREDO",
+        "source": "https://commons.wikimedia.org/wiki/File:Cabezon_de_la_Sal_02.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk170217541",
@@ -8279,7 +10055,15 @@
       "gain": 248,
       "difficulty": "Fácil",
       "description": "Itinerario circular. Consulta el recorrido en la ficha.",
-      "scenic": false
+      "scenic": false,
+      "photo": {
+        "file": "commons-153115136.webp",
+        "label": "Ernesto Bessone y Leonel Pernía. TC2000 2024 Fecha 2, Buenos Aires, Podio (3)",
+        "artist": "Just a Man",
+        "source": "https://commons.wikimedia.org/wiki/File:Ernesto_Bessone_y_Leonel_Pern%C3%ADa._TC2000_2024_Fecha_2,_Buenos_Aires,_Podio_(3).jpg",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      }
     },
     {
       "id": "wk26493262",
@@ -8303,7 +10087,15 @@
       "gain": 182,
       "difficulty": "Fácil",
       "description": "Itinerario circular. Consulta el recorrido en la ficha.",
-      "scenic": false
+      "scenic": false,
+      "photo": {
+        "file": "commons-113020074.webp",
+        "label": "Amanece en la Hoya de la Mora. parque Nacional de Sierra Nevada (32807581090)",
+        "artist": "Andrés Martín Rodríguez",
+        "source": "https://commons.wikimedia.org/wiki/File:Amanece_en_la_Hoya_de_la_Mora._parque_Nacional_de_Sierra_Nevada_(32807581090).jpg",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      }
     },
     {
       "id": "wk235895528",
@@ -8327,7 +10119,15 @@
       "gain": 80,
       "difficulty": "Fácil",
       "description": "Itinerario de ida y vuelta. Consulta el recorrido en la ficha.",
-      "scenic": true
+      "scenic": true,
+      "photo": {
+        "file": "commons-37396799.webp",
+        "label": "Barranco del Poqueira. Capileira",
+        "artist": "José Luis Filpo Cabana",
+        "source": "https://commons.wikimedia.org/wiki/File:Barranco_del_Poqueira._Capileira.jpg",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+      }
     },
     {
       "id": "wk5839373",
@@ -8351,7 +10151,15 @@
       "gain": 143,
       "difficulty": "Fácil",
       "description": "Itinerario de ida y vuelta. Consulta el recorrido en la ficha.",
-      "scenic": true
+      "scenic": true,
+      "photo": {
+        "file": "commons-158416304.webp",
+        "label": "Víznar (Granada)",
+        "artist": "Lopezsuarez",
+        "source": "https://commons.wikimedia.org/wiki/File:V%C3%ADznar_(Granada).jpg",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      }
     },
     {
       "id": "wk185594952",
@@ -8375,7 +10183,15 @@
       "gain": 180,
       "difficulty": "Fácil",
       "description": "Itinerario circular. Consulta el recorrido en la ficha.",
-      "scenic": true
+      "scenic": true,
+      "photo": {
+        "file": "commons-104945002.webp",
+        "label": "SIERRA DE HUETOR, Pradonegro (Granada)",
+        "artist": "José Antonio Huertas",
+        "source": "https://commons.wikimedia.org/wiki/File:SIERRA_DE_HUETOR,_Pradonegro_(Granada).jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk94934822",
@@ -8399,7 +10215,15 @@
       "gain": 105,
       "difficulty": "Fácil",
       "description": "Itinerario circular. Consulta el recorrido en la ficha.",
-      "scenic": false
+      "scenic": false,
+      "photo": {
+        "file": "commons-101573426.webp",
+        "label": "Sierra de Almijara with Sierra Nevada",
+        "artist": "kallerna",
+        "source": "https://commons.wikimedia.org/wiki/File:Sierra_de_Almijara_with_Sierra_Nevada.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk241048249",
@@ -8423,7 +10247,15 @@
       "gain": 208,
       "difficulty": "Fácil",
       "description": "Itinerario circular. Consulta el recorrido en la ficha.",
-      "scenic": false
+      "scenic": false,
+      "photo": {
+        "file": "commons-14792570.webp",
+        "label": "Canillas de Albaida Malaga-1",
+        "artist": "Rufus46",
+        "source": "https://commons.wikimedia.org/wiki/File:Canillas_de_Albaida_Malaga-1.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
     },
     {
       "id": "wk47844828",
@@ -8447,7 +10279,15 @@
       "gain": 159,
       "difficulty": "Fácil",
       "description": "Itinerario circular. Consulta el recorrido en la ficha.",
-      "scenic": false
+      "scenic": false,
+      "photo": {
+        "file": "commons-187398978.webp",
+        "label": "El Acebuchal 20260321 154637",
+        "artist": "Tyk",
+        "source": "https://commons.wikimedia.org/wiki/File:El_Acebuchal_20260321_154637.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk153707467",
@@ -8471,7 +10311,15 @@
       "gain": 218,
       "difficulty": "Fácil",
       "description": "Itinerario de ida y vuelta. Consulta el recorrido en la ficha.",
-      "scenic": false
+      "scenic": false,
+      "photo": {
+        "file": "commons-46536096.webp",
+        "label": "Valverde-Chorreras de Despeñalagua 01",
+        "artist": "Oilisab",
+        "source": "https://commons.wikimedia.org/wiki/File:Valverde-Chorreras_de_Despe%C3%B1alagua_01.JPG",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk141721209",
@@ -8495,7 +10343,15 @@
       "gain": 104,
       "difficulty": "Fácil",
       "description": "Itinerario circular. Consulta el recorrido en la ficha.",
-      "scenic": true
+      "scenic": true,
+      "photo": {
+        "file": "commons-57151418.webp",
+        "label": "Laguna de Uña",
+        "artist": "diego_cue",
+        "source": "https://commons.wikimedia.org/wiki/File:Laguna_de_U%C3%B1a_-_panoramio.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
     },
     {
       "id": "wk39162178",
@@ -8519,7 +10375,15 @@
       "gain": 137,
       "difficulty": "Fácil",
       "description": "Itinerario circular. Consulta el recorrido en la ficha.",
-      "scenic": false
+      "scenic": false,
+      "photo": {
+        "file": "commons-191574848.webp",
+        "label": "Visita a la nueva pasarela del Salto de Poveda de la Sierra - 55247371627",
+        "artist": "Gobierno de Castilla-La Mancha",
+        "source": "https://commons.wikimedia.org/wiki/File:2026-05-04_-_Visita_a_la_nueva_pasarela_del_Salto_de_Poveda_de_la_Sierra_-_55247371627.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk182642100",
@@ -8544,7 +10408,15 @@
       "difficulty": "Fácil",
       "description": "Itinerario circular. Consulta el recorrido en la ficha.",
       "scenic": true,
-      "snow": "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche"
+      "snow": "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche",
+      "photo": {
+        "file": "commons-178759962.webp",
+        "label": "Cascade de la Fraîche 10",
+        "artist": "Rémih",
+        "source": "https://commons.wikimedia.org/wiki/File:Cascade_de_la_Fra%C3%AEche_10.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk118978849",
@@ -8569,7 +10441,15 @@
       "difficulty": "Fácil",
       "description": "Tramo lineal desde Mont Bochor. Comprueba el acceso en teleférico y planifica el regreso.",
       "scenic": true,
-      "snow": "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche"
+      "snow": "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche",
+      "photo": {
+        "file": "commons-156928551.webp",
+        "label": "Téléphérique du Mont-Bochor @ Plan",
+        "artist": "Rémih",
+        "source": "https://commons.wikimedia.org/wiki/File:T%C3%A9l%C3%A9ph%C3%A9rique_du_Mont-Bochor_@_Plan.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk185887151",
@@ -8594,7 +10474,15 @@
       "difficulty": "Fácil",
       "description": "Itinerario circular. Consulta el recorrido en la ficha.",
       "scenic": false,
-      "snow": "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche"
+      "snow": "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche",
+      "photo": {
+        "file": "commons-17115555.webp",
+        "label": "Villar-d'Arêne - Église Saint-Martin -534",
+        "artist": "MOSSOT",
+        "source": "https://commons.wikimedia.org/wiki/File:Villar-d%27Ar%C3%AAne_-_%C3%89glise_Saint-Martin_-534.jpg",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+      }
     },
     {
       "id": "wk5074290",
@@ -8619,7 +10507,15 @@
       "difficulty": "Fácil",
       "description": "Itinerario lineal. Planifica el regreso. Consulta el recorrido en la ficha.",
       "scenic": true,
-      "snow": "https://aineva.it/bollettini/"
+      "snow": "https://aineva.it/bollettini/",
+      "photo": {
+        "file": "commons-109955256.webp",
+        "label": "Mont Fortin, Val Veny (45021625334)",
+        "artist": "Fabio Achilli from Milano, Italy",
+        "source": "https://commons.wikimedia.org/wiki/File:Mont_Fortin,_Val_Veny_(45021625334).jpg",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      }
     },
     {
       "id": "wk48067622",
@@ -8644,7 +10540,15 @@
       "difficulty": "Fácil",
       "description": "El track empieza en el refugio Quintino Sella. La duración solo cubre la travesía de bajada a Pian del Re. Planifica la aproximación por separado.",
       "scenic": false,
-      "snow": "https://aineva.it/bollettini/"
+      "snow": "https://aineva.it/bollettini/",
+      "photo": {
+        "file": "commons-135795145.webp",
+        "label": "Chiesetta presso il Rifugio Quintino Sella al Monviso",
+        "artist": "Gabriele85",
+        "source": "https://commons.wikimedia.org/wiki/File:Chiesetta_presso_il_Rifugio_Quintino_Sella_al_Monviso.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk55343200",
@@ -8669,7 +10573,15 @@
       "difficulty": "Fácil",
       "description": "Itinerario lineal de Corvara a Colfosco. Organiza el regreso.",
       "scenic": false,
-      "snow": "https://aineva.it/bollettini/"
+      "snow": "https://aineva.it/bollettini/",
+      "photo": {
+        "file": "commons-115147253.webp",
+        "label": "Corvara in Badia 20170726 133001",
+        "artist": "Ka23 13",
+        "source": "https://commons.wikimedia.org/wiki/File:Corvara_in_Badia_20170726_133001.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk266584593",
@@ -8694,7 +10606,15 @@
       "difficulty": "Fácil",
       "description": "Itinerario circular. Consulta el recorrido en la ficha.",
       "scenic": true,
-      "snow": "https://aineva.it/bollettini/"
+      "snow": "https://aineva.it/bollettini/",
+      "photo": {
+        "file": "commons-151352664.webp",
+        "label": "20050829021DR Braies (I) Pragser Wildsee, Lago di Braies",
+        "artist": "Jörg Blobelt",
+        "source": "https://commons.wikimedia.org/wiki/File:20050829021DR_Braies_(I)_Pragser_Wildsee,_Lago_di_Braies.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk190622630",
@@ -8718,7 +10638,15 @@
       "gain": 160,
       "difficulty": "Moderada",
       "description": "Escalada en placa. Consulta el croquis y las restricciones del parque.",
-      "scenic": false
+      "scenic": false,
+      "photo": {
+        "file": "commons-112503385.webp",
+        "label": "La Pedriza - 51679516874",
+        "artist": "Kent Wang",
+        "source": "https://commons.wikimedia.org/wiki/File:La_Pedriza_-_51679516874.jpg",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      }
     },
     {
       "id": "wk210350399",
@@ -8742,7 +10670,15 @@
       "gain": 738,
       "difficulty": "Moderada",
       "description": "Combinación de vías de escalada clásica. Consulta el croquis y las restricciones del parque.",
-      "scenic": false
+      "scenic": false,
+      "photo": {
+        "file": "commons-38346462.webp",
+        "label": "El Yelmo, La Pedriza",
+        "artist": "Nicolas Vigier from Paris, France",
+        "source": "https://commons.wikimedia.org/wiki/File:El_Yelmo,_La_Pedriza.jpg",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      }
     },
     {
       "id": "wk16072904",
@@ -8766,7 +10702,15 @@
       "gain": 193,
       "difficulty": "Muy difícil",
       "description": "Combinación de dos vías de escalada clásica en el Pico de la Miel.",
-      "scenic": false
+      "scenic": false,
+      "photo": {
+        "file": "commons-33957821.webp",
+        "label": "Pico de la Miel - 02",
+        "artist": "Carlos Delgado",
+        "source": "https://commons.wikimedia.org/wiki/File:Pico_de_la_Miel_-_02.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
     },
     {
       "id": "wk18847060",
@@ -8790,7 +10734,15 @@
       "gain": 1056,
       "difficulty": "Difícil",
       "description": "Consulta el croquis y qué tramos incluye el track.",
-      "scenic": false
+      "scenic": false,
+      "photo": {
+        "file": "commons-33957824.webp",
+        "label": "Pico de la Miel - 03",
+        "artist": "Carlos Delgado",
+        "source": "https://commons.wikimedia.org/wiki/File:Pico_de_la_Miel_-_03.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
     },
     {
       "id": "wk35176402",
@@ -8814,7 +10766,15 @@
       "gain": 198,
       "difficulty": "Moderada",
       "description": "El track recoge el tramo de escalada. Consulta la aproximación y el descenso.",
-      "scenic": false
+      "scenic": false,
+      "photo": {
+        "file": "commons-56097862.webp",
+        "label": "Pico de la Miel - Comunidad de Madrid (16913751846)",
+        "artist": "jacinta lluch valero from madrid * barcelona...., (España-Spain)",
+        "source": "https://commons.wikimedia.org/wiki/File:Pico_de_la_Miel_-_Comunidad_de_Madrid_(16913751846).jpg",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      }
     },
     {
       "id": "wk53247798",
@@ -8838,7 +10798,15 @@
       "gain": 26,
       "difficulty": "Fácil",
       "description": "El track corresponde al acceso al sector, no a una duración de la jornada de escalada.",
-      "scenic": false
+      "scenic": false,
+      "photo": {
+        "file": "commons-141586793.webp",
+        "label": "Pontón de la Oliva 03",
+        "artist": "Rodelar",
+        "source": "https://commons.wikimedia.org/wiki/File:Pont%C3%B3n_de_la_Oliva_03.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk30935587",
@@ -8862,7 +10830,15 @@
       "gain": 263,
       "difficulty": "Moderada",
       "description": "Reseña de escalada deportiva en el entorno del Pontón de la Oliva.",
-      "scenic": false
+      "scenic": false,
+      "photo": {
+        "file": "commons-141586794.webp",
+        "label": "Pontón de la Oliva 01",
+        "artist": "Rodelar",
+        "source": "https://commons.wikimedia.org/wiki/File:Pont%C3%B3n_de_la_Oliva_01.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk192109015",
@@ -8886,7 +10862,15 @@
       "gain": 146,
       "difficulty": "Moderada",
       "description": "Reseña de dos sectores de escalada de Peña Muñana.",
-      "scenic": false
+      "scenic": false,
+      "photo": {
+        "file": "commons-77263193.webp",
+        "label": "20181210120848 IMG 0598-01 Peña Muñana",
+        "artist": "Cadalso1971",
+        "source": "https://commons.wikimedia.org/wiki/File:20181210120848_IMG_0598-01_Pe%C3%B1a_Mu%C3%B1ana.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "wk28475440",
@@ -8910,7 +10894,15 @@
       "gain": 121,
       "difficulty": "Moderada",
       "description": "Track de acceso al sector. Consulta el croquis de las vías.",
-      "scenic": false
+      "scenic": false,
+      "photo": {
+        "file": "commons-77263194.webp",
+        "label": "20181210121131 IMG 0614-01 Peña Muñana",
+        "artist": "Cadalso1971",
+        "source": "https://commons.wikimedia.org/wiki/File:20181210121131_IMG_0614-01_Pe%C3%B1a_Mu%C3%B1ana.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     }
   ],
   "groups": {

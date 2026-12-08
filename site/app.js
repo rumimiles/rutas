@@ -4,6 +4,7 @@ import {overnightOptions} from './overnight.js';
 import {droneInfo} from './drone.js';
 import {journalParts} from './cuaderno.js';
 import {morePlaces,foodTowns} from './locales.js';
+import {newPlacePhotos} from './place-photos.js';
 
 const $=(s,root=document)=>root.querySelector(s);
 const main=$('main'),nav=$('#nav'),dialog=$('#ficha'),detail=$('#ficha-contenido');
@@ -80,6 +81,7 @@ const restaurants={
  panticosa:['Tango Fusion Restorante',4.9,'Panticosa','https://rutaculinaria.com/restaurante-en-pueblo-panticosa-tango-fusion-restorante-15684','Propuesta de cocina fusión en el pueblo de Panticosa.']
 };
 const placePhotos={
+ ...newPlacePhotos,
  "La Buena Miga":["https://img3.restaurantguru.com/w550/h367/rfc1-La-Buena-Miga-Corner-Heladeria-Regma-design-2025-07.jpg", "https://es.restaurantguru.com/La-Buena-Miga-Moralzarzal", "Foto de La Buena Miga"],
  "Paco Pastel · Zaburdón":["https://img.restaurantguru.com/w550/h367/r078-Paco-Pastel-interior-2023-12.jpg", "https://es.restaurantguru.com/Pasteleria-Paco-Pastel-San-Lorenzo-de-El-Escorial", "Foto de Paco Pastel · Zaburdón"],
  "Casa Helio":["https://img4.restaurantguru.com/w550/h367/r4f9-Restaurante-Helio-horario-de-reservas-de-Miercoles-a-Domingo-de-10-00-a-20-00-interior.jpg", "https://es.restaurantguru.com/Helio-Cercedilla", "Foto de Casa Helio"],
@@ -268,7 +270,7 @@ function restaurantCard(title,[name,rating,town,source,summary],r){
  const directions='https://www.google.com/maps/dir/?api=1&destination='+encodeURIComponent(name+' '+town)+(coords?'&origin='+encodeURIComponent(coords)+'&travelmode=driving':'');
  const image=placePhotos[name];
  const preview=placeImage(image,550,309);
- return '<article class="panel">'+preview+'<p class="eyebrow">'+title+'</p>'+illustratedHeading('h3',name,title==='Cafetería'?'taza':null,42)+'<p>★ '+val(rating)+'/5 en Google · '+esc(town)+'</p><p>'+esc(summary)+'</p><div class="actions">'+ext(mapQuery(name+' '+town),'Ver en Google Maps')+' '+ext(directions,'Cómo llegar')+' '+ext(source,'Fuente de la valoración')+' '+photoCredit(image)+'</div></article>';
+ return '<article class="panel">'+preview+'<p class="eyebrow">'+title+'</p>'+illustratedHeading('h3',name,title==='Cafetería'?'taza':null,42)+'<p>★ '+val(rating)+'/5 en Google · '+esc(town)+'</p><p>'+esc(summary)+'</p><div class="actions">'+ext(mapQuery(name+' '+town),image?'Ver en Google Maps':'Ver fotos en Google Maps')+' '+ext(directions,'Cómo llegar')+' '+ext(source,'Fuente de la valoración')+' '+photoCredit(image)+'</div></article>';
 }
 function placeListItem([name,rating,town,source,summary],icon){
  const image=placePhotos[name];
@@ -277,7 +279,7 @@ function placeListItem([name,rating,town,source,summary],icon){
  placeImage(image,96,76)+fabric(icon,42)+'</a>'+
  '<div class="place-list-copy"><p class="place-name">'+ext(map,name)+'</p>'+
  '<p class="small">'+esc(town)+' · ★ '+val(rating)+'/5 en Google</p>'+(summary?'<p>'+esc(summary)+'</p>':'')+
- '<p class="small place-credit">'+ext(source,'Fuente de la nota')+(image?' · '+photoCredit(image):'')+'</p></div></li>';
+ '<p class="small place-credit">'+ext(source,'Fuente de la nota')+' · '+(image?photoCredit(image):ext(map,'Ver fotos en Google Maps'))+'</p></div></li>';
 }
 function areaPlaces(region,subregion,open=false){
  const eligible=plans.filter(([id])=>inZone(get(id),region,subregion));
@@ -495,7 +497,7 @@ function journalDetail(id){
  dialog.scrollTop=0;
 }
 function credits(){
- return section('<h2>Fuentes de la web</h2><p>Previsión por coordenadas de '+ext('https://open-meteo.com/','Open-Meteo')+'. Avisos y boletines de '+ext(aemet,'AEMET')+' y del '+ext(aragon[1],aragon[0])+'. Track y detalles en las reseñas enlazadas. Contorno del mapa de '+ext('https://www.naturalearthdata.com/','Natural Earth')+'.</p><h2>Fotografías</h2><p>Las tarjetas muestran portadas de Wikiloc y fotos del entorno. Encuadres adaptados.</p><ul>'+data.routes.map(r=>r.photo).filter((p,i,all)=>p&&all.findIndex(x=>x?.file===p.file)===i).map(p=>'<li>'+ext(p.source,p.ownCover?'Portada de Wikiloc · '+p.label:p.label)+' · '+esc(p.artist)+(p.licenseUrl?' · '+ext(p.licenseUrl,p.license):'')+'</li>').join('')+'</ul>');
+ return section('<h2>Fuentes de la web</h2><p>Previsión por coordenadas de '+ext('https://open-meteo.com/','Open-Meteo')+'. Avisos y boletines de '+ext(aemet,'AEMET')+' y del '+ext(aragon[1],aragon[0])+'. Track y detalles en las reseñas enlazadas. Contorno del mapa de '+ext('https://www.naturalearthdata.com/','Natural Earth')+'.</p><h2>Fotografías</h2><p>Las tarjetas muestran portadas de Wikiloc y fotos del entorno. Encuadres adaptados.</p><ul>'+data.routes.map(r=>r.photo).filter((p,i,all)=>p&&all.findIndex(x=>x?.file===p.file)===i).map(p=>'<li>'+ext(p.source,p.ownCover?'Portada de Wikiloc · '+p.label:p.label)+' · '+esc(p.artist)+(p.license?' · '+(p.licenseUrl?ext(p.licenseUrl,p.license):esc(p.license)):'')+'</li>').join('')+'</ul>');
 }
 function render(){
  observer?.disconnect();

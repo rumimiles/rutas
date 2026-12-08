@@ -52,12 +52,12 @@
       ],
       [
         "polar intermedio",
-        null,
+        "polar",
         0
       ],
       [
         "polainas",
-        null,
+        "polainas",
         0
       ],
       [
@@ -77,7 +77,7 @@
       ],
       [
         "braga de cuello",
-        null,
+        "braga",
         0
       ],
       [
@@ -97,7 +97,7 @@
       ],
       [
         "termos",
-        null,
+        "termo",
         1
       ],
       [
@@ -107,7 +107,7 @@
       ],
       [
         "cadenas del coche",
-        null,
+        "cadenas",
         2
       ]
     ]

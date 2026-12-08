@@ -470,11 +470,12 @@ function journal(){
  '<p class="small journal-editorial">Nuestras crónicas de Wikiloc, con escenas ilustradas en fieltro. Consulta el track original y las condiciones antes de salir.</p>'+
  '<div id="journal-results">'+journalCards()+'</div>');
 }
-function journalNarrative({story,moment}){
+function journalNarrative({story,moments}){
  const blocks=story.split(/\n\s*\n/);
- const illustration='<figure class="journal-moment">'+journalImage(moment.image)+'<figcaption>'+esc(moment.caption)+'</figcaption></figure>';
+ const figures=moments.map(({image,caption,after})=>[after,'<figure class="journal-moment">'+
+  journalImage(image)+'<figcaption>'+esc(caption)+'</figcaption></figure>']);
  return blocks.map((block,i)=>'<p class="journal-original-paragraph">'+esc(block)+'</p>'+
-  (i===moment.after?illustration:'')).join('');
+  figures.filter(([after])=>after===i).map(([,figure])=>figure).join('')).join('');
 }
 function journalDetail(id){
  const entry=journalIndex.get(id);
@@ -487,7 +488,6 @@ function journalDetail(id){
  detail.innerHTML='<div class="closebar"><button type="button" class="button alt" data-action="close">Cerrar cuaderno</button></div>'+
  '<article class="journal-detail" aria-labelledby="ficha-titulo">'+
  '<header class="journal-chapter"><p class="journal-chapter-meta">'+esc(part.title)+' · '+esc(chapter.activity)+'</p><h2 id="ficha-titulo" tabindex="-1">'+esc(chapter.title)+'</h2></header>'+
- journalImage(chapter.id)+
  '<div class="journal-prose">'+journalNarrative(chapter)+
  '<p class="journal-original">'+ext(chapter.url,'Leer la descripción completa en Wikiloc')+'</p></div>'+
  '<nav class="journal-pagination" aria-label="Pasar página del cuaderno">'+chapterButton(previous,'Anterior')+

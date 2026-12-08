@@ -4,7 +4,6 @@ import {overnightOptions} from './overnight.js';
 import {droneInfo} from './drone.js';
 import {journalParts} from './cuaderno.js';
 import {morePlaces,foodTowns} from './locales.js';
-import {newPlacePhotos} from './place-photos.js';
 
 const $=(s,root=document)=>root.querySelector(s);
 const main=$('main'),nav=$('#nav'),dialog=$('#ficha'),detail=$('#ficha-contenido');
@@ -81,7 +80,6 @@ const restaurants={
  panticosa:['Tango Fusion Restorante',4.9,'Panticosa','https://rutaculinaria.com/restaurante-en-pueblo-panticosa-tango-fusion-restorante-15684','Propuesta de cocina fusión en el pueblo de Panticosa.']
 };
 const placePhotos={
- ...newPlacePhotos,
  "La Buena Miga":["https://img3.restaurantguru.com/w550/h367/rfc1-La-Buena-Miga-Corner-Heladeria-Regma-design-2025-07.jpg", "https://es.restaurantguru.com/La-Buena-Miga-Moralzarzal", "Foto de La Buena Miga"],
  "Paco Pastel · Zaburdón":["https://img.restaurantguru.com/w550/h367/r078-Paco-Pastel-interior-2023-12.jpg", "https://es.restaurantguru.com/Pasteleria-Paco-Pastel-San-Lorenzo-de-El-Escorial", "Foto de Paco Pastel · Zaburdón"],
  "Casa Helio":["https://img4.restaurantguru.com/w550/h367/r4f9-Restaurante-Helio-horario-de-reservas-de-Miercoles-a-Domingo-de-10-00-a-20-00-interior.jpg", "https://es.restaurantguru.com/Helio-Cercedilla", "Foto de Casa Helio"],
@@ -213,51 +211,38 @@ function fitMood(r,mood){
  if(mood==='Con vistas')return r.scenic||['g3','g5','g6','g7','g8','rb2','rb3','rb4','r3','r6','r15','r16','r18','r19','cl1','cl2'].includes(r.id);
  return true;
 }
-function finderMatches(filters){
- return data.routes.filter(r=>(!filters.activity||r.activity===filters.activity)&&
-  inZone(r,filters.region,filters.subregion)&&fitMood(r,filters.mood));
-}
-const proposalSize=3;
-const finderFilterOptions={
- activity:[activities,'Cualquiera'],
- region:[regions,'Todas las zonas'],
- subregion:[null,'Todas las subzonas'],
- mood:[moods,'Lo que salga']
-};
-function finderSelection(key,value){
- return {...criteria,[key]:value,...(key==='region'&&{subregion:''})};
-}
-function finderOptions(key){
- const [values,all]=finderFilterOptions[key];
- if(key==='subregion'&&!criteria.region)return options([],'','Elige primero una zona principal');
- return options([],criteria[key],all)+(values||zones[criteria.region]).map(value=>{
-  const count=finderMatches(finderSelection(key,value)).length;
-  const unavailable=count<proposalSize;
-  const suffix=unavailable?' · '+count+(count===1?' ruta':' rutas'):'';
-  return '<option value="'+esc(value)+'" '+(criteria[key]===value?'selected ':'')+(unavailable?'disabled':'')+'>'+esc(value+suffix)+'</option>';
- }).join('');
-}
 function suggest(){
- const eligible=finderMatches(criteria);
+ const hasActivity=r=>!criteria.activity||r.activity===criteria.activity;
+ const hasMood=r=>fitMood(r,criteria.mood);
+ const eligible=data.routes.filter(r=>hasActivity(r)&&inZone(r,criteria.region,criteria.subregion)&&hasMood(r));
  const unseen=eligible.filter(r=>!seen.includes(r.id));
- const pick=shuffle(unseen).slice(0,proposalSize);
- if(pick.length<proposalSize){
+ const pick=shuffle(unseen).slice(0,3);
+ if(pick.length<3){
   const remaining=eligible.filter(r=>!pick.includes(r));
-  pick.push(...shuffle(remaining).slice(0,proposalSize-pick.length));
+  pick.push(...shuffle(remaining).slice(0,3-pick.length));
   seen=[];
  }
  seen.push(...pick.map(r=>r.id));
- $('#suggestions').innerHTML=pick.length?grid(pick.map(card).join('')):'<p class="panel">No hay rutas que cumplan todos los filtros.</p>';
- $('[data-action="suggest"]').disabled=eligible.length<=proposalSize;
+ const alternatives=pick.length<3?data.routes.filter(r=>!pick.includes(r)).map(route=>{
+  const differences=[];
+  if(!hasActivity(route))differences.push(route.activity);
+  if(!hasMood(route))differences.push(criteria.mood===shortRouteMood?
+   (routeDurationMinutes(route)===null?'duración sin estimar':'duración de 4 h o más'):'otro tipo de ruta');
+  if(!inZone(route,criteria.region,criteria.subregion))differences.push(route.subzones[0]||route.region);
+  const priority=(hasActivity(route)?0:16)+(hasMood(route)?0:8)+(inZone(route,criteria.region,criteria.subregion)?0:route.region===criteria.region?2:4);
+  return {route,differences,priority};
+ }).sort((a,b)=>a.priority-b.priority).slice(0,3-pick.length):[];
+ const matches=pick.length?grid(pick.map(card).join('')):'<p class="panel">No hay rutas que cumplan todos los filtros.</p>';
+ const extra=alternatives.length?'<div class="results-head"><h3>Alternativas con filtros distintos</h3></div>'+
+  grid(alternatives.map(({route,differences})=>'<div><p class="small">'+esc(differences.join(' · '))+'</p>'+card(route)+'</div>').join('')):'';
+ $('#suggestions').innerHTML=matches+extra;
  watchWeather();
 }
 function finder(){
- return section('<div class="panel"><div class="filters"><label>Actividad<select id="activity">'+finderOptions('activity')+'</select></label>'+
- '<label>Zona principal<select id="region">'+finderOptions('region')+'</select></label>'+
- '<label>Subzona<select id="subregion" '+(criteria.region?'':'disabled')+'>'+finderOptions('subregion')+'</select></label>'+
- '<label>Lo que te apetece<select id="mood">'+finderOptions('mood')+'</select></label><label>Fecha de salida<input type="date" id="day" value="'+esc(criteria.day)+'" min="'+localDate()+'" max="'+localDate(9)+'"></label></div>'+
- '<p class="small">Las opciones con menos de tres rutas quedan desactivadas. Cambia otro filtro para ver más opciones.</p>'+
- '<p class="small">"Con gente que llora" reúne rutas fáciles. "Menos de 4 h" usa el tiempo de la ficha o una estimación por distancia y desnivel.</p></div>'+
+ return section('<div class="panel"><div class="filters"><label>Actividad<select id="activity">'+options(activities,criteria.activity,'Cualquiera')+'</select></label>'+
+ '<label>Zona principal<select id="region">'+options(regions,criteria.region,'Todas las zonas')+'</select></label>'+subzoneField('subregion',criteria.region,criteria.subregion)+
+ '<label>Lo que te apetece<select id="mood">'+options(moods,criteria.mood,'Lo que salga')+'</select></label><label>Fecha de salida<input type="date" id="day" value="'+esc(criteria.day)+'" min="'+localDate()+'" max="'+localDate(9)+'"></label></div>'+
+ '<p class="small">"Con gente que llora" reúne rutas fáciles. "Menos de 4 h" usa el tiempo de la ficha o una estimación a partir de la distancia y el desnivel. El tiempo real depende del ritmo del grupo y del terreno.</p></div>'+
  '<div class="results-head"><h2>Rutas propuestas</h2><button class="button" data-action="suggest">Hazme otra propuesta</button></div><div id="suggestions" aria-live="polite"></div>');
 }
 const mapQuery=s=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(s);
@@ -270,7 +255,7 @@ function restaurantCard(title,[name,rating,town,source,summary],r){
  const directions='https://www.google.com/maps/dir/?api=1&destination='+encodeURIComponent(name+' '+town)+(coords?'&origin='+encodeURIComponent(coords)+'&travelmode=driving':'');
  const image=placePhotos[name];
  const preview=placeImage(image,550,309);
- return '<article class="panel">'+preview+'<p class="eyebrow">'+title+'</p>'+illustratedHeading('h3',name,title==='Cafetería'?'taza':null,42)+'<p>★ '+val(rating)+'/5 en Google · '+esc(town)+'</p><p>'+esc(summary)+'</p><div class="actions">'+ext(mapQuery(name+' '+town),image?'Ver en Google Maps':'Ver fotos en Google Maps')+' '+ext(directions,'Cómo llegar')+' '+ext(source,'Fuente de la valoración')+' '+photoCredit(image)+'</div></article>';
+ return '<article class="panel">'+preview+'<p class="eyebrow">'+title+'</p>'+illustratedHeading('h3',name,title==='Cafetería'?'taza':null,42)+'<p>★ '+val(rating)+'/5 en Google · '+esc(town)+'</p><p>'+esc(summary)+'</p><div class="actions">'+ext(mapQuery(name+' '+town),'Ver en Google Maps')+' '+ext(directions,'Cómo llegar')+' '+ext(source,'Fuente de la valoración')+' '+photoCredit(image)+'</div></article>';
 }
 function placeListItem([name,rating,town,source,summary],icon){
  const image=placePhotos[name];
@@ -279,7 +264,7 @@ function placeListItem([name,rating,town,source,summary],icon){
  placeImage(image,96,76)+fabric(icon,42)+'</a>'+
  '<div class="place-list-copy"><p class="place-name">'+ext(map,name)+'</p>'+
  '<p class="small">'+esc(town)+' · ★ '+val(rating)+'/5 en Google</p>'+(summary?'<p>'+esc(summary)+'</p>':'')+
- '<p class="small place-credit">'+ext(source,'Fuente de la nota')+' · '+(image?photoCredit(image):ext(map,'Ver fotos en Google Maps'))+'</p></div></li>';
+ '<p class="small place-credit">'+ext(source,'Fuente de la nota')+(image?' · '+photoCredit(image):'')+'</p></div></li>';
 }
 function areaPlaces(region,subregion,open=false){
  const eligible=plans.filter(([id])=>inZone(get(id),region,subregion));
@@ -470,12 +455,11 @@ function journal(){
  '<p class="small journal-editorial">Nuestras crónicas de Wikiloc, con escenas ilustradas en fieltro. Consulta el track original y las condiciones antes de salir.</p>'+
  '<div id="journal-results">'+journalCards()+'</div>');
 }
-function journalNarrative({story,moments}){
+function journalNarrative({story,moment}){
  const blocks=story.split(/\n\s*\n/);
- const figures=moments.map(({image,caption,after})=>[after,'<figure class="journal-moment">'+
-  journalImage(image)+'<figcaption>'+esc(caption)+'</figcaption></figure>']);
+ const illustration='<figure class="journal-moment">'+journalImage(moment.image)+'<figcaption>'+esc(moment.caption)+'</figcaption></figure>';
  return blocks.map((block,i)=>'<p class="journal-original-paragraph">'+esc(block)+'</p>'+
-  figures.filter(([after])=>after===i).map(([,figure])=>figure).join('')).join('');
+  (i===moment.after?illustration:'')).join('');
 }
 function journalDetail(id){
  const entry=journalIndex.get(id);
@@ -488,6 +472,7 @@ function journalDetail(id){
  detail.innerHTML='<div class="closebar"><button type="button" class="button alt" data-action="close">Cerrar cuaderno</button></div>'+
  '<article class="journal-detail" aria-labelledby="ficha-titulo">'+
  '<header class="journal-chapter"><p class="journal-chapter-meta">'+esc(part.title)+' · '+esc(chapter.activity)+'</p><h2 id="ficha-titulo" tabindex="-1">'+esc(chapter.title)+'</h2></header>'+
+ journalImage(chapter.id)+
  '<div class="journal-prose">'+journalNarrative(chapter)+
  '<p class="journal-original">'+ext(chapter.url,'Leer la descripción completa en Wikiloc')+'</p></div>'+
  '<nav class="journal-pagination" aria-label="Pasar página del cuaderno">'+chapterButton(previous,'Anterior')+
@@ -497,7 +482,7 @@ function journalDetail(id){
  dialog.scrollTop=0;
 }
 function credits(){
- return section('<h2>Fuentes de la web</h2><p>Previsión por coordenadas de '+ext('https://open-meteo.com/','Open-Meteo')+'. Avisos y boletines de '+ext(aemet,'AEMET')+' y del '+ext(aragon[1],aragon[0])+'. Track y detalles en las reseñas enlazadas. Contorno del mapa de '+ext('https://www.naturalearthdata.com/','Natural Earth')+'.</p><h2>Fotografías</h2><p>Las tarjetas muestran portadas de Wikiloc y fotos del entorno. Encuadres adaptados.</p><ul>'+data.routes.map(r=>r.photo).filter((p,i,all)=>p&&all.findIndex(x=>x?.file===p.file)===i).map(p=>'<li>'+ext(p.source,p.ownCover?'Portada de Wikiloc · '+p.label:p.label)+' · '+esc(p.artist)+(p.license?' · '+(p.licenseUrl?ext(p.licenseUrl,p.license):esc(p.license)):'')+'</li>').join('')+'</ul>');
+ return section('<h2>Fuentes de la web</h2><p>Previsión por coordenadas de '+ext('https://open-meteo.com/','Open-Meteo')+'. Avisos y boletines de '+ext(aemet,'AEMET')+' y del '+ext(aragon[1],aragon[0])+'. Track y detalles en las reseñas enlazadas. Contorno del mapa de '+ext('https://www.naturalearthdata.com/','Natural Earth')+'.</p><h2>Fotografías</h2><p>Las tarjetas muestran portadas de Wikiloc y fotos del entorno. Encuadres adaptados.</p><ul>'+data.routes.map(r=>r.photo).filter((p,i,all)=>p&&all.findIndex(x=>x?.file===p.file)===i).map(p=>'<li>'+ext(p.source,p.ownCover?'Portada de Wikiloc · '+p.label:p.label)+' · '+esc(p.artist)+(p.licenseUrl?' · '+ext(p.licenseUrl,p.license):'')+'</li>').join('')+'</ul>');
 }
 function render(){
  observer?.disconnect();
@@ -631,19 +616,14 @@ document.addEventListener('submit',e=>{
 });
 document.addEventListener('change',e=>{
  const target=e.target;
- if(Object.hasOwn(finderFilterOptions,target.id)){
-  const next=finderSelection(target.id,target.value);
-  if(finderMatches(next).length>=proposalSize){
-   criteria=next;
-   for(const key of Object.keys(finderFilterOptions))$('#'+key).innerHTML=finderOptions(key);
-   $('#subregion').disabled=!criteria.region;
-   seen=[];suggest();
-  }else{
-   target.value=criteria[target.id];
+ if(['activity','region','subregion','mood','day'].includes(target.id)){
+  criteria[target.id]=target.value;
+  if(target.id==='region'){
+   criteria.subregion='';
+   const control=$('#subregion');
+   control.innerHTML=options(zones[criteria.region]||[],'',criteria.region?'Todas las subzonas':'Elige primero una zona principal');
+   control.disabled=!criteria.region;
   }
- }
- if(target.id==='day'){
-  criteria.day=target.value;
   seen=[];suggest();
  }
  if(['rich-activity','rich-region','rich-subregion'].includes(target.id)){

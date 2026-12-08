@@ -139,7 +139,7 @@ footer{padding:2rem 0;background:var(--green);color:white;margin-top:2rem}footer
 .journal-prose{margin-inline:auto;max-width:62ch;padding:clamp(1rem,5vw,2rem);font:clamp(1.22rem,2.8vw,1.4rem)/1.75 Georgia,serif;color:#2c352d}
 .journal-original{margin:0;font: .9rem/1.5 system-ui,sans-serif;color:#526250}
 .journal-pagination{display:flex;align-items:center;justify-content:space-between;gap:.45rem;margin:0 clamp(1rem,5vw,2rem);padding:1rem 0;border-top:1px solid #e6deca}
-.journal-pagination .button:disabled,.button[data-action="suggest"]:disabled{opacity:.55;cursor:default}
+.journal-pagination .button:disabled{opacity:.55;cursor:default}
 @media(max-width:480px){.journal-pagination .button{padding-inline:.65rem}}
 .journal-home{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1rem,4vw,3rem);align-items:center;padding:clamp(.8rem,3vw,1.8rem);border:1px solid var(--line);border-radius:1rem;background:#e8efe2}
 .journal-home h2{font-size:clamp(1.9rem,4vw,3.55rem)}
@@ -186,5 +186,5 @@ footer{padding:2rem 0;background:var(--green);color:white;margin-top:2rem}footer
 
 .journal-original-paragraph{white-space:pre-wrap;overflow-wrap:anywhere}
 .journal-moment{margin:1.55rem 0 1.65rem}
-.journal-moment img{width:min(100%,560px);height:auto;aspect-ratio:auto;margin-inline:auto;border-radius:.65rem}
+.journal-moment img{width:min(100%,500px);height:auto;aspect-ratio:1;margin-inline:auto;border-radius:.65rem}
 .journal-moment figcaption{max-width:49ch;margin:.5rem auto 0;text-align:center;color:#526250;font:.9rem/1.45 system-ui,sans-serif}

@@ -1,15 +1,16 @@
+import {english} from './i18n.js';
 const source='https://static-aludes.aragon.es/bulletins/latest/ES-AR_es_CAAMLv6.json';
 export const aragon=['Centro de Aludes de Aragón','https://aludes.aragon.es/'];
-const ratings={low:'1 · Débil',moderate:'2 · Limitado',considerable:'3 · Notable',high:'4 · Fuerte',very_high:'5 · Muy fuerte',no_snow:'Sin nieve según el boletín'};
-const problems={new_snow:'Nieve reciente',wind_slab:'Placas de viento',persistent_weak_layers:'Capas débiles persistentes',wet_snow:'Nieve húmeda',gliding_snow:'Deslizamientos basales',cornices:'Cornisas'};
-const periods={all_day:'Todo el día',earlier:'Primera parte del día',later:'Segunda parte del día',am:'Mañana',pm:'Tarde'};
-const aspects={N:'N',NE:'NE',E:'E',SE:'SE',S:'S',SW:'SO',W:'O',NW:'NO'};
+const ratings=english?{low:'1 · Low',moderate:'2 · Moderate',considerable:'3 · Considerable',high:'4 · High',very_high:'5 · Very high',no_snow:'No snow reported'}:{low:'1 · Débil',moderate:'2 · Limitado',considerable:'3 · Notable',high:'4 · Fuerte',very_high:'5 · Muy fuerte',no_snow:'Sin nieve según el boletín'};
+const problems=english?{new_snow:'New snow',wind_slab:'Wind slab',persistent_weak_layers:'Persistent weak layers',wet_snow:'Wet snow',gliding_snow:'Gliding snow',cornices:'Cornices'}:{new_snow:'Nieve reciente',wind_slab:'Placas de viento',persistent_weak_layers:'Capas débiles persistentes',wet_snow:'Nieve húmeda',gliding_snow:'Deslizamientos basales',cornices:'Cornisas'};
+const periods=english?{all_day:'All day',earlier:'Early in the day',later:'Later in the day',am:'Morning',pm:'Afternoon'}:{all_day:'Todo el día',earlier:'Primera parte del día',later:'Segunda parte del día',am:'Mañana',pm:'Tarde'};
+const aspects=english?{N:'N',NE:'NE',E:'E',SE:'SE',S:'S',SW:'SW',W:'W',NW:'NW'}:{N:'N',NE:'NE',E:'E',SE:'SE',S:'S',SW:'SO',W:'O',NW:'NO'};
 function altitude(e){
  const bound=x=>/^-?\d+(?:\.\d+)?$/.test(String(x??''))?Number(x):null;
  const low=bound(e?.lowerBound),high=bound(e?.upperBound);
  if(low!==null&&high!==null)return low+'–'+high+' m';
- if(low!==null)return 'Desde '+low+' m';
- if(high!==null)return 'Hasta '+high+' m';
+ if(low!==null)return (english?'From ':'Desde ')+low+' m';
+ if(high!==null)return (english?'Up to ':'Hasta ')+high+' m';
  return '';
 }
 let cached,expires=0,pending;

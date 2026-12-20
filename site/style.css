@@ -188,3 +188,10 @@ footer{padding:2rem 0;background:var(--green);color:white;margin-top:2rem}footer
 .journal-moment{margin:1.55rem 0 1.65rem}
 .journal-moment img{width:min(100%,500px);height:auto;aspect-ratio:1;margin-inline:auto;border-radius:.65rem}
 .journal-moment figcaption{max-width:49ch;margin:.5rem auto 0;text-align:center;color:#526250;font:.9rem/1.45 system-ui,sans-serif}
+
+/* Language switch belongs to the masthead, separate from section navigation. */
+header > .top {display:flex; align-items:center; justify-content:space-between; gap:.6rem;}
+.language-switch {display:flex; align-items:center; gap:.35rem; white-space:nowrap; font-size:.875rem;}
+.language-switch a {color:inherit; border-radius:.35rem; line-height:1.15; padding:.45rem .3rem; text-decoration:none;}
+.language-switch a[aria-current="true"] {font-weight:750; text-decoration:underline; text-underline-offset:.25em;}
+.language-switch a:focus-visible {outline:2px solid currentColor; outline-offset:2px;}

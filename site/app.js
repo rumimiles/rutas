@@ -1,3 +1,4 @@
+import {english, locale, tr} from './i18n.js';
 import {forecast,localDate,fmtDate,weatherSymbol,nightMinimum,val} from './weather.js';
 import {bulletin,aragon} from './snow.js';
 import {overnightOptions} from './overnight.js';
@@ -341,7 +342,8 @@ function explore(){
  const order=new Map([...new Set(exact)].map((id,i)=>[id,i]));
  const matches=data.routes.filter(route=>{
   if(!exploreQuery)return inZone(route,r,exploreSubregion);
-  const searchText=searchWords([route.name,route.zone,route.region,route.country,...route.subzones,route.activity].join(' ')).join(' ');
+  const terms=[route.name,route.zone,route.region,route.country,...route.subzones,route.activity];
+  const searchText=searchWords(terms.concat(english?terms.map(tr):[]).join(' ')).join(' ');
   return words.every(word=>searchText.includes(word));
  });
  const hasMedals=matches.some(isMedal);
@@ -455,11 +457,16 @@ function journal(){
  '<p class="small journal-editorial">Nuestras crónicas de Wikiloc, con escenas ilustradas en fieltro. Consulta el track original y las condiciones antes de salir.</p>'+
  '<div id="journal-results">'+journalCards()+'</div>');
 }
-function journalNarrative({story,moment}){
+function journalNarrative({id,story,moment,moments}){
  const blocks=story.split(/\n\s*\n/);
- const illustration='<figure class="journal-moment">'+journalImage(moment.image)+'<figcaption>'+esc(moment.caption)+'</figcaption></figure>';
- return blocks.map((block,i)=>'<p class="journal-original-paragraph">'+esc(block)+'</p>'+
-  (i===moment.after?illustration:'')).join('');
+ const images=Array.isArray(moments)?moments:moment?[moment]:[];
+ const authoredEnglish=english&&id==='wk225756130'&&blocks[5]?.trim()==='ENGLISH'&&blocks[30]?.trim()==='ESPAÑOL';
+ return blocks.map((block,i)=>{
+  if(authoredEnglish && i!==1 && (i<6 || i>=30))return '';
+  const shown=authoredEnglish?[...images.filter(image=>image.after===i),...(i===29?images.filter(image=>image.after>=30):[])]:images.filter(image=>image.after===i);
+  return '<p class="journal-original-paragraph"'+(authoredEnglish?' translate="no"':'')+'>'+esc(block)+'</p>'+
+   shown.map(image=>'<figure class="journal-moment">'+journalImage(image.image)+'<figcaption>'+esc(image.caption)+'</figcaption></figure>').join('');
+ }).join('');
 }
 function journalDetail(id){
  const entry=journalIndex.get(id);
@@ -504,7 +511,7 @@ function weatherLabel(min,max,gust){
  if(min<=0)factors.push(min<=-6?'temperatura muy baja':'temperatura baja');
  if(max>=27)factors.push(max>=32?'calor intenso':'temperatura alta');
  if(gust>=35)factors.push(gust>=55?'rachas fuertes de viento':'rachas de viento');
- const reason=factors.length?new Intl.ListFormat('es').format(factors):'temperatura y viento favorables';
+ const reason=factors.length?new Intl.ListFormat(locale).format(factors.map(tr)):tr('temperatura y viento favorables');
  return [['green','yellow','orange','red'][level],label,reason[0].toUpperCase()+reason.slice(1)];
 }
 function watchWeather(){
@@ -562,8 +569,8 @@ function showVivac(low,pointLabel){
  const badge=$('#vivac-badge',detail),detailText=$('#vivac',detail);
  const target=vivacLabel(low);
  badge.className='signal '+(target?.color||'neutral');
- badge.textContent=target?'Confort del saco ≤ '+val(target.comfort,' °C'):'Confort sin datos';
- detailText.textContent=target?'Mínima del modelo entre las 20:00 y las 08:00: '+val(low,' °C')+' en '+pointLabel+'. La etiqueta añade 3 °C de margen orientativo y redondea hacia abajo. Comprueba la cota, el viento y el aislamiento de la esterilla en el lugar exacto.':'Sin mínima nocturna disponible para este punto y fecha.';
+ badge.textContent=target?(english?'Sleeping bag comfort rating ≤ ':'Confort del saco ≤ ')+val(target.comfort,' °C'):'Confort sin datos';
+ detailText.textContent=target&&english?'Modelled low between 20:00 and 08:00: '+val(low,' °C')+' at '+tr(pointLabel)+'. The suggested rating adds a 3 °C allowance and rounds down. Check altitude, wind and sleeping mat insulation at your exact location.':target?'Mínima del modelo entre las 20:00 y las 08:00: '+val(low,' °C')+' en '+pointLabel+'. La etiqueta añade 3 °C de margen orientativo y redondea hacia abajo. Comprueba la cota, el viento y el aislamiento de la esterilla en el lugar exacto.':'Sin mínima nocturna disponible para este punto y fecha.';
 }
 const snowColor=level=>level===1?'green':level===2?'yellow':level>=3?'red':'neutral';
 async function snowRisk(r,node){
@@ -577,7 +584,7 @@ async function snowRisk(r,node){
   if(!node.isConnected)return;
   if(!b){node.textContent='Sin boletín vigente para este sector.';return;}
   node.innerHTML='<span class="snow-signals">'+b.danger.map(x=>'<span class="signal '+snowColor(x.level)+'">'+esc(x.label)+'</span>').join('')+'</span>'+
-   '<span class="small snow-valid">'+esc(b.zone)+' · Válido hasta '+esc(new Date(b.valid.endTime).toLocaleString('es-ES',{timeZone:'Europe/Madrid'}))+'</span>';
+   '<span class="small snow-valid">'+esc(b.zone)+' · Válido hasta '+esc(new Date(b.valid.endTime).toLocaleString(locale,{timeZone:'Europe/Madrid'}))+'</span>';
  }catch{node.textContent='Boletín automático no disponible. Abre la fuente oficial.';}
 }
 function dronePanel(r){

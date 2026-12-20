@@ -1,3 +1,4 @@
+import {locale} from './i18n.js';
 export const official = {
  España:{weather:['AEMET · Pirineo Aragonés','https://www.aemet.es/es/eltiempo/prediccion/montana?p=arn1&w='],snow:['AEMET · BPA Pirineo Aragonés','https://www.aemet.es/documentos/es/eltiempo/prediccion/montana/boletin_peligro_aludes/BPA_PirineoAragones.pdf'],uas:['ENAIRE Drones','https://drones.enaire.es/']},
  Francia:{weather:['Météo-France · Pirineos','https://meteofrance.com/meteo-montagne/pyrenees'],snow:['Météo-France · BERA (seleccionar Aspe–Ossau)','https://meteofrance.com/meteo-montagne/pyrenees'],uas:['Géoportail · Restricciones UAS','https://www.service-public.gouv.fr/particuliers/vosdroits/R51382']},
@@ -33,7 +34,7 @@ export function localDate(offset=0,timeZone='Europe/Madrid') {
  const date=new Date(today+'T12:00Z');date.setUTCDate(date.getUTCDate()+offset);
  return date.toISOString().slice(0,10);
 }
-export const fmtDate=(date)=>new Intl.DateTimeFormat('es-ES',{weekday:'short',day:'numeric',month:'short',timeZone:'UTC'}).format(new Date(date+'T12:00Z'));
+export const fmtDate=(date)=>new Intl.DateTimeFormat(locale,{weekday:'short',day:'numeric',month:'short',timeZone:'UTC'}).format(new Date(date+'T12:00Z'));
 export const val=(x,unit='')=>Number.isFinite(x)?new Intl.NumberFormat('es-ES',{maximumFractionDigits:1}).format(x)+unit:'—';
 export function droneHours(data,day,drone) {
  const h=data.hourly;

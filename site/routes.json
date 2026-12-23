@@ -2801,7 +2801,16 @@
       "description": "La clásica de la Renclusa, el Portillón Superior y el Paso de Mahoma. La presencia de nieve, hielo y pasos expuestos exige experiencia alpina.",
       "scenic": true,
       "exploreOnly": true,
-      "medal": true
+      "medal": true,
+      "photo": {
+        "file": "r15.webp",
+        "label": "Aneto y cascada de Aigualluts",
+        "artist": "Miguel303xm",
+        "source": "https://commons.wikimedia.org/wiki/File:Cascada_Aigualluts_y_Aneto.JPG",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "referencePhoto": true
+      }
     },
     {
       "id": "wk85257223",
@@ -3205,7 +3214,16 @@
       "scenic": true,
       "exploreOnly": true,
       "medal": true,
-      "snow": "https://aineva.it/bollettini/"
+      "snow": "https://aineva.it/bollettini/",
+      "photo": {
+        "file": "r22.webp",
+        "label": "Lago di Sorapiss",
+        "artist": "kallerna",
+        "source": "https://commons.wikimedia.org/wiki/File:Lago_di_Sorapis_1.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "referencePhoto": true
+      }
     },
     {
       "id": "wk27831586",
@@ -3286,7 +3304,16 @@
       "scenic": true,
       "exploreOnly": true,
       "medal": true,
-      "snow": "https://aineva.it/bollettini/"
+      "snow": "https://aineva.it/bollettini/",
+      "photo": {
+        "file": "r27.webp",
+        "label": "Ferrata Tridentina",
+        "artist": "Llorenzi",
+        "source": "https://commons.wikimedia.org/wiki/File:FerrataTridentina12.JPG",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "referencePhoto": true
+      }
     },
     {
       "id": "wk293441315",
@@ -3739,7 +3766,16 @@
       "description": "Ascensión por el refugio de la Renclusa hacia la cumbre de la Maladeta. Itinerario alpino con terreno glaciar y pendiente fuerte.",
       "scenic": true,
       "exploreOnly": true,
-      "medal": true
+      "medal": true,
+      "photo": {
+        "file": "r12.webp",
+        "label": "Macizo de la Maladeta",
+        "artist": "Faras",
+        "source": "https://commons.wikimedia.org/wiki/File:Macizo_de_la_Maladeta.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "referencePhoto": true
+      }
     },
     {
       "id": "wk144041687",
@@ -4077,7 +4113,16 @@
       "description": "Ascensión técnica al Midi d’Ossau por las chimeneas de su vía normal desde Pombie. Revisa el trazado exacto y el descenso en la reseña.",
       "scenic": true,
       "exploreOnly": true,
-      "medal": true
+      "medal": true,
+      "photo": {
+        "file": "r3.webp",
+        "label": "Cara sur del Peyreget y del Midi d’Ossau",
+        "artist": "JM Fumeau from Bearn, France",
+        "source": "https://commons.wikimedia.org/wiki/File:La_star_du_Pic_(9495225694).jpg",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "referencePhoto": true
+      }
     },
     {
       "id": "wk7440595",
@@ -4615,7 +4660,16 @@
       "scenic": true,
       "exploreOnly": true,
       "medal": true,
-      "snow": "https://aineva.it/bollettini/"
+      "snow": "https://aineva.it/bollettini/",
+      "photo": {
+        "file": "r41.webp",
+        "label": "El Vallon del Piz Boè",
+        "artist": "Adrians93",
+        "source": "https://commons.wikimedia.org/wiki/File:Il_Vallon_in_cima_al_Bo%C3%A8.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "referencePhoto": true
+      }
     },
     {
       "id": "wk80847166",
@@ -4642,7 +4696,16 @@
       "scenic": true,
       "exploreOnly": true,
       "medal": true,
-      "snow": "https://aineva.it/bollettini/"
+      "snow": "https://aineva.it/bollettini/",
+      "photo": {
+        "file": "r28.webp",
+        "label": "Punta Serauta, Marmolada",
+        "artist": "kallerna",
+        "source": "https://commons.wikimedia.org/wiki/File:Punta_Serauta_-_Serautagrat_mit_Forcella_Serauta_-_Sasso_delle_Undici_(Undicigrat)_-_Marmolada_from_Porta_Vescovo_(cropped).jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "referencePhoto": true
+      }
     },
     {
       "id": "wk222203912",
@@ -4696,7 +4759,16 @@
       "scenic": true,
       "exploreOnly": true,
       "medal": true,
-      "snow": "https://aineva.it/bollettini/"
+      "snow": "https://aineva.it/bollettini/",
+      "photo": {
+        "file": "r21.webp",
+        "label": "Lago Federa",
+        "artist": "Julius Silver",
+        "source": "https://commons.wikimedia.org/wiki/File:Lago_federa.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "referencePhoto": true
+      }
     },
     {
       "id": "wk179284008",
@@ -4750,7 +4822,16 @@
       "scenic": true,
       "exploreOnly": true,
       "medal": true,
-      "snow": "https://aineva.it/bollettini/"
+      "snow": "https://aineva.it/bollettini/",
+      "photo": {
+        "file": "r23.webp",
+        "label": "Macizo del Sassolungo",
+        "artist": "Marco Slavazza",
+        "source": "https://commons.wikimedia.org/wiki/File:Sassolungo_visto_dalla_cima_del_Sass_Pordoi.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "referencePhoto": true
+      }
     },
     {
       "id": "wk225545088",
@@ -4934,7 +5015,16 @@
       "description": "Ascensión por el entorno de la Canalona a Peña Vieja. Consulta la reseña para organizar el regreso del track lineal.",
       "scenic": true,
       "exploreOnly": true,
-      "medal": true
+      "medal": true,
+      "photo": {
+        "file": "wk29603244-zona.webp",
+        "label": "Circo de Fuente Dé",
+        "artist": "Javiersanchezechevarria",
+        "source": "https://commons.wikimedia.org/wiki/File:Parque_nacional_de_Picos_de_Europa_-_Fuente_D%C3%A9.png",
+        "license": "CC BY-SA 3.0 es",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en",
+        "referencePhoto": true
+      }
     },
     {
       "id": "wk281681288",
@@ -5418,7 +5508,16 @@
       "gain": 262,
       "difficulty": "Fácil",
       "description": "Itinerario circular. Consulta los puntos de paso en el track.",
-      "scenic": true
+      "scenic": true,
+      "photo": {
+        "file": "wk30760274-hq.webp",
+        "label": "Selva de Irati",
+        "artist": "Pacodonderis",
+        "source": "https://commons.wikimedia.org/wiki/File:SELVA_DE_IRATI_5.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "referencePhoto": true
+      }
     },
     {
       "id": "wk40554917",
@@ -5442,7 +5541,16 @@
       "gain": 307,
       "difficulty": "Fácil",
       "description": "Itinerario circular. Consulta los puntos de paso en el track.",
-      "scenic": true
+      "scenic": true,
+      "photo": {
+        "file": "wk30760274-hq.webp",
+        "label": "Selva de Irati",
+        "artist": "Pacodonderis",
+        "source": "https://commons.wikimedia.org/wiki/File:SELVA_DE_IRATI_5.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "referencePhoto": true
+      }
     },
     {
       "id": "wk281156643",
@@ -5610,7 +5718,16 @@
       "gain": 517,
       "difficulty": "Moderada",
       "description": "Itinerario circular. Consulta los puntos de paso en el track.",
-      "scenic": true
+      "scenic": true,
+      "photo": {
+        "file": "wk40551631-hq.webp",
+        "label": "Capileira y barranco del Poqueira",
+        "artist": "José Luis Filpo Cabana",
+        "source": "https://commons.wikimedia.org/wiki/File:Barranco_del_Poqueira._Capileira.jpg",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "referencePhoto": true
+      }
     },
     {
       "id": "wk186648340",
@@ -5634,7 +5751,16 @@
       "gain": 1037,
       "difficulty": "Difícil",
       "description": "Itinerario circular. Consulta los puntos de paso en el track.",
-      "scenic": true
+      "scenic": true,
+      "photo": {
+        "file": "wk40551631-hq.webp",
+        "label": "Capileira y barranco del Poqueira",
+        "artist": "José Luis Filpo Cabana",
+        "source": "https://commons.wikimedia.org/wiki/File:Barranco_del_Poqueira._Capileira.jpg",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "referencePhoto": true
+      }
     },
     {
       "id": "wk246841667",
@@ -5658,7 +5784,16 @@
       "gain": 445,
       "difficulty": "Moderada",
       "description": "Itinerario circular. Consulta los puntos de paso en el track.",
-      "scenic": true
+      "scenic": true,
+      "photo": {
+        "file": "wk246761994-hq.webp",
+        "label": "Entorno de la Sierra de Huétor",
+        "artist": "José Antonio Huertas",
+        "source": "https://commons.wikimedia.org/wiki/File:Arboretum_de_la_Alfaguara_(Sierra_de_Hu%C3%A9tor,_Granada).jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "referencePhoto": true
+      }
     },
     {
       "id": "wk35248230",
@@ -5682,7 +5817,16 @@
       "gain": 320,
       "difficulty": "Fácil",
       "description": "Itinerario circular. Consulta los puntos de paso en el track.",
-      "scenic": true
+      "scenic": true,
+      "photo": {
+        "file": "wk246761994-hq.webp",
+        "label": "Entorno de la Sierra de Huétor",
+        "artist": "José Antonio Huertas",
+        "source": "https://commons.wikimedia.org/wiki/File:Arboretum_de_la_Alfaguara_(Sierra_de_Hu%C3%A9tor,_Granada).jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "referencePhoto": true
+      }
     },
     {
       "id": "wk21813357",
@@ -6096,7 +6240,16 @@
       "km": 5.75,
       "gain": 140,
       "difficulty": "Fácil",
-      "description": "Itinerario circular. Consulta los puntos de paso en el track."
+      "description": "Itinerario circular. Consulta los puntos de paso en el track.",
+      "photo": {
+        "file": "g5.webp",
+        "label": "Siete Picos",
+        "artist": "Jlmsaiz",
+        "source": "https://commons.wikimedia.org/wiki/File:Siete_Picos.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "referencePhoto": true
+      }
     },
     {
       "id": "wk3916167",
@@ -6119,7 +6272,16 @@
       "km": 3.49,
       "gain": 210,
       "difficulty": "Fácil",
-      "description": "Consulta el trazado publicado y la información del parque antes de salir."
+      "description": "Consulta el trazado publicado y la información del parque antes de salir.",
+      "photo": {
+        "file": "g1.webp",
+        "label": "Laguna Grande de Peñalara",
+        "artist": "Miguel303xm",
+        "source": "https://commons.wikimedia.org/wiki/File:Laguna_grande_de_Pe%C3%B1alara.JPG",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "referencePhoto": true
+      }
     },
     {
       "id": "wk4761363",
@@ -6142,7 +6304,16 @@
       "km": 6.75,
       "gain": 279,
       "difficulty": "Fácil",
-      "description": "Itinerario circular. Consulta los puntos de paso en el track."
+      "description": "Itinerario circular. Consulta los puntos de paso en el track.",
+      "photo": {
+        "file": "g1.webp",
+        "label": "Laguna Grande de Peñalara",
+        "artist": "Miguel303xm",
+        "source": "https://commons.wikimedia.org/wiki/File:Laguna_grande_de_Pe%C3%B1alara.JPG",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "referencePhoto": true
+      }
     },
     {
       "id": "wk13398450",
@@ -6165,7 +6336,16 @@
       "km": 7.41,
       "gain": 309,
       "difficulty": "Fácil",
-      "description": "Itinerario circular. Consulta los puntos de paso en el track."
+      "description": "Itinerario circular. Consulta los puntos de paso en el track.",
+      "photo": {
+        "file": "g1.webp",
+        "label": "Laguna Grande de Peñalara",
+        "artist": "Miguel303xm",
+        "source": "https://commons.wikimedia.org/wiki/File:Laguna_grande_de_Pe%C3%B1alara.JPG",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "referencePhoto": true
+      }
     },
     {
       "id": "wk268295477",
@@ -6694,7 +6874,16 @@
       "km": 3.36,
       "gain": 70,
       "difficulty": "Fácil",
-      "description": "Itinerario circular. Consulta los puntos de paso en el track."
+      "description": "Itinerario circular. Consulta los puntos de paso en el track.",
+      "photo": {
+        "file": "wk30760274-hq.webp",
+        "label": "Selva de Irati",
+        "artist": "Pacodonderis",
+        "source": "https://commons.wikimedia.org/wiki/File:SELVA_DE_IRATI_5.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "referencePhoto": true
+      }
     },
     {
       "id": "wk223375090",
@@ -6717,7 +6906,16 @@
       "km": 2.94,
       "gain": 134,
       "difficulty": "Fácil",
-      "description": "Consulta el horario y las condiciones de apertura de las pasarelas."
+      "description": "Consulta el horario y las condiciones de apertura de las pasarelas.",
+      "photo": {
+        "file": "r8.webp",
+        "label": "Balneario de Panticosa en invierno",
+        "artist": "FranchoBeltrán",
+        "source": "https://commons.wikimedia.org/wiki/File:Invierno_en_el_balneario.jpg",
+        "license": "CC BY-SA 3.0 es",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en",
+        "referencePhoto": true
+      }
     },
     {
       "id": "wk185636222",
@@ -7157,7 +7355,16 @@
       "km": 5.3,
       "gain": 224,
       "difficulty": "Fácil",
-      "description": "Itinerario de ida y vuelta. Consulta los puntos de paso en el track."
+      "description": "Itinerario de ida y vuelta. Consulta los puntos de paso en el track.",
+      "photo": {
+        "file": "wk40551631-hq.webp",
+        "label": "Capileira y barranco del Poqueira",
+        "artist": "José Luis Filpo Cabana",
+        "source": "https://commons.wikimedia.org/wiki/File:Barranco_del_Poqueira._Capileira.jpg",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "referencePhoto": true
+      }
     },
     {
       "id": "wk253635741",
@@ -7180,7 +7387,16 @@
       "km": 8.57,
       "gain": 364,
       "difficulty": "Fácil",
-      "description": "Itinerario circular. Consulta los puntos de paso en el track."
+      "description": "Itinerario circular. Consulta los puntos de paso en el track.",
+      "photo": {
+        "file": "wk246761994-hq.webp",
+        "label": "Entorno de la Sierra de Huétor",
+        "artist": "José Antonio Huertas",
+        "source": "https://commons.wikimedia.org/wiki/File:Arboretum_de_la_Alfaguara_(Sierra_de_Hu%C3%A9tor,_Granada).jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "referencePhoto": true
+      }
     },
     {
       "id": "wk270526318",
@@ -7249,7 +7465,16 @@
       "km": 8.94,
       "gain": 309,
       "difficulty": "Moderada",
-      "description": "Comprueba si se exige reserva de aparcamiento en Tejera Negra."
+      "description": "Comprueba si se exige reserva de aparcamiento en Tejera Negra.",
+      "photo": {
+        "file": "wk13419534-hq.webp",
+        "label": "Hayedo de Tejera Negra",
+        "artist": "Roman Santos from Madrid, Spain",
+        "source": "https://commons.wikimedia.org/wiki/File:Hayedo_de_Tejera_Negra_(4064400333).jpg",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "referencePhoto": true
+      }
     },
     {
       "id": "wk169650619",
@@ -7799,7 +8024,16 @@
       "gain": 356,
       "difficulty": "Moderada",
       "description": "El track empieza en altura. Consulta el acceso por remonte.",
-      "snow": "https://aineva.it/bollettini/"
+      "snow": "https://aineva.it/bollettini/",
+      "photo": {
+        "file": "r41.webp",
+        "label": "El Vallon del Piz Boè",
+        "artist": "Adrians93",
+        "source": "https://commons.wikimedia.org/wiki/File:Il_Vallon_in_cima_al_Bo%C3%A8.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "referencePhoto": true
+      }
     },
     {
       "id": "wk221315237",
@@ -7847,7 +8081,16 @@
       "gain": 373,
       "difficulty": "Fácil",
       "description": "Itinerario circular. Consulta los puntos de paso en el track.",
-      "snow": "https://aineva.it/bollettini/"
+      "snow": "https://aineva.it/bollettini/",
+      "photo": {
+        "file": "r40.webp",
+        "label": "Pisciadù y Sas da Lech desde Colfosco",
+        "artist": "Einaz80",
+        "source": "https://commons.wikimedia.org/wiki/File:Piz_Pisciad%C3%B9_e_Sas_da_Lech_da_Colfosco.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "referencePhoto": true
+      }
     },
     {
       "id": "wk287597003",
@@ -7968,6 +8211,44 @@
       "difficulty": "Fácil",
       "description": "Tramo lineal entre Passo Pordoi y Fedaia. Organiza el regreso.",
       "snow": "https://aineva.it/bollettini/"
+    },
+    {
+      "id": "wk195734914",
+      "name": "Bola del Mundo y Maliciosa desde Navacerrada",
+      "zone": "Puerto de Navacerrada",
+      "country": "España",
+      "season": "Verano",
+      "activity": "Senderismo",
+      "url": "https://es.wikiloc.com/rutas-senderismo/bola-del-mundo-y-maliciosa-desde-navacerrada-la-ruta-de-primero-de-senderismo-195734914",
+      "points": [
+        [
+          "Puerto de Navacerrada (referencia)",
+          40.788,
+          -4.004,
+          1858,
+          "https://www.parquenacionalsierraguadarrama.es/visita/poi-2/112-parking"
+        ]
+      ],
+      "km": 11.6,
+      "gain": 730,
+      "alt": 2266,
+      "duration": "4 h 18 min",
+      "difficulty": "Moderado",
+      "description": "Ida y vuelta por la pista de la Bola del Mundo y el collado del Piornal hasta la Maliciosa. Atención al viento y al hielo en altura durante el invierno.",
+      "region": "Guadarrama y alrededores",
+      "scenic": true,
+      "photo": {
+        "file": "wk195734914-mim.webp",
+        "label": "Foto original de Miriam de la ruta",
+        "artist": "MimMiller",
+        "source": "https://es.wikiloc.com/rutas-senderismo/bola-del-mundo-y-maliciosa-desde-navacerrada-la-ruta-de-primero-de-senderismo-195734914",
+        "ownCover": true
+      },
+      "subzones": [
+        "Navacerrada y La Barranca"
+      ],
+      "snow": "https://www.aemet.es/es/eltiempo/prediccion/montana/boletin_peligro_aludes",
+      "medal": true
     }
   ],
   "groups": {
@@ -7985,7 +8266,8 @@
       "wk191146705",
       "wk181925017",
       "wk182843194",
-      "wk182742059"
+      "wk182742059",
+      "wk195734914"
     ],
     "avanzado": [
       "wk184031923",
@@ -8091,7 +8373,8 @@
       "wk281681288",
       "wk290698524",
       "wk18725436",
-      "wk7108467"
+      "wk7108467",
+      "wk195734914"
     ],
     "explorarDestacadas": [
       "wk293441315",

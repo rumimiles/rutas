@@ -180,9 +180,9 @@ function routeDifficulty(r){
 }
 const weatherSlot=(r,full=false)=>'<div class="weather" data-weather="'+r.id+'"'+(full?' data-full="true"':'')+'><p>Consultando previsión…</p></div>';
 function card(r){
- return '<article class="card">'+photo(r)+'<div class="card-content"><p class="small">'+esc(r.zone)+' · '+esc(r.activity)+'</p><h3>'+esc(r.name)+'</h3>'+
+ return '<article class="card">'+photo(r)+(r.photo?.referencePhoto?'<p class="small" style="margin:.35rem .75rem 0">'+(english?'Area photo: ':'Foto del entorno: ')+esc(r.photo.label)+'</p>':'')+'<div class="card-content"><p class="small">'+esc(r.zone)+' · '+esc(r.activity)+'</p><h3>'+esc(r.name)+'</h3>'+
  (current()==='explorar'&&isMedal(r)?'<span class="medal-label">Medallero Rumimiles</span>':'')+
- '<p class="small">'+esc(metrics(r)||'Consulta las reseñas del sector')+'</p>'+routeDifficulty(r)+weatherSlot(r)+
+ '<p class="small">'+esc(metrics(r)||'Consulta las reseñas del sector')+(Number.isFinite(r.alt)?' · 🏔 '+val(r.alt,' m'):'')+'</p>'+routeDifficulty(r)+weatherSlot(r)+
  '<div class="actions"><button type="button" class="button alt" data-route="'+r.id+'">Ver ficha</button>'+
  (r.exploreOnly?ext(r.url,'Wikiloc'):'')+'</div></div></article>';
 }
@@ -503,16 +503,32 @@ function render(){
  if(key==='jugar')gameBody();
  watchWeather();
 }
-function weatherLabel(min,max,gust){
- if(![min,max,gust].every(Number.isFinite))return ['neutral','Sin datos suficientes','Previsión incompleta'];
- const level=gust>=75||min<=-12||max>=37?3:gust>=55||min<=-6||max>=32?2:gust>=35||min<=0||max>=27?1:0;
- const label=['Condiciones óptimas','Cuidadito','Cuidadito','Arriésgate bajo tu responsabilidad'][level];
+function weatherLabel(min,max,gust,d,i){
+ const code=d?.weather_code?.[i],rain=d?.precipitation_sum?.[i],snow=d?.snowfall_sum?.[i];
+ if(![min,max,gust,code,rain,snow].every(Number.isFinite))return ['neutral',english?'Not enough data':'Sin datos suficientes',english?'Incomplete forecast':'Previsión incompleta'];
+ let level=gust>=75||min<=-12||max>=37?3:gust>=55||min<=-6||max>=32?2:gust>=35||min<=0||max>=27?1:0;
  const factors=[];
- if(min<=0)factors.push(min<=-6?'temperatura muy baja':'temperatura baja');
- if(max>=27)factors.push(max>=32?'calor intenso':'temperatura alta');
- if(gust>=35)factors.push(gust>=55?'rachas fuertes de viento':'rachas de viento');
- const reason=factors.length?new Intl.ListFormat(locale).format(factors.map(tr)):tr('temperatura y viento favorables');
- return [['green','yellow','orange','red'][level],label,reason[0].toUpperCase()+reason.slice(1)];
+ const add=(es,en)=>factors.push(english?en:es);
+ if(min<=0)add((min<=-6?'Temperatura muy baja':'Temperatura baja')+' ('+val(min,' °C')+')',(min<=-6?'Very low temperature':'Low temperature')+' ('+val(min,' °C')+')');
+ if(max>=27)add('Calor ('+val(max,' °C')+')','Heat ('+val(max,' °C')+')');
+ if(gust>=35)add((gust>=75?'Viento muy fuerte':gust>=55?'Viento fuerte':'Rachas de viento')+' ('+val(gust,' km/h')+')',(gust>=75?'Very strong wind':gust>=55?'Strong wind':'Wind gusts')+' ('+val(gust,' km/h')+')');
+ if(rain>0){level=Math.max(level,1);add('Precipitación ('+val(rain,' mm')+')','Precipitation ('+val(rain,' mm')+')');}
+ if(snow>0||[71,73,75,77,85,86].includes(code)){level=Math.max(level,2);add('Nieve prevista','Snow forecast');}
+ if([45,48].includes(code)){level=Math.max(level,2);add('Niebla','Fog');}
+ if([56,57,66,67].includes(code)){level=3;add('Precipitación engelante','Freezing precipitation');}
+ if([95,96,99].includes(code)){level=3;add('Tormenta prevista','Thunderstorm forecast');}
+ const labels=english?['Favourable','Take care','Challenging conditions','At your own risk · not recommended']:['Favorable','Cuidadito','Cuidadito · condiciones exigentes','Bajo tu responsabilidad · no recomendable'];
+ const reason=factors.length?factors.join(' · '):(english?'No adverse weather indicated at the reference point':'Sin condiciones adversas destacadas en el punto de referencia');
+ return [['green','yellow','orange','red'][level],labels[level],reason];
+}
+function forecastRows(d,i){
+ const rows=[
+  ['🌡️ '+(english?'Temperature':'Temperatura'),val(d.temperature_2m_min[i],' °C')+' / '+val(d.temperature_2m_max[i],' °C')],
+  ['💧 '+(english?'Precipitation':'Precipitación'),val(d.precipitation_sum[i],' mm')+' · '+val(d.precipitation_probability_max[i],'%')],
+  ['❄️ '+(english?'Snow':'Nieve'),val(d.snowfall_sum[i],' cm')],
+  ['💨 '+(english?'Wind / gusts':'Viento / rachas'),val(d.wind_speed_10m_max[i])+' / '+val(d.wind_gusts_10m_max[i],' km/h')]
+ ];
+ return '<dl style="display:grid;gap:.45rem;margin:.5rem 0 0">'+rows.map(([k,v])=>'<div style="display:grid;grid-template-columns:1fr minmax(0,1.08fr);gap:.45rem;align-items:start"><dt style="margin:0">'+esc(k)+'</dt><dd style="margin:0;text-align:right;font-weight:700">'+esc(v)+'</dd></div>').join('')+'</dl>';
 }
 function watchWeather(){
  observer?.disconnect();
@@ -547,12 +563,11 @@ async function updateWeather(node,chosenDay){
   const d=met.daily,i=d.time.indexOf(day);
   if(i<0)throw Error('Fecha fuera de previsión');
   const min=d.temperature_2m_min[i],max=d.temperature_2m_max[i],gust=d.wind_gusts_10m_max[i];
- const [color,label,reason]=weatherLabel(min,max,gust);
+ const [color,label,reason]=weatherLabel(min,max,gust,d,i);
   const [icon,condition]=weatherSymbol(d.weather_code[i]);
-  node.innerHTML=forecastNav(day)+'<p>'+icon+' '+esc(condition)+'</p><p>🌡 '+val(min,' °C')+' a '+val(max,' °C')+' · 💨 Rachas '+val(gust,' km/h')+'</p>'+
-   '<p><span class="signal '+color+'">'+esc(r.medal&&color==='green'?'Temperatura y viento favorables al inicio':label)+'</span> <span class="small">'+esc(r.medal&&color==='green'?'Consulta las condiciones en altura.':reason)+'</span></p>';
+  node.innerHTML=forecastNav(day)+'<div style="background:rgba(127,147,152,.12);padding:.65rem;border-radius:.75rem"><p style="margin:0 0 .45rem"><span class="signal '+color+'">'+esc(label)+'</span></p><p style="margin:.2rem 0;font-weight:650">'+esc(reason)+'</p><p class="small" style="margin:.25rem 0 .65rem">'+(english?'Indicative weather rating; does not assess terrain or avalanche danger.':'Indicador meteorológico orientativo; no evalúa el terreno ni el peligro de aludes.')+'</p><p style="margin:0;font-weight:650">'+icon+' '+esc(tr(condition))+'</p><p class="small" style="margin:.25rem 0">📍 '+esc(tr(point[0]))+' · '+val(met.elevation,' m')+'</p>'+forecastRows(d,i)+'</div>';
   if(node.dataset.full&&node.isConnected){
-   node.insertAdjacentHTML('beforeend','<p class="small">Punto de referencia: '+esc(point[0])+' · '+val(met.elevation,' m')+' · Open-Meteo. El color resume temperatura y rachas de todo el día.</p>');
+   node.insertAdjacentHTML('beforeend','<p class="small">Punto de referencia: '+esc(point[0])+' · '+val(met.elevation,' m')+' · Open-Meteo. El color resume la previsión meteorológica del punto para el día seleccionado.</p>');
    const storm=$('#storm',detail);
    const hours=met.hourly.time.map((t,j)=>t.startsWith(day)&&[95,96,99].includes(met.hourly.weather_code[j])?t.slice(11,16):null).filter(Boolean);
    storm.textContent=([95,96,99].includes(d.weather_code[i])||hours.length)?'El modelo indica tormenta'+(hours.length?' a las '+hours.join(', '):'')+'.':'El modelo no indica tormenta en este punto y fecha. Consulta también los avisos oficiales.';
@@ -733,4 +748,5 @@ try{
  console.error(error);
  main.innerHTML=section('<h1>No se han podido cargar los datos</h1><p>Abre la web desde el enlace publicado o un servidor local y vuelve a cargar la página.</p>');
 }
+
 

@@ -154,7 +154,12 @@ const intro=(title,desc,icon)=>'<section class="intro"><div class="wrap">'+illus
 const section=html=>'<div class="wrap section">'+html+'</div>';
 const grid=html=>'<div class="grid">'+html+'</div>';
 const current=()=>location.hash.slice(1)||'inicio';
-const photo=(r,lazy=true)=>r?.photo?'<img '+(lazy?'loading="lazy" ':'')+'src="./assets/routes/'+esc(r.photo.file)+'" alt="'+esc(r.photo.label)+'" width="640" height="384">':'';
+function photo(r,lazy=true){
+ const p=r?.photo;if(!p)return '';
+ let src='./assets/routes/'+p.file;
+ if(p.remote){try{const u=new URL(p.remote);if(u.protocol==='https:'&&['upload.wikimedia.org','thumb.wikimedia.org'].includes(u.hostname))src=u.href;else return '';}catch{return '';}}
+ return '<img '+(lazy?'loading="lazy" ':'')+'decoding="async" referrerpolicy="no-referrer" src="'+esc(src)+'" alt="'+esc(p.label)+'" width="640" height="384">';
+}
 function routeDurationMinutes(r){
  if(r.duration?.trim()){
   const time=r.duration.trim().match(/^(?:(\d+)\s*h(?:oras?)?)?\s*(?:(\d+)\s*min(?:utos?)?)?(?:\s+en movimiento)?$/i);
@@ -565,7 +570,7 @@ async function updateWeather(node,chosenDay){
   const min=d.temperature_2m_min[i],max=d.temperature_2m_max[i],gust=d.wind_gusts_10m_max[i];
  const [color,label,reason]=weatherLabel(min,max,gust,d,i);
   const [icon,condition]=weatherSymbol(d.weather_code[i]);
-  node.innerHTML=forecastNav(day)+'<div style="background:rgba(127,147,152,.12);padding:.65rem;border-radius:.75rem"><p style="margin:0 0 .45rem"><span class="signal '+color+'">'+esc(label)+'</span></p><p style="margin:.2rem 0;font-weight:650">'+esc(reason)+'</p><p class="small" style="margin:.25rem 0 .65rem">'+(english?'Indicative weather rating; does not assess terrain or avalanche danger.':'Indicador meteorológico orientativo; no evalúa el terreno ni el peligro de aludes.')+'</p><p style="margin:0;font-weight:650">'+icon+' '+esc(tr(condition))+'</p><p class="small" style="margin:.25rem 0">📍 '+esc(tr(point[0]))+' · '+val(met.elevation,' m')+'</p>'+forecastRows(d,i)+'</div>';
+  node.innerHTML=forecastNav(day)+'<div style="background:rgba(127,147,152,.12);padding:.65rem;border-radius:.75rem"><p style="margin:0 0 .45rem"><span class="signal '+color+'">'+esc(label)+'</span></p><p style="margin:.2rem 0;font-weight:650">'+esc(reason)+'</p><p class="small" style="margin:.25rem 0 .65rem">'+(english?'Indicative only; check the latest information and take responsibility :)':'Indicador orientativo, revisa info actualizada y responsabilízate :)')+'</p><p style="margin:0;font-weight:650">'+icon+' '+esc(tr(condition))+'</p><p class="small" style="margin:.25rem 0">📍 '+esc(tr(point[0]))+' · '+val(met.elevation,' m')+'</p>'+forecastRows(d,i)+'</div>';
   if(node.dataset.full&&node.isConnected){
    node.insertAdjacentHTML('beforeend','<p class="small">Punto de referencia: '+esc(point[0])+' · '+val(met.elevation,' m')+' · Open-Meteo. El color resume la previsión meteorológica del punto para el día seleccionado.</p>');
    const storm=$('#storm',detail);
@@ -748,5 +753,6 @@ try{
  console.error(error);
  main.innerHTML=section('<h1>No se han podido cargar los datos</h1><p>Abre la web desde el enlace publicado o un servidor local y vuelve a cargar la página.</p>');
 }
+
 
 

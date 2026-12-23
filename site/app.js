@@ -524,9 +524,17 @@ function watchWeather(){
  },{rootMargin:'90px'});
  main.querySelectorAll('[data-weather]').forEach(node=>observer.observe(node));
 }
-async function updateWeather(node){
+function forecastDay(day){return day&&day>=localDate()&&day<=localDate(9)?day:localDate();}
+function forecastShift(day,n){const dt=new Date(day+'T12:00:00Z');dt.setUTCDate(dt.getUTCDate()+n);return forecastDay(dt.toISOString().slice(0,10));}
+function forecastNav(day){
+ const label=day===localDate()?(english?'Today':'Hoy')+' · '+fmtDate(day):day===localDate(1)?(english?'Tomorrow':'Mañana')+' · '+fmtDate(day):fmtDate(day);
+ const arrow=(n,txt,label,disabled)=>'<button type="button" class="button alt" style="min-height:36px;padding:0 .6rem;font-size:1.35rem;line-height:1" data-forecast-step="'+n+'" aria-label="'+esc(label)+'" '+(disabled?'disabled':'')+'>'+txt+'</button>';
+ return '<div class="forecast-nav" role="group" aria-label="'+(english?'Forecast date':'Fecha de previsión')+'" style="display:flex;align-items:center;justify-content:space-between;gap:.4rem;margin-bottom:.35rem">'+arrow(-1,'‹',english?'Previous day':'Día anterior',day===localDate())+'<strong aria-live="polite" style="font-size:.9rem;text-align:center">'+esc(label)+'</strong>'+arrow(1,'›',english?'Next day':'Día siguiente',day===localDate(9))+'</div>';
+}
+async function updateWeather(node,chosenDay){
  const r=get(node.dataset.weather),point=r.points[0];
- const day=criteria.day&&current()==='rutas'?criteria.day:localDate();
+ const day=forecastDay(chosenDay||node.dataset.weatherDay||(criteria.day&&current()==='rutas'?criteria.day:localDate()));
+ node.dataset.weatherDay=day;
  const dateLabel=esc(fmtDate(day));
  if(!point){
   node.textContent='Previsión sin coordenadas';
@@ -535,12 +543,13 @@ async function updateWeather(node){
  }
  try{
   const {data:met}=await forecast(point);
+  if(!node.isConnected||node.dataset.weatherDay!==day)return;
   const d=met.daily,i=d.time.indexOf(day);
   if(i<0)throw Error('Fecha fuera de previsión');
   const min=d.temperature_2m_min[i],max=d.temperature_2m_max[i],gust=d.wind_gusts_10m_max[i];
  const [color,label,reason]=weatherLabel(min,max,gust);
   const [icon,condition]=weatherSymbol(d.weather_code[i]);
-  node.innerHTML='<p><strong>'+dateLabel+'</strong> · '+icon+' '+esc(condition)+'</p><p>🌡 '+val(min,' °C')+' a '+val(max,' °C')+' · 💨 Rachas '+val(gust,' km/h')+'</p>'+
+  node.innerHTML=forecastNav(day)+'<p>'+icon+' '+esc(condition)+'</p><p>🌡 '+val(min,' °C')+' a '+val(max,' °C')+' · 💨 Rachas '+val(gust,' km/h')+'</p>'+
    '<p><span class="signal '+color+'">'+esc(r.medal&&color==='green'?'Temperatura y viento favorables al inicio':label)+'</span> <span class="small">'+esc(r.medal&&color==='green'?'Consulta las condiciones en altura.':reason)+'</span></p>';
   if(node.dataset.full&&node.isConnected){
    node.insertAdjacentHTML('beforeend','<p class="small">Punto de referencia: '+esc(point[0])+' · '+val(met.elevation,' m')+' · Open-Meteo. El color resume temperatura y rachas de todo el día.</p>');
@@ -552,7 +561,8 @@ async function updateWeather(node){
    showVivac(low, point[0]);
   }
  }catch{
-  node.innerHTML='<p><strong>'+dateLabel+'</strong> · Previsión no disponible.</p>';
+  if(!node.isConnected||node.dataset.weatherDay!==day)return;
+  node.innerHTML=forecastNav(day)+'<p>Previsión no disponible.</p>';
   if(node.dataset.full&&node.isConnected){
    $('#storm',detail).textContent='Sin datos del modelo. Consulta los avisos oficiales.';
    showVivac(null);
@@ -573,19 +583,20 @@ function showVivac(low,pointLabel){
  detailText.textContent=target&&english?'Modelled low between 20:00 and 08:00: '+val(low,' °C')+' at '+tr(pointLabel)+'. The suggested rating adds a 3 °C allowance and rounds down. Check altitude, wind and sleeping mat insulation at your exact location.':target?'Mínima del modelo entre las 20:00 y las 08:00: '+val(low,' °C')+' en '+pointLabel+'. La etiqueta añade 3 °C de margen orientativo y redondea hacia abajo. Comprueba la cota, el viento y el aislamiento de la esterilla en el lugar exacto.':'Sin mínima nocturna disponible para este punto y fecha.';
 }
 const snowColor=level=>level===1?'green':level===2?'yellow':level>=3?'red':'neutral';
-async function snowRisk(r,node){
+async function snowRisk(r,node,day=forecastDay(criteria.day&&current()==='rutas'?criteria.day:localDate())){
+ node.dataset.day=day;
  if(!r.snowRegion){node.textContent='Consulta el boletín oficial de la zona si vas a encontrar nieve.';return;}
- if(current()==='rutas'&&criteria.day&&criteria.day!==localDate()){
+ if(day!==localDate()){
   node.textContent='Consulta el boletín que esté vigente en la fecha de salida.';
   return;
  }
  try{
   const b=await bulletin(r.snowRegion);
-  if(!node.isConnected)return;
+  if(!node.isConnected||node.dataset.day!==day)return;
   if(!b){node.textContent='Sin boletín vigente para este sector.';return;}
   node.innerHTML='<span class="snow-signals">'+b.danger.map(x=>'<span class="signal '+snowColor(x.level)+'">'+esc(x.label)+'</span>').join('')+'</span>'+
    '<span class="small snow-valid">'+esc(b.zone)+' · Válido hasta '+esc(new Date(b.valid.endTime).toLocaleString(locale,{timeZone:'Europe/Madrid'}))+'</span>';
- }catch{node.textContent='Boletín automático no disponible. Abre la fuente oficial.';}
+ }catch{if(node.isConnected&&node.dataset.day===day)node.textContent='Boletín automático no disponible. Abre la fuente oficial.';}
 }
 function dronePanel(r){
  const info=droneInfo(r);
@@ -597,7 +608,7 @@ function dronePanel(r){
  (info.conditions?'<p>'+esc(info.conditions)+'</p>':'')+coords+
  '<div class="actions">'+info.sources.map(([label,url])=>ext(url,label)).join(' ')+'</div></details>';
 }
-function routeDetail(r){
+function routeDetail(r,chosenDay){
  const refs=r.sourceLinks?.length?r.sourceLinks.map(([label,url])=>ext(url,label)).join(' '):ext(r.url,'Abrir track en Wikiloc');
  const parking=overnightOptions(fold(r.zone),r.points[0])[0];
  const riskLink=r.snow|| (r.country==='España'?bpa:r.country==='Francia'?'https://meteofrance.com/meteo-montagne/pyrenees':'');
@@ -608,8 +619,9 @@ function routeDetail(r){
  '<details class="panel route-extra"><summary>Vivac <span class="signal neutral" id="vivac-badge" aria-live="polite">Consultando confort…</span></summary><p id="vivac">Consultando la mínima nocturna del punto de referencia…</p><p class="small">Comprueba la cota, el viento y la normativa del lugar donde dormirías.</p></details>'+
  '<details class="panel route-extra"><summary>Pernocta en vehículo</summary>'+(parking?'<p><strong>'+esc(parking.name)+'</strong> · '+esc(parking.town)+(Number.isFinite(parking.km)?' · '+val(parking.km,' km en línea recta desde el punto de referencia'):'')+'</p><p class="small">Opción indicada como gratuita en la ficha enlazada, la más cercana entre las que tenemos para esta zona. Comprueba señalización y restricciones locales antes de pernoctar.</p><div class="actions">'+ext(parking.url,'Consultar ficha de pernocta')+' '+ext(mapQuery(parking.coords.join(',')),'Ubicación')+'</div>':'<p>Sin una opción gratuita verificada en esta zona.</p>')+'</details>'+dronePanel(r)+'</div>';
  if(!dialog.open)dialog.showModal();
- updateWeather($('[data-full]',detail));
- snowRisk(r,$('#snow',detail));
+ const day=forecastDay(chosenDay||(criteria.day&&current()==='rutas'?criteria.day:localDate()));
+ updateWeather($('[data-full]',detail),day);
+ snowRisk(r,$('#snow',detail),day);
 }
 document.addEventListener('error',e=>{
  if(e.target.matches?.('.place-photo'))e.target.hidden=true;
@@ -659,7 +671,16 @@ document.addEventListener('change',e=>{
 document.addEventListener('click',e=>{
  const b=e.target.closest('button');
  if(!b)return;
- if(b.dataset.route)routeDetail(get(b.dataset.route));
+ if(b.dataset.forecastStep){
+  const node=b.closest('[data-weather]');if(!node)return;
+  const day=forecastShift(node.dataset.weatherDay,Number(b.dataset.forecastStep));
+  node.dataset.weatherDay=day;
+  node.innerHTML=forecastNav(day)+'<p>Consultando previsión…</p>';
+  if(node.dataset.full){$('#storm',detail).textContent='Consultando el modelo…';showVivac(null);snowRisk(get(node.dataset.weather),$('#snow',detail),day);}
+  updateWeather(node,day).then(()=>node.querySelector('[data-forecast-step="'+b.dataset.forecastStep+'"]:not(:disabled)')?.focus({preventScroll:true}));
+  return;
+ }
+ if(b.dataset.route)routeDetail(get(b.dataset.route),b.closest('.card')?.querySelector('[data-weather]')?.dataset.weatherDay);
  if(b.dataset.journalRoute)journalDetail(b.dataset.journalRoute);
  if(b.dataset.journalPart){
   const destination=$('#cuaderno-'+b.dataset.journalPart);
@@ -712,3 +733,4 @@ try{
  console.error(error);
  main.innerHTML=section('<h1>No se han podido cargar los datos</h1><p>Abre la web desde el enlace publicado o un servidor local y vuelve a cargar la página.</p>');
 }
+

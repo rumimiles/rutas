@@ -135,7 +135,7 @@ const plans=[
  ['r2','panticosa','El Tablato se prepara con cabeza. El postre se puede decidir sobre la marcha.']
 ];
 let data,games,gear,routeMap,observer;
-let criteria={activity:'',region:'',subregion:'',mood:'',day:''},seen=[],richActivity='Senderismo',richRegion='',richSubregion='',richIndex=0,exploreRegion='Guadarrama y alrededores',exploreSubregion='',exploreActivity='',explorePage=0,exploreQuery='',exploreMedals=false,kitSeason='Verano',kitActivity='Senderismo',gameName='',gameAnswers=[],quizAnswered=false,deck=[],deckIndex=0;
+let criteria={activity:'',region:'',subregion:'',mood:'',day:localDate(1)},seen=[],richActivity='Senderismo',richRegion='',richSubregion='',richIndex=0,exploreRegion='Guadarrama y alrededores',exploreSubregion='',exploreActivity='',explorePage=0,exploreQuery='',exploreMedals=false,kitSeason='Verano',kitActivity='Senderismo',gameName='',gameAnswers=[],quizAnswered=false,deck=[],deckIndex=0;
 let journalActivity='';
 let stored={};
 try{stored=JSON.parse(localStorage.getItem('rumimiles-publico-kit')||'{}')||{};}catch{}
@@ -171,11 +171,11 @@ function routeDurationMinutes(r){
  return Math.ceil((r.km*15+r.gain/10+15)/5)*5;
 }
 function durationLabel(r){
- if(current()!=='rutas'||criteria.mood!==shortRouteMood)return r.duration;
+ if(r.duration?.trim())return r.duration.trim()+(current()==='rutas'&&criteria.mood===shortRouteMood?(english?' (listed)':' según la ficha'):'');
  const minutes=routeDurationMinutes(r);
- if(minutes===null)return '';
- const time=r.duration||[Math.floor(minutes/60)?Math.floor(minutes/60)+' h':'',minutes%60?minutes%60+' min':''].filter(Boolean).join(' ');
- return time+(r.duration?' según la ficha':' aprox.');
+ if(minutes===null)return english?'Time: see route':'Tiempo: ver ficha';
+ const time=[Math.floor(minutes/60)?Math.floor(minutes/60)+' h':'',minutes%60?minutes%60+' min':''].filter(Boolean).join(' ');
+ return time+(english?' approx.':' aprox.');
 }
 const metrics=r=>[Number.isFinite(r.km)?val(r.km,' km'):'',Number.isFinite(r.gain)?val(r.gain,' m D+'):'',durationLabel(r)].filter(Boolean).join(' · ');
 function routeDifficulty(r){
@@ -545,8 +545,8 @@ function watchWeather(){
  },{rootMargin:'90px'});
  main.querySelectorAll('[data-weather]').forEach(node=>observer.observe(node));
 }
-function forecastDay(day){return day&&day>=localDate()&&day<=localDate(9)?day:localDate();}
-function forecastShift(day,n){const dt=new Date(day+'T12:00:00Z');dt.setUTCDate(dt.getUTCDate()+n);return forecastDay(dt.toISOString().slice(0,10));}
+function forecastDay(day){return day&&day>=localDate()&&day<=localDate(9)?day:localDate(1);}
+function forecastShift(day,n){const dt=new Date(forecastDay(day)+'T12:00:00Z');dt.setUTCDate(dt.getUTCDate()+n);const next=dt.toISOString().slice(0,10);return next<localDate()?localDate():next>localDate(9)?localDate(9):next;}
 function forecastNav(day){
  const label=day===localDate()?(english?'Today':'Hoy')+' · '+fmtDate(day):day===localDate(1)?(english?'Tomorrow':'Mañana')+' · '+fmtDate(day):fmtDate(day);
  const arrow=(n,txt,label,disabled)=>'<button type="button" class="button alt" style="min-height:36px;padding:0 .6rem;font-size:1.35rem;line-height:1" data-forecast-step="'+n+'" aria-label="'+esc(label)+'" '+(disabled?'disabled':'')+'>'+txt+'</button>';
@@ -554,7 +554,7 @@ function forecastNav(day){
 }
 async function updateWeather(node,chosenDay){
  const r=get(node.dataset.weather),point=r.points[0];
- const day=forecastDay(chosenDay||node.dataset.weatherDay||(criteria.day&&current()==='rutas'?criteria.day:localDate()));
+ const day=forecastDay(chosenDay||node.dataset.weatherDay||(criteria.day&&current()==='rutas'?criteria.day:localDate(1)));
  node.dataset.weatherDay=day;
  const dateLabel=esc(fmtDate(day));
  if(!point){
@@ -603,7 +603,7 @@ function showVivac(low,pointLabel){
  detailText.textContent=target&&english?'Modelled low between 20:00 and 08:00: '+val(low,' °C')+' at '+tr(pointLabel)+'. The suggested rating adds a 3 °C allowance and rounds down. Check altitude, wind and sleeping mat insulation at your exact location.':target?'Mínima del modelo entre las 20:00 y las 08:00: '+val(low,' °C')+' en '+pointLabel+'. La etiqueta añade 3 °C de margen orientativo y redondea hacia abajo. Comprueba la cota, el viento y el aislamiento de la esterilla en el lugar exacto.':'Sin mínima nocturna disponible para este punto y fecha.';
 }
 const snowColor=level=>level===1?'green':level===2?'yellow':level>=3?'red':'neutral';
-async function snowRisk(r,node,day=forecastDay(criteria.day&&current()==='rutas'?criteria.day:localDate())){
+async function snowRisk(r,node,day=forecastDay(criteria.day&&current()==='rutas'?criteria.day:localDate(1))){
  node.dataset.day=day;
  if(!r.snowRegion){node.textContent='Consulta el boletín oficial de la zona si vas a encontrar nieve.';return;}
  if(day!==localDate()){
@@ -639,7 +639,7 @@ function routeDetail(r,chosenDay){
  '<details class="panel route-extra"><summary>Vivac <span class="signal neutral" id="vivac-badge" aria-live="polite">Consultando confort…</span></summary><p id="vivac">Consultando la mínima nocturna del punto de referencia…</p><p class="small">Comprueba la cota, el viento y la normativa del lugar donde dormirías.</p></details>'+
  '<details class="panel route-extra"><summary>Pernocta en vehículo</summary>'+(parking?'<p><strong>'+esc(parking.name)+'</strong> · '+esc(parking.town)+(Number.isFinite(parking.km)?' · '+val(parking.km,' km en línea recta desde el punto de referencia'):'')+'</p><p class="small">Opción indicada como gratuita en la ficha enlazada, la más cercana entre las que tenemos para esta zona. Comprueba señalización y restricciones locales antes de pernoctar.</p><div class="actions">'+ext(parking.url,'Consultar ficha de pernocta')+' '+ext(mapQuery(parking.coords.join(',')),'Ubicación')+'</div>':'<p>Sin una opción gratuita verificada en esta zona.</p>')+'</details>'+dronePanel(r)+'</div>';
  if(!dialog.open)dialog.showModal();
- const day=forecastDay(chosenDay||(criteria.day&&current()==='rutas'?criteria.day:localDate()));
+ const day=forecastDay(chosenDay||(criteria.day&&current()==='rutas'?criteria.day:localDate(1)));
  updateWeather($('[data-full]',detail),day);
  snowRisk(r,$('#snow',detail),day);
 }
@@ -753,6 +753,7 @@ try{
  console.error(error);
  main.innerHTML=section('<h1>No se han podido cargar los datos</h1><p>Abre la web desde el enlace publicado o un servidor local y vuelve a cargar la página.</p>');
 }
+
 
 
 

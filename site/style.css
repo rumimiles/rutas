@@ -195,3 +195,16 @@ header > .top {display:flex; align-items:center; justify-content:space-between; 
 .language-switch a {color:inherit; border-radius:.35rem; line-height:1.15; padding:.45rem .3rem; text-decoration:none;}
 .language-switch a[aria-current="true"] {font-weight:750; text-decoration:underline; text-underline-offset:.25em;}
 .language-switch a:focus-visible {outline:2px solid currentColor; outline-offset:2px;}
+
+/* Proponme un plan rico: dos paradas diferenciadas sin cambiar la ruta. */
+.rich-plan-grid{grid-template-columns:1.15fr 1fr 1fr;align-items:stretch}
+.rich-stop{padding:0;display:flex;flex-direction:column;border:1px solid var(--line);overflow:hidden}
+.rich-stop-head{display:flex;align-items:center;gap:.7rem;padding:.8rem 1rem;background:#f2e7d2;color:#68471f;border-bottom:1px solid #e4d3b4}
+.rich-restaurant .rich-stop-head{background:#e8e4d8;color:#354b36;border-bottom-color:#d6d3c3}
+.rich-stop-head strong,.rich-stop-kicker{display:block}.rich-stop-head strong{font-size:1.2rem;line-height:1.1}.rich-stop-kicker{font-size:.77rem;letter-spacing:.065em;font-weight:700;margin-bottom:.3rem}
+.rich-plate{display:grid;place-items:center;width:52px;height:52px;border-radius:50%;background:#f9f5e9;flex:none;color:#405b43}.rich-plate svg{width:37px;height:37px;display:block}
+.rich-stop-body{padding:1rem;flex:1;display:flex;flex-direction:column}.rich-stop-body h3{margin:.1rem 0 .45rem}.rich-stop-meta{font-size:.9rem;font-weight:650;margin:.1rem 0 .7rem}.rich-stop-body .actions{margin-top:auto;padding-top:.45rem}
+.rich-stop-body .place-photo{width:100%;height:auto;object-fit:cover}
+@media(max-width:900px){.rich-plan-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.rich-plan-grid>.card{grid-column:1/-1}}
+@media(max-width:560px){.rich-plan-grid{grid-template-columns:1fr}.rich-plan-grid>.card{grid-column:auto}.rich-stop-head{padding:.68rem .85rem}}
+

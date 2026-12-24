@@ -135,7 +135,7 @@ const plans=[
  ['r2','panticosa','El Tablato se prepara con cabeza. El postre se puede decidir sobre la marcha.']
 ];
 let data,games,gear,routeMap,observer;
-let criteria={activity:'',region:'',subregion:'',mood:'',day:localDate(1)},seen=[],richActivity='Senderismo',richRegion='',richSubregion='',richIndex=0,exploreRegion='Guadarrama y alrededores',exploreSubregion='',exploreActivity='',explorePage=0,exploreQuery='',exploreMedals=false,kitSeason='Verano',kitActivity='Senderismo',gameName='',gameAnswers=[],quizAnswered=false,deck=[],deckIndex=0;
+let criteria={activity:'',region:'Guadarrama y alrededores',subregion:'',mood:'',day:localDate(1)},seen=[],richActivity='Senderismo',richRegion='Guadarrama y alrededores',richSubregion='',richIndex=0,exploreRegion='Guadarrama y alrededores',exploreSubregion='',exploreActivity='',explorePage=0,exploreQuery='',exploreMedals=false,kitSeason='Verano',kitActivity='Senderismo',gameName='',gameAnswers=[],quizAnswered=false,deck=[],deckIndex=0;
 let journalActivity='';
 let stored={};
 try{stored=JSON.parse(localStorage.getItem('rumimiles-publico-kit')||'{}')||{};}catch{}
@@ -160,22 +160,41 @@ function photo(r,lazy=true){
  if(p.remote){try{const u=new URL(p.remote);if(u.protocol==='https:'&&['upload.wikimedia.org','thumb.wikimedia.org'].includes(u.hostname))src=u.href;else return '';}catch{return '';}}
  return '<img '+(lazy?'loading="lazy" ':'')+'decoding="async" referrerpolicy="no-referrer" src="'+esc(src)+'" alt="'+esc(p.label)+'" width="640" height="384">';
 }
+// Total registrado en las fichas originales de Wikiloc consultadas el 24/12/2026.
+const recordedTimes={"r13":454,"wk284052236":316,"wk281655787":240,"wk268117438":467,"wk224514851":289,"wk224045720":191,"wk172824051":191,"wk191854564":130,"wk192843642":433,"wk194890093":190,"wk213139304":375,"wk191146705":274,"wk181925017":273,"wk182742059":177,"wk184031923":486,"wk189622096":539,"wk190410403":426,"wk200110140":375,"wk200948265":402,"wk204959632":567,"wk206614260":368,"wk206796058":456,"wk174470305":426,"wk293441315":228,"wk72494822":503,"wk144041687":460,"wk274933967":701,"wk221209285":492,"wk229459209":144,"wk190553286":372,"wk229847363":138,"wk198981758":156,"wk94888103":125,"wk9801330":448,"wk129379485":300,"wk85257223":1383,"wk39532701":393,"wk18716968":470,"wk282140435":1391,"wk5347642":540,"wk57083888":350,"wk81344750":531,"wk178798506":343,"wk26759459":405,"wk285683576":159,"wk284507012":569,"wk285448728":527,"wk25505373":390,"wk189301412":677,"wk144254228":445,"wk28117538":519,"wk284818663":528,"wk279968753":474,"wk181009187":734,"wk289787887":496,"wk3166758":488,"wk13924472":699,"wk271885518":583,"wk281681084":422,"wk103407004":228,"wk273668632":281,"wk224276714":376,"wk220225220":513,"wk19802493":346,"wk178473317":430,"wk80847166":443,"wk222203912":376,"wk179284008":267,"wk225545088":337,"wk222665869":694,"wk5306140":426,"wk281681288":693,"wk24680066":606,"wk11413598":516,"wk232131939":274,"wk186648340":448,"wk222069990":237,"wk182843194":122,"wk225620920":2798,"wk107696980":1945};
+const comparableTimes={"r4":["4–6 h aprox.","https://es.wikiloc.com/rutas-alpinismo/pena-blanca-desde-portalet-parking-inferior-255474101"],"r15":["10–12 h aprox.","https://es.wikiloc.com/rutas-senderismo/pico-aneto-la-besurta-aigualluts-basa-del-salterillo-43346503"],"wk27386968":["6–8 h aprox.","https://es.wikiloc.com/rutas-alpinismo/estaragne-campbieil-lentilla-y-maou-desde-cap-de-long-147316805"],"wk70629227":["2 días aprox.","https://www.guides-montagnes.com/prestation/le-dome-des-ecrins/"],"wk7232055":["4–6 h aprox.","https://es.wikiloc.com/rutas-alpinismo/torrecerredo-2-650-m-desde-el-refugio-del-jou-de-los-cabrones-el-mas-alto-de-picos-de-europa-27683178"]};
+const multiStage={"wk257908256":"7 etapas","wk257919066":"5 etapas","wk141381221":"Varias etapas","wk39022537":"Varias etapas"};
 function routeDurationMinutes(r){
  if(r.duration?.trim()){
   const time=r.duration.trim().match(/^(?:(\d+)\s*h(?:oras?)?)?\s*(?:(\d+)\s*min(?:utos?)?)?(?:\s+en movimiento)?$/i);
   return time&&(time[1]||time[2])?Number(time[1]||0)*60+Number(time[2]||0):null;
  }
- if(r.activity!=='Senderismo'||!/^(facil|moderad)/.test(fold(r.difficulty)))return null;
+ if(recordedTimes[r.id])return recordedTimes[r.id];
+ if(comparableTimes[r.id]||multiStage[r.id]||r.activity!=='Senderismo')return null;
  if(!Number.isFinite(r.km)||r.km<=0||!Number.isFinite(r.gain)||r.gain<0)return null;
- // 4 km/h + 1 min per 10 m of ascent, with 15 min for short stops.
- return Math.ceil((r.km*15+r.gain/10+15)/5)*5;
+ const hard=/(dificil|tecnic)/.test(fold(r.difficulty));
+ // Walking estimate only; use a more conservative pace for difficult hikes and add a break allowance.
+ const rounding=hard?15:5;
+ return Math.ceil((r.km*(hard?20:15)+r.gain/(hard?5:10)+(hard?30:15))/rounding)*rounding;
+}
+function fmtDuration(minutes){
+ return [Math.floor(minutes/60)?Math.floor(minutes/60)+' h':'',minutes%60?minutes%60+' min':''].filter(Boolean).join(' ');
 }
 function durationLabel(r){
  if(r.duration?.trim())return r.duration.trim()+(current()==='rutas'&&criteria.mood===shortRouteMood?(english?' (listed)':' según la ficha'):'');
+ if(recordedTimes[r.id])return fmtDuration(recordedTimes[r.id])+(english?' (recorded)':' (registro)');
+ if(comparableTimes[r.id])return comparableTimes[r.id][0];
+ if(multiStage[r.id])return multiStage[r.id];
+ if(r.activity==='Escalada')return english?'Time depends on climbs':'Tiempo según vías';
  const minutes=routeDurationMinutes(r);
- if(minutes===null)return english?'Time: see route':'Tiempo: ver ficha';
- const time=[Math.floor(minutes/60)?Math.floor(minutes/60)+' h':'',minutes%60?minutes%60+' min':''].filter(Boolean).join(' ');
- return time+(english?' approx.':' aprox.');
+ if(minutes===null)return english?'Time: see route':'Tiempo: consultar ficha';
+ return fmtDuration(minutes)+(english?' approx.':' aprox.');
+}
+function durationSource(r){
+ if(comparableTimes[r.id])return '<p class="small">'+ext(comparableTimes[r.id][1],english?'Comparable route (estimate)':'Referencia de itinerario similar (estimación)')+'</p>';
+ if(recordedTimes[r.id])return '<p class="small">'+(english?'Historical total time, not an expected duration.':'Tiempo total registrado en Wikiloc; no garantiza la duración de otra salida.')+'</p>';
+ if(!r.duration&&r.activity==='Senderismo'&&routeDurationMinutes(r)!==null)return '<p class="small">'+(english?'Walking estimate only; terrain and conditions may extend it.':'Estimación de marcha en buenas condiciones; terreno y paradas pueden alargarla.')+'</p>';
+ return '';
 }
 const metrics=r=>[Number.isFinite(r.km)?val(r.km,' km'):'',Number.isFinite(r.gain)?val(r.gain,' m D+'):'',durationLabel(r)].filter(Boolean).join(' · ');
 function routeDifficulty(r){
@@ -248,7 +267,7 @@ function finder(){
  return section('<div class="panel"><div class="filters"><label>Actividad<select id="activity">'+options(activities,criteria.activity,'Cualquiera')+'</select></label>'+
  '<label>Zona principal<select id="region">'+options(regions,criteria.region,'Todas las zonas')+'</select></label>'+subzoneField('subregion',criteria.region,criteria.subregion)+
  '<label>Lo que te apetece<select id="mood">'+options(moods,criteria.mood,'Lo que salga')+'</select></label><label>Fecha de salida<input type="date" id="day" value="'+esc(criteria.day)+'" min="'+localDate()+'" max="'+localDate(9)+'"></label></div>'+
- '<p class="small">"Con gente que llora" reúne rutas fáciles. "Menos de 4 h" usa el tiempo de la ficha o una estimación a partir de la distancia y el desnivel. El tiempo real depende del ritmo del grupo y del terreno.</p></div>'+
+ '<p class="small">"Con gente que llora" reúne rutas fáciles. "Menos de 4 h" usa el tiempo de la ficha o una estimación a partir de la distancia y el desnivel. Los tiempos «registro» son los totales históricos de Wikiloc; «aprox.» son estimaciones, no garantías. El terreno, las paradas y las condiciones pueden alargar la salida.</p></div>'+
  '<div class="results-head"><h2>Rutas propuestas</h2><button class="button" data-action="suggest">Hazme otra propuesta</button></div><div id="suggestions" aria-live="polite"></div>');
 }
 const mapQuery=s=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(s);
@@ -261,7 +280,9 @@ function restaurantCard(title,[name,rating,town,source,summary],r){
  const directions='https://www.google.com/maps/dir/?api=1&destination='+encodeURIComponent(name+' '+town)+(coords?'&origin='+encodeURIComponent(coords)+'&travelmode=driving':'');
  const image=placePhotos[name];
  const preview=placeImage(image,550,309);
- return '<article class="panel">'+preview+'<p class="eyebrow">'+title+'</p>'+illustratedHeading('h3',name,title==='Cafetería'?'taza':null,42)+'<p>★ '+val(rating)+'/5 en Google · '+esc(town)+'</p><p>'+esc(summary)+'</p><div class="actions">'+ext(mapQuery(name+' '+town),'Ver en Google Maps')+' '+ext(directions,'Cómo llegar')+' '+ext(source,'Fuente de la valoración')+' '+photoCredit(image)+'</div></article>';
+ const cafe=title==='Cafetería';
+ const stopIcon=cafe?fabric('taza',52):'<span class="rich-plate" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="24" r="13"/><circle cx="24" cy="24" r="9"/><path d="M5 8v12m4-12v12m4-12v12m-8 0q4 6 8 0m-4 4v15m34-31q-6 7-6 13h6m0-13v31"/></svg></span>';
+ return '<article class="panel rich-stop '+(cafe?'rich-cafe':'rich-restaurant')+'"><div class="rich-stop-head">'+stopIcon+'<div><span class="rich-stop-kicker">'+(cafe?'PARADA DULCE':'A LA MESA')+'</span><strong>'+esc(title)+'</strong></div></div><div class="rich-stop-body">'+preview+'<h3>'+esc(name)+'</h3><p class="rich-stop-meta">★ '+val(rating)+'/5 en Google · '+esc(town)+'</p><p>'+esc(summary)+'</p><div class="actions">'+ext(mapQuery(name+' '+town),'Ver en Google Maps')+' '+ext(directions,'Cómo llegar')+' '+ext(source,'Fuente de la valoración')+' '+photoCredit(image)+'</div></div></article>';
 }
 function placeListItem([name,rating,town,source,summary],icon){
  const image=placePhotos[name];
@@ -300,7 +321,7 @@ function rich(){
  if(!selection)return section('<div class="panel">'+filters+'<p>Aún no hay un plan de ruta y comida para esa combinación.</p></div>'+areaPlaces(richRegion,richSubregion,true));
  const [id,area,joke,restaurant]=selection;
  return section('<div class="panel">'+filters+'<p>'+esc(joke)+'</p></div><div class="results-head"><h2>Tu plan</h2><p class="small" role="status">Propuesta '+(richIndex%matches.length+1)+' de '+matches.length+'</p></div>'+
- grid(card(get(id))+restaurantCard('Cafetería',cafes[area],get(id))+restaurantCard('Restaurante',restaurants[restaurant||area],get(id)))+areaPlaces(richRegion||get(id).region,richSubregion)+
+ '<div class="grid rich-plan-grid">'+card(get(id))+restaurantCard('Cafetería',cafes[area],get(id))+restaurantCard('Restaurante',restaurants[restaurant||area],get(id))+'</div>'+areaPlaces(richRegion||get(id).region,richSubregion)+
  '<p class="small">Selección por zona. Valoraciones de Google recogidas en las fuentes enlazadas, consultadas el 7 de diciembre de 2026. Abre "Cómo llegar" para ver el tiempo de trayecto y consulta el horario del local.</p>');
 }
 function collections(key){
@@ -633,7 +654,7 @@ function routeDetail(r,chosenDay){
  const parking=overnightOptions(fold(r.zone),r.points[0])[0];
  const riskLink=r.snow|| (r.country==='España'?bpa:r.country==='Francia'?'https://meteofrance.com/meteo-montagne/pyrenees':'');
  detail.innerHTML='<div class="closebar"><button class="button alt" data-action="close">Cerrar ficha</button></div><div class="stack">'+
- '<div><p class="eyebrow">'+esc(r.zone)+' · '+esc(r.activity)+'</p><h2 id="ficha-titulo">'+esc(r.name)+'</h2><p>'+esc(metrics(r))+'</p>'+routeDifficulty(r)+(r.technicalNote?'<p class="small">'+esc(r.technicalNote)+'</p>':'')+(r.variant?'<p>'+esc(r.variant)+'</p>':'')+'<p class="route-description">'+esc(r.description)+'</p><div class="actions">'+refs+'</div></div>'+
+ '<div><p class="eyebrow">'+esc(r.zone)+' · '+esc(r.activity)+'</p><h2 id="ficha-titulo">'+esc(r.name)+'</h2><p>'+esc(metrics(r))+'</p>'+durationSource(r)+routeDifficulty(r)+(r.technicalNote?'<p class="small">'+esc(r.technicalNote)+'</p>':'')+(r.variant?'<p>'+esc(r.variant)+'</p>':'')+'<p class="route-description">'+esc(r.description)+'</p><div class="actions">'+refs+'</div></div>'+
  (r.photo?'<div class="route-detail-photo">'+photo(r,false)+'</div><p class="small route-photo-credit">'+(r.photo.ownCover?'Portada de Wikiloc · ':'Foto del entorno · ')+esc(r.photo.label)+'</p>':'')+'<div class="panel">'+illustratedHeading('h3','Previsión de la salida','sol',36)+weatherSlot(r,true)+'</div>'+
  '<div class="panel"><h3>Riesgos</h3><p><strong>Tormenta</strong> · <span id="storm">Consultando el modelo…</span></p><p><strong>Aludes</strong> · <span id="snow">Consultando boletín…</span></p><div class="actions">'+(r.country==='España'?ext(avisos,'Avisos de AEMET'):'')+' '+(riskLink?ext(riskLink,'Boletín oficial de la zona'):'')+' '+(r.snowRegion?ext(aragon[1],aragon[0]):'')+' '+(r.snowExtra?ext(r.snowExtra[1],r.snowExtra[0]):'')+'</div></div>'+
  '<details class="panel route-extra"><summary>Vivac <span class="signal neutral" id="vivac-badge" aria-live="polite">Consultando confort…</span></summary><p id="vivac">Consultando la mínima nocturna del punto de referencia…</p><p class="small">Comprueba la cota, el viento y la normativa del lugar donde dormirías.</p></details>'+
@@ -753,6 +774,7 @@ try{
  console.error(error);
  main.innerHTML=section('<h1>No se han podido cargar los datos</h1><p>Abre la web desde el enlace publicado o un servidor local y vuelve a cargar la página.</p>');
 }
+
 
 
 
